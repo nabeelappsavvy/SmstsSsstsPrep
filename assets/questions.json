@@ -1,0 +1,3750 @@
+{
+ "version": 1,
+ "count": 216,
+ "questions": [
+  {
+   "id": "q001",
+   "topic": "Health & safety law",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for health & safety law. Which is most accurate?",
+   "options": [
+    "A client's house rules with no legal status",
+    "The Highway Code",
+    "Health and Safety at Work etc. Act 1974",
+    "Building Regulations Part P only"
+   ],
+   "answer": 2,
+   "explanation": "Health and Safety at Work etc. Act 1974. Good practice: provide safe systems of work, training and supervision so far as reasonably practicable. Note: employers with 5 or more employees must have a written health and safety policy."
+  },
+  {
+   "id": "q002",
+   "topic": "Health & safety law",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for health & safety law?",
+   "options": [
+    "Provide safe systems of work, training and supervision so far as reasonably practicable",
+    "Rely on experienced workers to look after themselves",
+    "Wait for an incident before reviewing controls",
+    "Put up a warning sign and take no further action"
+   ],
+   "answer": 0,
+   "explanation": "Health and Safety at Work etc. Act 1974. Good practice: provide safe systems of work, training and supervision so far as reasonably practicable. Note: employers with 5 or more employees must have a written health and safety policy."
+  },
+  {
+   "id": "q003",
+   "topic": "Health & safety law",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in health & safety law?",
+   "options": [
+    "Reviewing the risk assessment after a change",
+    "Briefing the team before work starts",
+    "Relying on workers to 'use common sense' with no system",
+    "Recording inspections and acting on defects"
+   ],
+   "answer": 2,
+   "explanation": "Health and Safety at Work etc. Act 1974. Good practice: provide safe systems of work, training and supervision so far as reasonably practicable. Note: employers with 5 or more employees must have a written health and safety policy."
+  },
+  {
+   "id": "q004",
+   "topic": "Health & safety law",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for health & safety law?",
+   "options": [
+    "Keep plans private so workers cannot question them",
+    "Leave it entirely to subcontractors with no monitoring",
+    "Set policy, resources and monitoring arrangements",
+    "Only act after HSE visits site"
+   ],
+   "answer": 2,
+   "explanation": "Health and Safety at Work etc. Act 1974. Good practice: provide safe systems of work, training and supervision so far as reasonably practicable. Note: employers with 5 or more employees must have a written health and safety policy."
+  },
+  {
+   "id": "q005",
+   "topic": "Health & safety law",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for health & safety law?",
+   "options": [
+    "Sign paperwork without checking the workface",
+    "Discourage workers from raising concerns",
+    "Prioritise programme over every safety control",
+    "Brief the team, check understanding and stop unsafe work"
+   ],
+   "answer": 3,
+   "explanation": "Health and Safety at Work etc. Act 1974. Good practice: provide safe systems of work, training and supervision so far as reasonably practicable. Note: employers with 5 or more employees must have a written health and safety policy."
+  },
+  {
+   "id": "q006",
+   "topic": "Health & safety law",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about health & safety law is correct?",
+   "options": [
+    "Verbal instructions always replace written assessments",
+    "Employers with 5 or more employees must have a written health and safety policy",
+    "It only matters on large sites over 100 workers",
+    "Agency workers are excluded from protection"
+   ],
+   "answer": 1,
+   "explanation": "Health and Safety at Work etc. Act 1974. Good practice: provide safe systems of work, training and supervision so far as reasonably practicable. Note: employers with 5 or more employees must have a written health and safety policy."
+  },
+  {
+   "id": "q007",
+   "topic": "Health & safety law",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why health & safety law controls matter. Best answer?",
+   "options": [
+    "Because the law requires it and the controls prevent foreseeable harm: provide safe systems of work, training and supervision so far as reasonably practicable",
+    "Only managers need to understand them",
+    "Only to pass an audit; they can be skipped when busy",
+    "They matter only after someone is hurt"
+   ],
+   "answer": 0,
+   "explanation": "Health and Safety at Work etc. Act 1974. Good practice: provide safe systems of work, training and supervision so far as reasonably practicable. Note: employers with 5 or more employees must have a written health and safety policy."
+  },
+  {
+   "id": "q008",
+   "topic": "Health & safety law",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of health & safety law, you find controls missing. First action?",
+   "options": [
+    "Photograph it and let work continue unchanged",
+    "Hide it until the client leaves",
+    "Blame the newest worker and carry on",
+    "Stop or make the work safe, then restore controls: provide safe systems of work, training and supervision so far as reasonably practicable"
+   ],
+   "answer": 3,
+   "explanation": "Health and Safety at Work etc. Act 1974. Good practice: provide safe systems of work, training and supervision so far as reasonably practicable. Note: employers with 5 or more employees must have a written health and safety policy."
+  },
+  {
+   "id": "q009",
+   "topic": "Health & safety law",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove health & safety law is managed?",
+   "options": [
+    "A current, task-specific record showing: provide safe systems of work, training and supervision so far as reasonably practicable",
+    "A verbal promise from a subcontractor",
+    "Last year's assessment for a different site",
+    "An undated generic poster in the cabin"
+   ],
+   "answer": 0,
+   "explanation": "Health and Safety at Work etc. Act 1974. Good practice: provide safe systems of work, training and supervision so far as reasonably practicable. Note: employers with 5 or more employees must have a written health and safety policy."
+  },
+  {
+   "id": "q010",
+   "topic": "Risk assessment",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for risk assessment. Which is most accurate?",
+   "options": [
+    "The Highway Code",
+    "Management of Health and Safety at Work Regulations 1999",
+    "Building Regulations Part P only",
+    "A client's house rules with no legal status"
+   ],
+   "answer": 1,
+   "explanation": "Management of Health and Safety at Work Regulations 1999. Good practice: identify hazards, decide who may be harmed, evaluate risk and record significant findings. Note: assessments must be reviewed if there is reason to suspect they are no longer valid."
+  },
+  {
+   "id": "q011",
+   "topic": "Risk assessment",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for risk assessment?",
+   "options": [
+    "Put up a warning sign and take no further action",
+    "Identify hazards, decide who may be harmed, evaluate risk and record significant findings",
+    "Rely on experienced workers to look after themselves",
+    "Wait for an incident before reviewing controls"
+   ],
+   "answer": 1,
+   "explanation": "Management of Health and Safety at Work Regulations 1999. Good practice: identify hazards, decide who may be harmed, evaluate risk and record significant findings. Note: assessments must be reviewed if there is reason to suspect they are no longer valid."
+  },
+  {
+   "id": "q012",
+   "topic": "Risk assessment",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in risk assessment?",
+   "options": [
+    "Recording inspections and acting on defects",
+    "Copying a generic assessment that does not match the actual task",
+    "Briefing the team before work starts",
+    "Reviewing the risk assessment after a change"
+   ],
+   "answer": 1,
+   "explanation": "Management of Health and Safety at Work Regulations 1999. Good practice: identify hazards, decide who may be harmed, evaluate risk and record significant findings. Note: assessments must be reviewed if there is reason to suspect they are no longer valid."
+  },
+  {
+   "id": "q013",
+   "topic": "Risk assessment",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for risk assessment?",
+   "options": [
+    "Keep plans private so workers cannot question them",
+    "Review assessments after change, incidents or new information",
+    "Only act after HSE visits site",
+    "Leave it entirely to subcontractors with no monitoring"
+   ],
+   "answer": 1,
+   "explanation": "Management of Health and Safety at Work Regulations 1999. Good practice: identify hazards, decide who may be harmed, evaluate risk and record significant findings. Note: assessments must be reviewed if there is reason to suspect they are no longer valid."
+  },
+  {
+   "id": "q014",
+   "topic": "Risk assessment",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for risk assessment?",
+   "options": [
+    "Discourage workers from raising concerns",
+    "Check controls are in place before work starts and report changes",
+    "Prioritise programme over every safety control",
+    "Sign paperwork without checking the workface"
+   ],
+   "answer": 1,
+   "explanation": "Management of Health and Safety at Work Regulations 1999. Good practice: identify hazards, decide who may be harmed, evaluate risk and record significant findings. Note: assessments must be reviewed if there is reason to suspect they are no longer valid."
+  },
+  {
+   "id": "q015",
+   "topic": "Risk assessment",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about risk assessment is correct?",
+   "options": [
+    "Assessments must be reviewed if there is reason to suspect they are no longer valid",
+    "Verbal instructions always replace written assessments",
+    "It only matters on large sites over 100 workers",
+    "Agency workers are excluded from protection"
+   ],
+   "answer": 0,
+   "explanation": "Management of Health and Safety at Work Regulations 1999. Good practice: identify hazards, decide who may be harmed, evaluate risk and record significant findings. Note: assessments must be reviewed if there is reason to suspect they are no longer valid."
+  },
+  {
+   "id": "q016",
+   "topic": "Risk assessment",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why risk assessment controls matter. Best answer?",
+   "options": [
+    "They matter only after someone is hurt",
+    "Only to pass an audit; they can be skipped when busy",
+    "Only managers need to understand them",
+    "Because the law requires it and the controls prevent foreseeable harm: identify hazards, decide who may be harmed, evaluate risk and record significant findings"
+   ],
+   "answer": 3,
+   "explanation": "Management of Health and Safety at Work Regulations 1999. Good practice: identify hazards, decide who may be harmed, evaluate risk and record significant findings. Note: assessments must be reviewed if there is reason to suspect they are no longer valid."
+  },
+  {
+   "id": "q017",
+   "topic": "Risk assessment",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of risk assessment, you find controls missing. First action?",
+   "options": [
+    "Blame the newest worker and carry on",
+    "Photograph it and let work continue unchanged",
+    "Hide it until the client leaves",
+    "Stop or make the work safe, then restore controls: identify hazards, decide who may be harmed, evaluate risk and record significant findings"
+   ],
+   "answer": 3,
+   "explanation": "Management of Health and Safety at Work Regulations 1999. Good practice: identify hazards, decide who may be harmed, evaluate risk and record significant findings. Note: assessments must be reviewed if there is reason to suspect they are no longer valid."
+  },
+  {
+   "id": "q018",
+   "topic": "Risk assessment",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove risk assessment is managed?",
+   "options": [
+    "An undated generic poster in the cabin",
+    "A current, task-specific record showing: identify hazards, decide who may be harmed, evaluate risk and record significant findings",
+    "Last year's assessment for a different site",
+    "A verbal promise from a subcontractor"
+   ],
+   "answer": 1,
+   "explanation": "Management of Health and Safety at Work Regulations 1999. Good practice: identify hazards, decide who may be harmed, evaluate risk and record significant findings. Note: assessments must be reviewed if there is reason to suspect they are no longer valid."
+  },
+  {
+   "id": "q019",
+   "topic": "CDM 2015",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for cdm 2015. Which is most accurate?",
+   "options": [
+    "A client's house rules with no legal status",
+    "The Highway Code",
+    "Construction (Design and Management) Regulations 2015",
+    "Building Regulations Part P only"
+   ],
+   "answer": 2,
+   "explanation": "Construction (Design and Management) Regulations 2015. Good practice: plan, manage and monitor construction work so it is carried out without risks to health or safety. Note: a project is notifiable to HSE if it lasts longer than 30 working days with more than 20 workers simultaneously, or exceeds 500 person-days."
+  },
+  {
+   "id": "q020",
+   "topic": "CDM 2015",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for cdm 2015?",
+   "options": [
+    "Wait for an incident before reviewing controls",
+    "Plan, manage and monitor construction work so it is carried out without risks to health or safety",
+    "Rely on experienced workers to look after themselves",
+    "Put up a warning sign and take no further action"
+   ],
+   "answer": 1,
+   "explanation": "Construction (Design and Management) Regulations 2015. Good practice: plan, manage and monitor construction work so it is carried out without risks to health or safety. Note: a project is notifiable to HSE if it lasts longer than 30 working days with more than 20 workers simultaneously, or exceeds 500 person-days."
+  },
+  {
+   "id": "q021",
+   "topic": "CDM 2015",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in cdm 2015?",
+   "options": [
+    "Recording inspections and acting on defects",
+    "Briefing the team before work starts",
+    "Starting work before the construction phase plan is ready",
+    "Reviewing the risk assessment after a change"
+   ],
+   "answer": 2,
+   "explanation": "Construction (Design and Management) Regulations 2015. Good practice: plan, manage and monitor construction work so it is carried out without risks to health or safety. Note: a project is notifiable to HSE if it lasts longer than 30 working days with more than 20 workers simultaneously, or exceeds 500 person-days."
+  },
+  {
+   "id": "q022",
+   "topic": "CDM 2015",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for cdm 2015?",
+   "options": [
+    "Ensure suitable welfare, inductions and coordination between contractors",
+    "Leave it entirely to subcontractors with no monitoring",
+    "Only act after HSE visits site",
+    "Keep plans private so workers cannot question them"
+   ],
+   "answer": 0,
+   "explanation": "Construction (Design and Management) Regulations 2015. Good practice: plan, manage and monitor construction work so it is carried out without risks to health or safety. Note: a project is notifiable to HSE if it lasts longer than 30 working days with more than 20 workers simultaneously, or exceeds 500 person-days."
+  },
+  {
+   "id": "q023",
+   "topic": "CDM 2015",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for cdm 2015?",
+   "options": [
+    "Prioritise programme over every safety control",
+    "Sign paperwork without checking the workface",
+    "Deliver site inductions and coordinate daily activities",
+    "Discourage workers from raising concerns"
+   ],
+   "answer": 2,
+   "explanation": "Construction (Design and Management) Regulations 2015. Good practice: plan, manage and monitor construction work so it is carried out without risks to health or safety. Note: a project is notifiable to HSE if it lasts longer than 30 working days with more than 20 workers simultaneously, or exceeds 500 person-days."
+  },
+  {
+   "id": "q024",
+   "topic": "CDM 2015",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about cdm 2015 is correct?",
+   "options": [
+    "Agency workers are excluded from protection",
+    "A project is notifiable to hse if it lasts longer than 30 working days with more than 20 workers simultaneously, or exceeds 500 person-days",
+    "It only matters on large sites over 100 workers",
+    "Verbal instructions always replace written assessments"
+   ],
+   "answer": 1,
+   "explanation": "Construction (Design and Management) Regulations 2015. Good practice: plan, manage and monitor construction work so it is carried out without risks to health or safety. Note: a project is notifiable to HSE if it lasts longer than 30 working days with more than 20 workers simultaneously, or exceeds 500 person-days."
+  },
+  {
+   "id": "q025",
+   "topic": "CDM 2015",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why cdm 2015 controls matter. Best answer?",
+   "options": [
+    "They matter only after someone is hurt",
+    "Only to pass an audit; they can be skipped when busy",
+    "Because the law requires it and the controls prevent foreseeable harm: plan, manage and monitor construction work so it is carried out without risks to health or safety",
+    "Only managers need to understand them"
+   ],
+   "answer": 2,
+   "explanation": "Construction (Design and Management) Regulations 2015. Good practice: plan, manage and monitor construction work so it is carried out without risks to health or safety. Note: a project is notifiable to HSE if it lasts longer than 30 working days with more than 20 workers simultaneously, or exceeds 500 person-days."
+  },
+  {
+   "id": "q026",
+   "topic": "CDM 2015",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of cdm 2015, you find controls missing. First action?",
+   "options": [
+    "Hide it until the client leaves",
+    "Photograph it and let work continue unchanged",
+    "Blame the newest worker and carry on",
+    "Stop or make the work safe, then restore controls: plan, manage and monitor construction work so it is carried out without risks to health or safety"
+   ],
+   "answer": 3,
+   "explanation": "Construction (Design and Management) Regulations 2015. Good practice: plan, manage and monitor construction work so it is carried out without risks to health or safety. Note: a project is notifiable to HSE if it lasts longer than 30 working days with more than 20 workers simultaneously, or exceeds 500 person-days."
+  },
+  {
+   "id": "q027",
+   "topic": "CDM 2015",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove cdm 2015 is managed?",
+   "options": [
+    "A current, task-specific record showing: plan, manage and monitor construction work so it is carried out without risks to health or safety",
+    "Last year's assessment for a different site",
+    "A verbal promise from a subcontractor",
+    "An undated generic poster in the cabin"
+   ],
+   "answer": 0,
+   "explanation": "Construction (Design and Management) Regulations 2015. Good practice: plan, manage and monitor construction work so it is carried out without risks to health or safety. Note: a project is notifiable to HSE if it lasts longer than 30 working days with more than 20 workers simultaneously, or exceeds 500 person-days."
+  },
+  {
+   "id": "q028",
+   "topic": "Working at height",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for working at height. Which is most accurate?",
+   "options": [
+    "Building Regulations Part P only",
+    "Work at Height Regulations 2005",
+    "The Highway Code",
+    "A client's house rules with no legal status"
+   ],
+   "answer": 1,
+   "explanation": "Work at Height Regulations 2005. Good practice: avoid work at height where reasonably practicable, then prevent falls with collective protection. Note: ladders should be used only for low-risk, short-duration work where other equipment is not justified."
+  },
+  {
+   "id": "q029",
+   "topic": "Working at height",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for working at height?",
+   "options": [
+    "Put up a warning sign and take no further action",
+    "Avoid work at height where reasonably practicable, then prevent falls with collective protection",
+    "Wait for an incident before reviewing controls",
+    "Rely on experienced workers to look after themselves"
+   ],
+   "answer": 1,
+   "explanation": "Work at Height Regulations 2005. Good practice: avoid work at height where reasonably practicable, then prevent falls with collective protection. Note: ladders should be used only for low-risk, short-duration work where other equipment is not justified."
+  },
+  {
+   "id": "q030",
+   "topic": "Working at height",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in working at height?",
+   "options": [
+    "Recording inspections and acting on defects",
+    "Using a ladder for long-duration work that needs a platform",
+    "Briefing the team before work starts",
+    "Reviewing the risk assessment after a change"
+   ],
+   "answer": 1,
+   "explanation": "Work at Height Regulations 2005. Good practice: avoid work at height where reasonably practicable, then prevent falls with collective protection. Note: ladders should be used only for low-risk, short-duration work where other equipment is not justified."
+  },
+  {
+   "id": "q031",
+   "topic": "Working at height",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for working at height?",
+   "options": [
+    "Keep plans private so workers cannot question them",
+    "Only act after HSE visits site",
+    "Select equipment by hierarchy: avoid, prevent, minimise distance and consequences",
+    "Leave it entirely to subcontractors with no monitoring"
+   ],
+   "answer": 2,
+   "explanation": "Work at Height Regulations 2005. Good practice: avoid work at height where reasonably practicable, then prevent falls with collective protection. Note: ladders should be used only for low-risk, short-duration work where other equipment is not justified."
+  },
+  {
+   "id": "q032",
+   "topic": "Working at height",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for working at height?",
+   "options": [
+    "Sign paperwork without checking the workface",
+    "Inspect access equipment and ensure edge protection is complete",
+    "Discourage workers from raising concerns",
+    "Prioritise programme over every safety control"
+   ],
+   "answer": 1,
+   "explanation": "Work at Height Regulations 2005. Good practice: avoid work at height where reasonably practicable, then prevent falls with collective protection. Note: ladders should be used only for low-risk, short-duration work where other equipment is not justified."
+  },
+  {
+   "id": "q033",
+   "topic": "Working at height",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about working at height is correct?",
+   "options": [
+    "Ladders should be used only for low-risk, short-duration work where other equipment is not justified",
+    "Verbal instructions always replace written assessments",
+    "It only matters on large sites over 100 workers",
+    "Agency workers are excluded from protection"
+   ],
+   "answer": 0,
+   "explanation": "Work at Height Regulations 2005. Good practice: avoid work at height where reasonably practicable, then prevent falls with collective protection. Note: ladders should be used only for low-risk, short-duration work where other equipment is not justified."
+  },
+  {
+   "id": "q034",
+   "topic": "Working at height",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why working at height controls matter. Best answer?",
+   "options": [
+    "Only managers need to understand them",
+    "Only to pass an audit; they can be skipped when busy",
+    "They matter only after someone is hurt",
+    "Because the law requires it and the controls prevent foreseeable harm: avoid work at height where reasonably practicable, then prevent falls with collective protection"
+   ],
+   "answer": 3,
+   "explanation": "Work at Height Regulations 2005. Good practice: avoid work at height where reasonably practicable, then prevent falls with collective protection. Note: ladders should be used only for low-risk, short-duration work where other equipment is not justified."
+  },
+  {
+   "id": "q035",
+   "topic": "Working at height",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of working at height, you find controls missing. First action?",
+   "options": [
+    "Stop or make the work safe, then restore controls: avoid work at height where reasonably practicable, then prevent falls with collective protection",
+    "Hide it until the client leaves",
+    "Blame the newest worker and carry on",
+    "Photograph it and let work continue unchanged"
+   ],
+   "answer": 0,
+   "explanation": "Work at Height Regulations 2005. Good practice: avoid work at height where reasonably practicable, then prevent falls with collective protection. Note: ladders should be used only for low-risk, short-duration work where other equipment is not justified."
+  },
+  {
+   "id": "q036",
+   "topic": "Working at height",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove working at height is managed?",
+   "options": [
+    "Last year's assessment for a different site",
+    "A verbal promise from a subcontractor",
+    "An undated generic poster in the cabin",
+    "A current, task-specific record showing: avoid work at height where reasonably practicable, then prevent falls with collective protection"
+   ],
+   "answer": 3,
+   "explanation": "Work at Height Regulations 2005. Good practice: avoid work at height where reasonably practicable, then prevent falls with collective protection. Note: ladders should be used only for low-risk, short-duration work where other equipment is not justified."
+  },
+  {
+   "id": "q037",
+   "topic": "Excavations",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for excavations. Which is most accurate?",
+   "options": [
+    "CDM 2015 and HSG185 guidance",
+    "A client's house rules with no legal status",
+    "Building Regulations Part P only",
+    "The Highway Code"
+   ],
+   "answer": 0,
+   "explanation": "CDM 2015 and HSG185 guidance. Good practice: support or batter back excavation sides and inspect before each shift and after any event affecting stability. Note: excavations must be inspected at the start of every shift and after collapse, fall of material or heavy rain."
+  },
+  {
+   "id": "q038",
+   "topic": "Excavations",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for excavations?",
+   "options": [
+    "Support or batter back excavation sides and inspect before each shift and after any event affecting stability",
+    "Rely on experienced workers to look after themselves",
+    "Put up a warning sign and take no further action",
+    "Wait for an incident before reviewing controls"
+   ],
+   "answer": 0,
+   "explanation": "CDM 2015 and HSG185 guidance. Good practice: support or batter back excavation sides and inspect before each shift and after any event affecting stability. Note: excavations must be inspected at the start of every shift and after collapse, fall of material or heavy rain."
+  },
+  {
+   "id": "q039",
+   "topic": "Excavations",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in excavations?",
+   "options": [
+    "Reviewing the risk assessment after a change",
+    "Recording inspections and acting on defects",
+    "Entering an unsupported trench to retrieve a tool",
+    "Briefing the team before work starts"
+   ],
+   "answer": 2,
+   "explanation": "CDM 2015 and HSG185 guidance. Good practice: support or batter back excavation sides and inspect before each shift and after any event affecting stability. Note: excavations must be inspected at the start of every shift and after collapse, fall of material or heavy rain."
+  },
+  {
+   "id": "q040",
+   "topic": "Excavations",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for excavations?",
+   "options": [
+    "Leave it entirely to subcontractors with no monitoring",
+    "Only act after HSE visits site",
+    "Appoint a competent person to inspect excavations",
+    "Keep plans private so workers cannot question them"
+   ],
+   "answer": 2,
+   "explanation": "CDM 2015 and HSG185 guidance. Good practice: support or batter back excavation sides and inspect before each shift and after any event affecting stability. Note: excavations must be inspected at the start of every shift and after collapse, fall of material or heavy rain."
+  },
+  {
+   "id": "q041",
+   "topic": "Excavations",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for excavations?",
+   "options": [
+    "Prioritise programme over every safety control",
+    "Keep spoil and plant back from the edge and fence open excavations",
+    "Discourage workers from raising concerns",
+    "Sign paperwork without checking the workface"
+   ],
+   "answer": 1,
+   "explanation": "CDM 2015 and HSG185 guidance. Good practice: support or batter back excavation sides and inspect before each shift and after any event affecting stability. Note: excavations must be inspected at the start of every shift and after collapse, fall of material or heavy rain."
+  },
+  {
+   "id": "q042",
+   "topic": "Excavations",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about excavations is correct?",
+   "options": [
+    "Verbal instructions always replace written assessments",
+    "It only matters on large sites over 100 workers",
+    "Agency workers are excluded from protection",
+    "Excavations must be inspected at the start of every shift and after collapse, fall of material or heavy rain"
+   ],
+   "answer": 3,
+   "explanation": "CDM 2015 and HSG185 guidance. Good practice: support or batter back excavation sides and inspect before each shift and after any event affecting stability. Note: excavations must be inspected at the start of every shift and after collapse, fall of material or heavy rain."
+  },
+  {
+   "id": "q043",
+   "topic": "Excavations",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why excavations controls matter. Best answer?",
+   "options": [
+    "Only managers need to understand them",
+    "Because the law requires it and the controls prevent foreseeable harm: support or batter back excavation sides and inspect before each shift and after any event affecting stability",
+    "Only to pass an audit; they can be skipped when busy",
+    "They matter only after someone is hurt"
+   ],
+   "answer": 1,
+   "explanation": "CDM 2015 and HSG185 guidance. Good practice: support or batter back excavation sides and inspect before each shift and after any event affecting stability. Note: excavations must be inspected at the start of every shift and after collapse, fall of material or heavy rain."
+  },
+  {
+   "id": "q044",
+   "topic": "Excavations",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of excavations, you find controls missing. First action?",
+   "options": [
+    "Blame the newest worker and carry on",
+    "Photograph it and let work continue unchanged",
+    "Stop or make the work safe, then restore controls: support or batter back excavation sides and inspect before each shift and after any event affecting stability",
+    "Hide it until the client leaves"
+   ],
+   "answer": 2,
+   "explanation": "CDM 2015 and HSG185 guidance. Good practice: support or batter back excavation sides and inspect before each shift and after any event affecting stability. Note: excavations must be inspected at the start of every shift and after collapse, fall of material or heavy rain."
+  },
+  {
+   "id": "q045",
+   "topic": "Excavations",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove excavations is managed?",
+   "options": [
+    "Last year's assessment for a different site",
+    "A current, task-specific record showing: support or batter back excavation sides and inspect before each shift and after any event affecting stability",
+    "An undated generic poster in the cabin",
+    "A verbal promise from a subcontractor"
+   ],
+   "answer": 1,
+   "explanation": "CDM 2015 and HSG185 guidance. Good practice: support or batter back excavation sides and inspect before each shift and after any event affecting stability. Note: excavations must be inspected at the start of every shift and after collapse, fall of material or heavy rain."
+  },
+  {
+   "id": "q046",
+   "topic": "Plant & machinery",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for plant & machinery. Which is most accurate?",
+   "options": [
+    "A client's house rules with no legal status",
+    "The Highway Code",
+    "Provision and Use of Work Equipment Regulations 1998 (PUWER)",
+    "Building Regulations Part P only"
+   ],
+   "answer": 2,
+   "explanation": "Provision and Use of Work Equipment Regulations 1998 (PUWER). Good practice: ensure equipment is suitable, maintained and used only by trained, authorised operators. Note: guards must not be defeated; isolation and lock-off are required before clearing blockages."
+  },
+  {
+   "id": "q047",
+   "topic": "Plant & machinery",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for plant & machinery?",
+   "options": [
+    "Rely on experienced workers to look after themselves",
+    "Wait for an incident before reviewing controls",
+    "Put up a warning sign and take no further action",
+    "Ensure equipment is suitable, maintained and used only by trained, authorised operators"
+   ],
+   "answer": 3,
+   "explanation": "Provision and Use of Work Equipment Regulations 1998 (PUWER). Good practice: ensure equipment is suitable, maintained and used only by trained, authorised operators. Note: guards must not be defeated; isolation and lock-off are required before clearing blockages."
+  },
+  {
+   "id": "q048",
+   "topic": "Plant & machinery",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in plant & machinery?",
+   "options": [
+    "Briefing the team before work starts",
+    "Removing a guard to clear a blockage while power is connected",
+    "Reviewing the risk assessment after a change",
+    "Recording inspections and acting on defects"
+   ],
+   "answer": 1,
+   "explanation": "Provision and Use of Work Equipment Regulations 1998 (PUWER). Good practice: ensure equipment is suitable, maintained and used only by trained, authorised operators. Note: guards must not be defeated; isolation and lock-off are required before clearing blockages."
+  },
+  {
+   "id": "q049",
+   "topic": "Plant & machinery",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for plant & machinery?",
+   "options": [
+    "Leave it entirely to subcontractors with no monitoring",
+    "Verify operator competence cards and maintenance records",
+    "Keep plans private so workers cannot question them",
+    "Only act after HSE visits site"
+   ],
+   "answer": 1,
+   "explanation": "Provision and Use of Work Equipment Regulations 1998 (PUWER). Good practice: ensure equipment is suitable, maintained and used only by trained, authorised operators. Note: guards must not be defeated; isolation and lock-off are required before clearing blockages."
+  },
+  {
+   "id": "q050",
+   "topic": "Plant & machinery",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for plant & machinery?",
+   "options": [
+    "Segregate pedestrians from moving plant with barriers and banksmen where needed",
+    "Prioritise programme over every safety control",
+    "Sign paperwork without checking the workface",
+    "Discourage workers from raising concerns"
+   ],
+   "answer": 0,
+   "explanation": "Provision and Use of Work Equipment Regulations 1998 (PUWER). Good practice: ensure equipment is suitable, maintained and used only by trained, authorised operators. Note: guards must not be defeated; isolation and lock-off are required before clearing blockages."
+  },
+  {
+   "id": "q051",
+   "topic": "Plant & machinery",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about plant & machinery is correct?",
+   "options": [
+    "Guards must not be defeated; isolation and lock-off are required before clearing blockages",
+    "Agency workers are excluded from protection",
+    "It only matters on large sites over 100 workers",
+    "Verbal instructions always replace written assessments"
+   ],
+   "answer": 0,
+   "explanation": "Provision and Use of Work Equipment Regulations 1998 (PUWER). Good practice: ensure equipment is suitable, maintained and used only by trained, authorised operators. Note: guards must not be defeated; isolation and lock-off are required before clearing blockages."
+  },
+  {
+   "id": "q052",
+   "topic": "Plant & machinery",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why plant & machinery controls matter. Best answer?",
+   "options": [
+    "Only managers need to understand them",
+    "They matter only after someone is hurt",
+    "Only to pass an audit; they can be skipped when busy",
+    "Because the law requires it and the controls prevent foreseeable harm: ensure equipment is suitable, maintained and used only by trained, authorised operators"
+   ],
+   "answer": 3,
+   "explanation": "Provision and Use of Work Equipment Regulations 1998 (PUWER). Good practice: ensure equipment is suitable, maintained and used only by trained, authorised operators. Note: guards must not be defeated; isolation and lock-off are required before clearing blockages."
+  },
+  {
+   "id": "q053",
+   "topic": "Plant & machinery",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of plant & machinery, you find controls missing. First action?",
+   "options": [
+    "Blame the newest worker and carry on",
+    "Hide it until the client leaves",
+    "Stop or make the work safe, then restore controls: ensure equipment is suitable, maintained and used only by trained, authorised operators",
+    "Photograph it and let work continue unchanged"
+   ],
+   "answer": 2,
+   "explanation": "Provision and Use of Work Equipment Regulations 1998 (PUWER). Good practice: ensure equipment is suitable, maintained and used only by trained, authorised operators. Note: guards must not be defeated; isolation and lock-off are required before clearing blockages."
+  },
+  {
+   "id": "q054",
+   "topic": "Plant & machinery",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove plant & machinery is managed?",
+   "options": [
+    "Last year's assessment for a different site",
+    "A verbal promise from a subcontractor",
+    "A current, task-specific record showing: ensure equipment is suitable, maintained and used only by trained, authorised operators",
+    "An undated generic poster in the cabin"
+   ],
+   "answer": 2,
+   "explanation": "Provision and Use of Work Equipment Regulations 1998 (PUWER). Good practice: ensure equipment is suitable, maintained and used only by trained, authorised operators. Note: guards must not be defeated; isolation and lock-off are required before clearing blockages."
+  },
+  {
+   "id": "q055",
+   "topic": "Electricity",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for electricity. Which is most accurate?",
+   "options": [
+    "A client's house rules with no legal status",
+    "Building Regulations Part P only",
+    "Electricity at Work Regulations 1989",
+    "The Highway Code"
+   ],
+   "answer": 2,
+   "explanation": "Electricity at Work Regulations 1989. Good practice: isolate, lock off and prove dead before work on electrical systems. Note: reduced low voltage 110V centre-tapped to earth is the usual site supply for portable tools."
+  },
+  {
+   "id": "q056",
+   "topic": "Electricity",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for electricity?",
+   "options": [
+    "Put up a warning sign and take no further action",
+    "Rely on experienced workers to look after themselves",
+    "Wait for an incident before reviewing controls",
+    "Isolate, lock off and prove dead before work on electrical systems"
+   ],
+   "answer": 3,
+   "explanation": "Electricity at Work Regulations 1989. Good practice: isolate, lock off and prove dead before work on electrical systems. Note: reduced low voltage 110V centre-tapped to earth is the usual site supply for portable tools."
+  },
+  {
+   "id": "q057",
+   "topic": "Electricity",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in electricity?",
+   "options": [
+    "Briefing the team before work starts",
+    "Assuming a cable is dead because a switch is off",
+    "Recording inspections and acting on defects",
+    "Reviewing the risk assessment after a change"
+   ],
+   "answer": 1,
+   "explanation": "Electricity at Work Regulations 1989. Good practice: isolate, lock off and prove dead before work on electrical systems. Note: reduced low voltage 110V centre-tapped to earth is the usual site supply for portable tools."
+  },
+  {
+   "id": "q058",
+   "topic": "Electricity",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for electricity?",
+   "options": [
+    "Arrange service location drawings and permit-to-work for high-risk work",
+    "Keep plans private so workers cannot question them",
+    "Leave it entirely to subcontractors with no monitoring",
+    "Only act after HSE visits site"
+   ],
+   "answer": 0,
+   "explanation": "Electricity at Work Regulations 1989. Good practice: isolate, lock off and prove dead before work on electrical systems. Note: reduced low voltage 110V centre-tapped to earth is the usual site supply for portable tools."
+  },
+  {
+   "id": "q059",
+   "topic": "Electricity",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for electricity?",
+   "options": [
+    "Sign paperwork without checking the workface",
+    "Prioritise programme over every safety control",
+    "Discourage workers from raising concerns",
+    "Check 110v or battery tools are used and cables are routed safely"
+   ],
+   "answer": 3,
+   "explanation": "Electricity at Work Regulations 1989. Good practice: isolate, lock off and prove dead before work on electrical systems. Note: reduced low voltage 110V centre-tapped to earth is the usual site supply for portable tools."
+  },
+  {
+   "id": "q060",
+   "topic": "Electricity",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about electricity is correct?",
+   "options": [
+    "Verbal instructions always replace written assessments",
+    "Reduced low voltage 110v centre-tapped to earth is the usual site supply for portable tools",
+    "Agency workers are excluded from protection",
+    "It only matters on large sites over 100 workers"
+   ],
+   "answer": 1,
+   "explanation": "Electricity at Work Regulations 1989. Good practice: isolate, lock off and prove dead before work on electrical systems. Note: reduced low voltage 110V centre-tapped to earth is the usual site supply for portable tools."
+  },
+  {
+   "id": "q061",
+   "topic": "Electricity",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why electricity controls matter. Best answer?",
+   "options": [
+    "They matter only after someone is hurt",
+    "Only to pass an audit; they can be skipped when busy",
+    "Because the law requires it and the controls prevent foreseeable harm: isolate, lock off and prove dead before work on electrical systems",
+    "Only managers need to understand them"
+   ],
+   "answer": 2,
+   "explanation": "Electricity at Work Regulations 1989. Good practice: isolate, lock off and prove dead before work on electrical systems. Note: reduced low voltage 110V centre-tapped to earth is the usual site supply for portable tools."
+  },
+  {
+   "id": "q062",
+   "topic": "Electricity",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of electricity, you find controls missing. First action?",
+   "options": [
+    "Photograph it and let work continue unchanged",
+    "Stop or make the work safe, then restore controls: isolate, lock off and prove dead before work on electrical systems",
+    "Blame the newest worker and carry on",
+    "Hide it until the client leaves"
+   ],
+   "answer": 1,
+   "explanation": "Electricity at Work Regulations 1989. Good practice: isolate, lock off and prove dead before work on electrical systems. Note: reduced low voltage 110V centre-tapped to earth is the usual site supply for portable tools."
+  },
+  {
+   "id": "q063",
+   "topic": "Electricity",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove electricity is managed?",
+   "options": [
+    "Last year's assessment for a different site",
+    "An undated generic poster in the cabin",
+    "A verbal promise from a subcontractor",
+    "A current, task-specific record showing: isolate, lock off and prove dead before work on electrical systems"
+   ],
+   "answer": 3,
+   "explanation": "Electricity at Work Regulations 1989. Good practice: isolate, lock off and prove dead before work on electrical systems. Note: reduced low voltage 110V centre-tapped to earth is the usual site supply for portable tools."
+  },
+  {
+   "id": "q064",
+   "topic": "Fire safety",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for fire safety. Which is most accurate?",
+   "options": [
+    "Regulatory Reform (Fire Safety) Order 2005",
+    "A client's house rules with no legal status",
+    "The Highway Code",
+    "Building Regulations Part P only"
+   ],
+   "answer": 0,
+   "explanation": "Regulatory Reform (Fire Safety) Order 2005. Good practice: assess fire risk, provide escape routes, alarms and suitable extinguishers. Note: hot work needs a permit, fire watch and a check after work finishes, typically at least 30-60 minutes."
+  },
+  {
+   "id": "q065",
+   "topic": "Fire safety",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for fire safety?",
+   "options": [
+    "Wait for an incident before reviewing controls",
+    "Assess fire risk, provide escape routes, alarms and suitable extinguishers",
+    "Put up a warning sign and take no further action",
+    "Rely on experienced workers to look after themselves"
+   ],
+   "answer": 1,
+   "explanation": "Regulatory Reform (Fire Safety) Order 2005. Good practice: assess fire risk, provide escape routes, alarms and suitable extinguishers. Note: hot work needs a permit, fire watch and a check after work finishes, typically at least 30-60 minutes."
+  },
+  {
+   "id": "q066",
+   "topic": "Fire safety",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in fire safety?",
+   "options": [
+    "Reviewing the risk assessment after a change",
+    "Recording inspections and acting on defects",
+    "Briefing the team before work starts",
+    "Storing lpg and flammables beside an escape route"
+   ],
+   "answer": 3,
+   "explanation": "Regulatory Reform (Fire Safety) Order 2005. Good practice: assess fire risk, provide escape routes, alarms and suitable extinguishers. Note: hot work needs a permit, fire watch and a check after work finishes, typically at least 30-60 minutes."
+  },
+  {
+   "id": "q067",
+   "topic": "Fire safety",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for fire safety?",
+   "options": [
+    "Only act after HSE visits site",
+    "Leave it entirely to subcontractors with no monitoring",
+    "Keep plans private so workers cannot question them",
+    "Appoint fire marshals and plan drills and assembly points"
+   ],
+   "answer": 3,
+   "explanation": "Regulatory Reform (Fire Safety) Order 2005. Good practice: assess fire risk, provide escape routes, alarms and suitable extinguishers. Note: hot work needs a permit, fire watch and a check after work finishes, typically at least 30-60 minutes."
+  },
+  {
+   "id": "q068",
+   "topic": "Fire safety",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for fire safety?",
+   "options": [
+    "Prioritise programme over every safety control",
+    "Keep escape routes clear and report damaged extinguishers",
+    "Sign paperwork without checking the workface",
+    "Discourage workers from raising concerns"
+   ],
+   "answer": 1,
+   "explanation": "Regulatory Reform (Fire Safety) Order 2005. Good practice: assess fire risk, provide escape routes, alarms and suitable extinguishers. Note: hot work needs a permit, fire watch and a check after work finishes, typically at least 30-60 minutes."
+  },
+  {
+   "id": "q069",
+   "topic": "Fire safety",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about fire safety is correct?",
+   "options": [
+    "Verbal instructions always replace written assessments",
+    "Agency workers are excluded from protection",
+    "Hot work needs a permit, fire watch and a check after work finishes, typically at least 30-60 minutes",
+    "It only matters on large sites over 100 workers"
+   ],
+   "answer": 2,
+   "explanation": "Regulatory Reform (Fire Safety) Order 2005. Good practice: assess fire risk, provide escape routes, alarms and suitable extinguishers. Note: hot work needs a permit, fire watch and a check after work finishes, typically at least 30-60 minutes."
+  },
+  {
+   "id": "q070",
+   "topic": "Fire safety",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why fire safety controls matter. Best answer?",
+   "options": [
+    "Because the law requires it and the controls prevent foreseeable harm: assess fire risk, provide escape routes, alarms and suitable extinguishers",
+    "Only managers need to understand them",
+    "Only to pass an audit; they can be skipped when busy",
+    "They matter only after someone is hurt"
+   ],
+   "answer": 0,
+   "explanation": "Regulatory Reform (Fire Safety) Order 2005. Good practice: assess fire risk, provide escape routes, alarms and suitable extinguishers. Note: hot work needs a permit, fire watch and a check after work finishes, typically at least 30-60 minutes."
+  },
+  {
+   "id": "q071",
+   "topic": "Fire safety",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of fire safety, you find controls missing. First action?",
+   "options": [
+    "Blame the newest worker and carry on",
+    "Hide it until the client leaves",
+    "Stop or make the work safe, then restore controls: assess fire risk, provide escape routes, alarms and suitable extinguishers",
+    "Photograph it and let work continue unchanged"
+   ],
+   "answer": 2,
+   "explanation": "Regulatory Reform (Fire Safety) Order 2005. Good practice: assess fire risk, provide escape routes, alarms and suitable extinguishers. Note: hot work needs a permit, fire watch and a check after work finishes, typically at least 30-60 minutes."
+  },
+  {
+   "id": "q072",
+   "topic": "Fire safety",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove fire safety is managed?",
+   "options": [
+    "Last year's assessment for a different site",
+    "An undated generic poster in the cabin",
+    "A verbal promise from a subcontractor",
+    "A current, task-specific record showing: assess fire risk, provide escape routes, alarms and suitable extinguishers"
+   ],
+   "answer": 3,
+   "explanation": "Regulatory Reform (Fire Safety) Order 2005. Good practice: assess fire risk, provide escape routes, alarms and suitable extinguishers. Note: hot work needs a permit, fire watch and a check after work finishes, typically at least 30-60 minutes."
+  },
+  {
+   "id": "q073",
+   "topic": "COSHH & hazardous substances",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for coshh & hazardous substances. Which is most accurate?",
+   "options": [
+    "A client's house rules with no legal status",
+    "Control of Substances Hazardous to Health Regulations 2002",
+    "Building Regulations Part P only",
+    "The Highway Code"
+   ],
+   "answer": 1,
+   "explanation": "Control of Substances Hazardous to Health Regulations 2002. Good practice: assess exposure, substitute safer products and control dust at source with extraction or water suppression. Note: respirable crystalline silica from cutting concrete and stone can cause silicosis."
+  },
+  {
+   "id": "q074",
+   "topic": "COSHH & hazardous substances",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for coshh & hazardous substances?",
+   "options": [
+    "Rely on experienced workers to look after themselves",
+    "Wait for an incident before reviewing controls",
+    "Assess exposure, substitute safer products and control dust at source with extraction or water suppression",
+    "Put up a warning sign and take no further action"
+   ],
+   "answer": 2,
+   "explanation": "Control of Substances Hazardous to Health Regulations 2002. Good practice: assess exposure, substitute safer products and control dust at source with extraction or water suppression. Note: respirable crystalline silica from cutting concrete and stone can cause silicosis."
+  },
+  {
+   "id": "q075",
+   "topic": "COSHH & hazardous substances",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in coshh & hazardous substances?",
+   "options": [
+    "Recording inspections and acting on defects",
+    "Briefing the team before work starts",
+    "Dry sweeping silica dust instead of using extraction",
+    "Reviewing the risk assessment after a change"
+   ],
+   "answer": 2,
+   "explanation": "Control of Substances Hazardous to Health Regulations 2002. Good practice: assess exposure, substitute safer products and control dust at source with extraction or water suppression. Note: respirable crystalline silica from cutting concrete and stone can cause silicosis."
+  },
+  {
+   "id": "q076",
+   "topic": "COSHH & hazardous substances",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for coshh & hazardous substances?",
+   "options": [
+    "Keep plans private so workers cannot question them",
+    "Only act after HSE visits site",
+    "Obtain safety data sheets and arrange health surveillance where needed",
+    "Leave it entirely to subcontractors with no monitoring"
+   ],
+   "answer": 2,
+   "explanation": "Control of Substances Hazardous to Health Regulations 2002. Good practice: assess exposure, substitute safer products and control dust at source with extraction or water suppression. Note: respirable crystalline silica from cutting concrete and stone can cause silicosis."
+  },
+  {
+   "id": "q077",
+   "topic": "COSHH & hazardous substances",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for coshh & hazardous substances?",
+   "options": [
+    "Discourage workers from raising concerns",
+    "Ensure rpe is face-fit tested and worn correctly",
+    "Sign paperwork without checking the workface",
+    "Prioritise programme over every safety control"
+   ],
+   "answer": 1,
+   "explanation": "Control of Substances Hazardous to Health Regulations 2002. Good practice: assess exposure, substitute safer products and control dust at source with extraction or water suppression. Note: respirable crystalline silica from cutting concrete and stone can cause silicosis."
+  },
+  {
+   "id": "q078",
+   "topic": "COSHH & hazardous substances",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about coshh & hazardous substances is correct?",
+   "options": [
+    "Agency workers are excluded from protection",
+    "It only matters on large sites over 100 workers",
+    "Verbal instructions always replace written assessments",
+    "Respirable crystalline silica from cutting concrete and stone can cause silicosis"
+   ],
+   "answer": 3,
+   "explanation": "Control of Substances Hazardous to Health Regulations 2002. Good practice: assess exposure, substitute safer products and control dust at source with extraction or water suppression. Note: respirable crystalline silica from cutting concrete and stone can cause silicosis."
+  },
+  {
+   "id": "q079",
+   "topic": "COSHH & hazardous substances",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why coshh & hazardous substances controls matter. Best answer?",
+   "options": [
+    "They matter only after someone is hurt",
+    "Because the law requires it and the controls prevent foreseeable harm: assess exposure, substitute safer products and control dust at source with extraction or water suppression",
+    "Only managers need to understand them",
+    "Only to pass an audit; they can be skipped when busy"
+   ],
+   "answer": 1,
+   "explanation": "Control of Substances Hazardous to Health Regulations 2002. Good practice: assess exposure, substitute safer products and control dust at source with extraction or water suppression. Note: respirable crystalline silica from cutting concrete and stone can cause silicosis."
+  },
+  {
+   "id": "q080",
+   "topic": "COSHH & hazardous substances",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of coshh & hazardous substances, you find controls missing. First action?",
+   "options": [
+    "Stop or make the work safe, then restore controls: assess exposure, substitute safer products and control dust at source with extraction or water suppression",
+    "Hide it until the client leaves",
+    "Blame the newest worker and carry on",
+    "Photograph it and let work continue unchanged"
+   ],
+   "answer": 0,
+   "explanation": "Control of Substances Hazardous to Health Regulations 2002. Good practice: assess exposure, substitute safer products and control dust at source with extraction or water suppression. Note: respirable crystalline silica from cutting concrete and stone can cause silicosis."
+  },
+  {
+   "id": "q081",
+   "topic": "COSHH & hazardous substances",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove coshh & hazardous substances is managed?",
+   "options": [
+    "Last year's assessment for a different site",
+    "A current, task-specific record showing: assess exposure, substitute safer products and control dust at source with extraction or water suppression",
+    "A verbal promise from a subcontractor",
+    "An undated generic poster in the cabin"
+   ],
+   "answer": 1,
+   "explanation": "Control of Substances Hazardous to Health Regulations 2002. Good practice: assess exposure, substitute safer products and control dust at source with extraction or water suppression. Note: respirable crystalline silica from cutting concrete and stone can cause silicosis."
+  },
+  {
+   "id": "q082",
+   "topic": "Manual handling",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for manual handling. Which is most accurate?",
+   "options": [
+    "The Highway Code",
+    "A client's house rules with no legal status",
+    "Manual Handling Operations Regulations 1992",
+    "Building Regulations Part P only"
+   ],
+   "answer": 2,
+   "explanation": "Manual Handling Operations Regulations 1992. Good practice: avoid hazardous manual handling where reasonably practicable and use mechanical aids. Note: there is no single safe weight limit in law; risk depends on task, posture and frequency."
+  },
+  {
+   "id": "q083",
+   "topic": "Manual handling",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for manual handling?",
+   "options": [
+    "Wait for an incident before reviewing controls",
+    "Put up a warning sign and take no further action",
+    "Avoid hazardous manual handling where reasonably practicable and use mechanical aids",
+    "Rely on experienced workers to look after themselves"
+   ],
+   "answer": 2,
+   "explanation": "Manual Handling Operations Regulations 1992. Good practice: avoid hazardous manual handling where reasonably practicable and use mechanical aids. Note: there is no single safe weight limit in law; risk depends on task, posture and frequency."
+  },
+  {
+   "id": "q084",
+   "topic": "Manual handling",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in manual handling?",
+   "options": [
+    "Recording inspections and acting on defects",
+    "Team lifting a load with no coordinator or planned route",
+    "Briefing the team before work starts",
+    "Reviewing the risk assessment after a change"
+   ],
+   "answer": 1,
+   "explanation": "Manual Handling Operations Regulations 1992. Good practice: avoid hazardous manual handling where reasonably practicable and use mechanical aids. Note: there is no single safe weight limit in law; risk depends on task, posture and frequency."
+  },
+  {
+   "id": "q085",
+   "topic": "Manual handling",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for manual handling?",
+   "options": [
+    "Assess tasks using tile: task, individual, load, environment",
+    "Leave it entirely to subcontractors with no monitoring",
+    "Keep plans private so workers cannot question them",
+    "Only act after HSE visits site"
+   ],
+   "answer": 0,
+   "explanation": "Manual Handling Operations Regulations 1992. Good practice: avoid hazardous manual handling where reasonably practicable and use mechanical aids. Note: there is no single safe weight limit in law; risk depends on task, posture and frequency."
+  },
+  {
+   "id": "q086",
+   "topic": "Manual handling",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for manual handling?",
+   "options": [
+    "Discourage workers from raising concerns",
+    "Sign paperwork without checking the workface",
+    "Prioritise programme over every safety control",
+    "Brief the lift, check the route and stop if the load shifts"
+   ],
+   "answer": 3,
+   "explanation": "Manual Handling Operations Regulations 1992. Good practice: avoid hazardous manual handling where reasonably practicable and use mechanical aids. Note: there is no single safe weight limit in law; risk depends on task, posture and frequency."
+  },
+  {
+   "id": "q087",
+   "topic": "Manual handling",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about manual handling is correct?",
+   "options": [
+    "Verbal instructions always replace written assessments",
+    "It only matters on large sites over 100 workers",
+    "Agency workers are excluded from protection",
+    "There is no single safe weight limit in law; risk depends on task, posture and frequency"
+   ],
+   "answer": 3,
+   "explanation": "Manual Handling Operations Regulations 1992. Good practice: avoid hazardous manual handling where reasonably practicable and use mechanical aids. Note: there is no single safe weight limit in law; risk depends on task, posture and frequency."
+  },
+  {
+   "id": "q088",
+   "topic": "Manual handling",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why manual handling controls matter. Best answer?",
+   "options": [
+    "Because the law requires it and the controls prevent foreseeable harm: avoid hazardous manual handling where reasonably practicable and use mechanical aids",
+    "Only managers need to understand them",
+    "Only to pass an audit; they can be skipped when busy",
+    "They matter only after someone is hurt"
+   ],
+   "answer": 0,
+   "explanation": "Manual Handling Operations Regulations 1992. Good practice: avoid hazardous manual handling where reasonably practicable and use mechanical aids. Note: there is no single safe weight limit in law; risk depends on task, posture and frequency."
+  },
+  {
+   "id": "q089",
+   "topic": "Manual handling",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of manual handling, you find controls missing. First action?",
+   "options": [
+    "Hide it until the client leaves",
+    "Photograph it and let work continue unchanged",
+    "Stop or make the work safe, then restore controls: avoid hazardous manual handling where reasonably practicable and use mechanical aids",
+    "Blame the newest worker and carry on"
+   ],
+   "answer": 2,
+   "explanation": "Manual Handling Operations Regulations 1992. Good practice: avoid hazardous manual handling where reasonably practicable and use mechanical aids. Note: there is no single safe weight limit in law; risk depends on task, posture and frequency."
+  },
+  {
+   "id": "q090",
+   "topic": "Manual handling",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove manual handling is managed?",
+   "options": [
+    "An undated generic poster in the cabin",
+    "Last year's assessment for a different site",
+    "A current, task-specific record showing: avoid hazardous manual handling where reasonably practicable and use mechanical aids",
+    "A verbal promise from a subcontractor"
+   ],
+   "answer": 2,
+   "explanation": "Manual Handling Operations Regulations 1992. Good practice: avoid hazardous manual handling where reasonably practicable and use mechanical aids. Note: there is no single safe weight limit in law; risk depends on task, posture and frequency."
+  },
+  {
+   "id": "q091",
+   "topic": "PPE",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for ppe. Which is most accurate?",
+   "options": [
+    "A client's house rules with no legal status",
+    "The Highway Code",
+    "Building Regulations Part P only",
+    "Personal Protective Equipment at Work Regulations 1992"
+   ],
+   "answer": 3,
+   "explanation": "Personal Protective Equipment at Work Regulations 1992. Good practice: use PPE as a last resort after collective and engineering controls. Note: PPE must be suitable, maintained, and users trained; it does not remove the hazard."
+  },
+  {
+   "id": "q092",
+   "topic": "PPE",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for ppe?",
+   "options": [
+    "Put up a warning sign and take no further action",
+    "Wait for an incident before reviewing controls",
+    "Rely on experienced workers to look after themselves",
+    "Use ppe as a last resort after collective and engineering controls"
+   ],
+   "answer": 3,
+   "explanation": "Personal Protective Equipment at Work Regulations 1992. Good practice: use PPE as a last resort after collective and engineering controls. Note: PPE must be suitable, maintained, and users trained; it does not remove the hazard."
+  },
+  {
+   "id": "q093",
+   "topic": "PPE",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in ppe?",
+   "options": [
+    "Reviewing the risk assessment after a change",
+    "Issuing ppe without training, fitting or maintenance",
+    "Briefing the team before work starts",
+    "Recording inspections and acting on defects"
+   ],
+   "answer": 1,
+   "explanation": "Personal Protective Equipment at Work Regulations 1992. Good practice: use PPE as a last resort after collective and engineering controls. Note: PPE must be suitable, maintained, and users trained; it does not remove the hazard."
+  },
+  {
+   "id": "q094",
+   "topic": "PPE",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for ppe?",
+   "options": [
+    "Only act after HSE visits site",
+    "Provide ppe free of charge and replace damaged items",
+    "Leave it entirely to subcontractors with no monitoring",
+    "Keep plans private so workers cannot question them"
+   ],
+   "answer": 1,
+   "explanation": "Personal Protective Equipment at Work Regulations 1992. Good practice: use PPE as a last resort after collective and engineering controls. Note: PPE must be suitable, maintained, and users trained; it does not remove the hazard."
+  },
+  {
+   "id": "q095",
+   "topic": "PPE",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for ppe?",
+   "options": [
+    "Sign paperwork without checking the workface",
+    "Prioritise programme over every safety control",
+    "Discourage workers from raising concerns",
+    "Check ppe is worn, stored cleanly and defects are reported"
+   ],
+   "answer": 3,
+   "explanation": "Personal Protective Equipment at Work Regulations 1992. Good practice: use PPE as a last resort after collective and engineering controls. Note: PPE must be suitable, maintained, and users trained; it does not remove the hazard."
+  },
+  {
+   "id": "q096",
+   "topic": "PPE",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about ppe is correct?",
+   "options": [
+    "Verbal instructions always replace written assessments",
+    "Ppe must be suitable, maintained, and users trained; it does not remove the hazard",
+    "Agency workers are excluded from protection",
+    "It only matters on large sites over 100 workers"
+   ],
+   "answer": 1,
+   "explanation": "Personal Protective Equipment at Work Regulations 1992. Good practice: use PPE as a last resort after collective and engineering controls. Note: PPE must be suitable, maintained, and users trained; it does not remove the hazard."
+  },
+  {
+   "id": "q097",
+   "topic": "PPE",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why ppe controls matter. Best answer?",
+   "options": [
+    "Only managers need to understand them",
+    "Because the law requires it and the controls prevent foreseeable harm: use PPE as a last resort after collective and engineering controls",
+    "Only to pass an audit; they can be skipped when busy",
+    "They matter only after someone is hurt"
+   ],
+   "answer": 1,
+   "explanation": "Personal Protective Equipment at Work Regulations 1992. Good practice: use PPE as a last resort after collective and engineering controls. Note: PPE must be suitable, maintained, and users trained; it does not remove the hazard."
+  },
+  {
+   "id": "q098",
+   "topic": "PPE",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of ppe, you find controls missing. First action?",
+   "options": [
+    "Hide it until the client leaves",
+    "Photograph it and let work continue unchanged",
+    "Stop or make the work safe, then restore controls: use PPE as a last resort after collective and engineering controls",
+    "Blame the newest worker and carry on"
+   ],
+   "answer": 2,
+   "explanation": "Personal Protective Equipment at Work Regulations 1992. Good practice: use PPE as a last resort after collective and engineering controls. Note: PPE must be suitable, maintained, and users trained; it does not remove the hazard."
+  },
+  {
+   "id": "q099",
+   "topic": "PPE",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove ppe is managed?",
+   "options": [
+    "A verbal promise from a subcontractor",
+    "A current, task-specific record showing: use PPE as a last resort after collective and engineering controls",
+    "An undated generic poster in the cabin",
+    "Last year's assessment for a different site"
+   ],
+   "answer": 1,
+   "explanation": "Personal Protective Equipment at Work Regulations 1992. Good practice: use PPE as a last resort after collective and engineering controls. Note: PPE must be suitable, maintained, and users trained; it does not remove the hazard."
+  },
+  {
+   "id": "q100",
+   "topic": "Welfare facilities",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for welfare facilities. Which is most accurate?",
+   "options": [
+    "CDM 2015 Schedule 2",
+    "Building Regulations Part P only",
+    "The Highway Code",
+    "A client's house rules with no legal status"
+   ],
+   "answer": 0,
+   "explanation": "CDM 2015 Schedule 2. Good practice: provide toilets, washing facilities, drinking water, rest areas and changing facilities. Note: welfare must be provided from day one, including hot and cold or warm washing water."
+  },
+  {
+   "id": "q101",
+   "topic": "Welfare facilities",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for welfare facilities?",
+   "options": [
+    "Put up a warning sign and take no further action",
+    "Wait for an incident before reviewing controls",
+    "Provide toilets, washing facilities, drinking water, rest areas and changing facilities",
+    "Rely on experienced workers to look after themselves"
+   ],
+   "answer": 2,
+   "explanation": "CDM 2015 Schedule 2. Good practice: provide toilets, washing facilities, drinking water, rest areas and changing facilities. Note: welfare must be provided from day one, including hot and cold or warm washing water."
+  },
+  {
+   "id": "q102",
+   "topic": "Welfare facilities",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in welfare facilities?",
+   "options": [
+    "Recording inspections and acting on defects",
+    "Expecting workers to use a distant public toilet",
+    "Briefing the team before work starts",
+    "Reviewing the risk assessment after a change"
+   ],
+   "answer": 1,
+   "explanation": "CDM 2015 Schedule 2. Good practice: provide toilets, washing facilities, drinking water, rest areas and changing facilities. Note: welfare must be provided from day one, including hot and cold or warm washing water."
+  },
+  {
+   "id": "q103",
+   "topic": "Welfare facilities",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for welfare facilities?",
+   "options": [
+    "Leave it entirely to subcontractors with no monitoring",
+    "Keep plans private so workers cannot question them",
+    "Only act after HSE visits site",
+    "Plan welfare before work starts and maintain it throughout"
+   ],
+   "answer": 3,
+   "explanation": "CDM 2015 Schedule 2. Good practice: provide toilets, washing facilities, drinking water, rest areas and changing facilities. Note: welfare must be provided from day one, including hot and cold or warm washing water."
+  },
+  {
+   "id": "q104",
+   "topic": "Welfare facilities",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for welfare facilities?",
+   "options": [
+    "Prioritise programme over every safety control",
+    "Sign paperwork without checking the workface",
+    "Report dirty or broken welfare facilities the same day",
+    "Discourage workers from raising concerns"
+   ],
+   "answer": 2,
+   "explanation": "CDM 2015 Schedule 2. Good practice: provide toilets, washing facilities, drinking water, rest areas and changing facilities. Note: welfare must be provided from day one, including hot and cold or warm washing water."
+  },
+  {
+   "id": "q105",
+   "topic": "Welfare facilities",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about welfare facilities is correct?",
+   "options": [
+    "Agency workers are excluded from protection",
+    "It only matters on large sites over 100 workers",
+    "Verbal instructions always replace written assessments",
+    "Welfare must be provided from day one, including hot and cold or warm washing water"
+   ],
+   "answer": 3,
+   "explanation": "CDM 2015 Schedule 2. Good practice: provide toilets, washing facilities, drinking water, rest areas and changing facilities. Note: welfare must be provided from day one, including hot and cold or warm washing water."
+  },
+  {
+   "id": "q106",
+   "topic": "Welfare facilities",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why welfare facilities controls matter. Best answer?",
+   "options": [
+    "Only managers need to understand them",
+    "Only to pass an audit; they can be skipped when busy",
+    "Because the law requires it and the controls prevent foreseeable harm: provide toilets, washing facilities, drinking water, rest areas and changing facilities",
+    "They matter only after someone is hurt"
+   ],
+   "answer": 2,
+   "explanation": "CDM 2015 Schedule 2. Good practice: provide toilets, washing facilities, drinking water, rest areas and changing facilities. Note: welfare must be provided from day one, including hot and cold or warm washing water."
+  },
+  {
+   "id": "q107",
+   "topic": "Welfare facilities",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of welfare facilities, you find controls missing. First action?",
+   "options": [
+    "Blame the newest worker and carry on",
+    "Stop or make the work safe, then restore controls: provide toilets, washing facilities, drinking water, rest areas and changing facilities",
+    "Photograph it and let work continue unchanged",
+    "Hide it until the client leaves"
+   ],
+   "answer": 1,
+   "explanation": "CDM 2015 Schedule 2. Good practice: provide toilets, washing facilities, drinking water, rest areas and changing facilities. Note: welfare must be provided from day one, including hot and cold or warm washing water."
+  },
+  {
+   "id": "q108",
+   "topic": "Welfare facilities",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove welfare facilities is managed?",
+   "options": [
+    "A verbal promise from a subcontractor",
+    "An undated generic poster in the cabin",
+    "Last year's assessment for a different site",
+    "A current, task-specific record showing: provide toilets, washing facilities, drinking water, rest areas and changing facilities"
+   ],
+   "answer": 3,
+   "explanation": "CDM 2015 Schedule 2. Good practice: provide toilets, washing facilities, drinking water, rest areas and changing facilities. Note: welfare must be provided from day one, including hot and cold or warm washing water."
+  },
+  {
+   "id": "q109",
+   "topic": "Environment & waste",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for environment & waste. Which is most accurate?",
+   "options": [
+    "The Highway Code",
+    "Building Regulations Part P only",
+    "Environmental Protection Act 1990 duty of care",
+    "A client's house rules with no legal status"
+   ],
+   "answer": 2,
+   "explanation": "Environmental Protection Act 1990 duty of care. Good practice: segregate waste, use licensed carriers and keep waste transfer notes. Note: waste transfer notes must be kept for at least two years."
+  },
+  {
+   "id": "q110",
+   "topic": "Environment & waste",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for environment & waste?",
+   "options": [
+    "Segregate waste, use licensed carriers and keep waste transfer notes",
+    "Put up a warning sign and take no further action",
+    "Wait for an incident before reviewing controls",
+    "Rely on experienced workers to look after themselves"
+   ],
+   "answer": 0,
+   "explanation": "Environmental Protection Act 1990 duty of care. Good practice: segregate waste, use licensed carriers and keep waste transfer notes. Note: waste transfer notes must be kept for at least two years."
+  },
+  {
+   "id": "q111",
+   "topic": "Environment & waste",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in environment & waste?",
+   "options": [
+    "Recording inspections and acting on defects",
+    "Reviewing the risk assessment after a change",
+    "Burning waste on site to save skip costs",
+    "Briefing the team before work starts"
+   ],
+   "answer": 2,
+   "explanation": "Environmental Protection Act 1990 duty of care. Good practice: segregate waste, use licensed carriers and keep waste transfer notes. Note: waste transfer notes must be kept for at least two years."
+  },
+  {
+   "id": "q112",
+   "topic": "Environment & waste",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for environment & waste?",
+   "options": [
+    "Only act after HSE visits site",
+    "Plan waste streams and spill response before work starts",
+    "Leave it entirely to subcontractors with no monitoring",
+    "Keep plans private so workers cannot question them"
+   ],
+   "answer": 1,
+   "explanation": "Environmental Protection Act 1990 duty of care. Good practice: segregate waste, use licensed carriers and keep waste transfer notes. Note: waste transfer notes must be kept for at least two years."
+  },
+  {
+   "id": "q113",
+   "topic": "Environment & waste",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for environment & waste?",
+   "options": [
+    "Sign paperwork without checking the workface",
+    "Prioritise programme over every safety control",
+    "Discourage workers from raising concerns",
+    "Use drip trays under fuel storage and report spills immediately"
+   ],
+   "answer": 3,
+   "explanation": "Environmental Protection Act 1990 duty of care. Good practice: segregate waste, use licensed carriers and keep waste transfer notes. Note: waste transfer notes must be kept for at least two years."
+  },
+  {
+   "id": "q114",
+   "topic": "Environment & waste",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about environment & waste is correct?",
+   "options": [
+    "Waste transfer notes must be kept for at least two years",
+    "Verbal instructions always replace written assessments",
+    "It only matters on large sites over 100 workers",
+    "Agency workers are excluded from protection"
+   ],
+   "answer": 0,
+   "explanation": "Environmental Protection Act 1990 duty of care. Good practice: segregate waste, use licensed carriers and keep waste transfer notes. Note: waste transfer notes must be kept for at least two years."
+  },
+  {
+   "id": "q115",
+   "topic": "Environment & waste",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why environment & waste controls matter. Best answer?",
+   "options": [
+    "Only to pass an audit; they can be skipped when busy",
+    "Only managers need to understand them",
+    "Because the law requires it and the controls prevent foreseeable harm: segregate waste, use licensed carriers and keep waste transfer notes",
+    "They matter only after someone is hurt"
+   ],
+   "answer": 2,
+   "explanation": "Environmental Protection Act 1990 duty of care. Good practice: segregate waste, use licensed carriers and keep waste transfer notes. Note: waste transfer notes must be kept for at least two years."
+  },
+  {
+   "id": "q116",
+   "topic": "Environment & waste",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of environment & waste, you find controls missing. First action?",
+   "options": [
+    "Stop or make the work safe, then restore controls: segregate waste, use licensed carriers and keep waste transfer notes",
+    "Blame the newest worker and carry on",
+    "Hide it until the client leaves",
+    "Photograph it and let work continue unchanged"
+   ],
+   "answer": 0,
+   "explanation": "Environmental Protection Act 1990 duty of care. Good practice: segregate waste, use licensed carriers and keep waste transfer notes. Note: waste transfer notes must be kept for at least two years."
+  },
+  {
+   "id": "q117",
+   "topic": "Environment & waste",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove environment & waste is managed?",
+   "options": [
+    "An undated generic poster in the cabin",
+    "A current, task-specific record showing: segregate waste, use licensed carriers and keep waste transfer notes",
+    "A verbal promise from a subcontractor",
+    "Last year's assessment for a different site"
+   ],
+   "answer": 1,
+   "explanation": "Environmental Protection Act 1990 duty of care. Good practice: segregate waste, use licensed carriers and keep waste transfer notes. Note: waste transfer notes must be kept for at least two years."
+  },
+  {
+   "id": "q118",
+   "topic": "Leadership & culture",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for leadership & culture. Which is most accurate?",
+   "options": [
+    "Building Regulations Part P only",
+    "The Highway Code",
+    "A client's house rules with no legal status",
+    "HSE leadership guidance (INDG417)"
+   ],
+   "answer": 3,
+   "explanation": "HSE leadership guidance (INDG417). Good practice: visible leadership, worker involvement and consistent enforcement of standards. Note: a positive safety culture needs leadership, worker involvement and trust, not blame alone."
+  },
+  {
+   "id": "q119",
+   "topic": "Leadership & culture",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for leadership & culture?",
+   "options": [
+    "Put up a warning sign and take no further action",
+    "Rely on experienced workers to look after themselves",
+    "Wait for an incident before reviewing controls",
+    "Visible leadership, worker involvement and consistent enforcement of standards"
+   ],
+   "answer": 3,
+   "explanation": "HSE leadership guidance (INDG417). Good practice: visible leadership, worker involvement and consistent enforcement of standards. Note: a positive safety culture needs leadership, worker involvement and trust, not blame alone."
+  },
+  {
+   "id": "q120",
+   "topic": "Leadership & culture",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in leadership & culture?",
+   "options": [
+    "Reviewing the risk assessment after a change",
+    "Recording inspections and acting on defects",
+    "Briefing the team before work starts",
+    "Praising speed while ignoring unsafe shortcuts"
+   ],
+   "answer": 3,
+   "explanation": "HSE leadership guidance (INDG417). Good practice: visible leadership, worker involvement and consistent enforcement of standards. Note: a positive safety culture needs leadership, worker involvement and trust, not blame alone."
+  },
+  {
+   "id": "q121",
+   "topic": "Leadership & culture",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for leadership & culture?",
+   "options": [
+    "Set measurable objectives and review performance with the workforce",
+    "Only act after HSE visits site",
+    "Keep plans private so workers cannot question them",
+    "Leave it entirely to subcontractors with no monitoring"
+   ],
+   "answer": 0,
+   "explanation": "HSE leadership guidance (INDG417). Good practice: visible leadership, worker involvement and consistent enforcement of standards. Note: a positive safety culture needs leadership, worker involvement and trust, not blame alone."
+  },
+  {
+   "id": "q122",
+   "topic": "Leadership & culture",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for leadership & culture?",
+   "options": [
+    "Discourage workers from raising concerns",
+    "Sign paperwork without checking the workface",
+    "Prioritise programme over every safety control",
+    "Challenge unsafe behaviour positively and recognise good practice"
+   ],
+   "answer": 3,
+   "explanation": "HSE leadership guidance (INDG417). Good practice: visible leadership, worker involvement and consistent enforcement of standards. Note: a positive safety culture needs leadership, worker involvement and trust, not blame alone."
+  },
+  {
+   "id": "q123",
+   "topic": "Leadership & culture",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about leadership & culture is correct?",
+   "options": [
+    "It only matters on large sites over 100 workers",
+    "A positive safety culture needs leadership, worker involvement and trust, not blame alone",
+    "Agency workers are excluded from protection",
+    "Verbal instructions always replace written assessments"
+   ],
+   "answer": 1,
+   "explanation": "HSE leadership guidance (INDG417). Good practice: visible leadership, worker involvement and consistent enforcement of standards. Note: a positive safety culture needs leadership, worker involvement and trust, not blame alone."
+  },
+  {
+   "id": "q124",
+   "topic": "Leadership & culture",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why leadership & culture controls matter. Best answer?",
+   "options": [
+    "Only managers need to understand them",
+    "Only to pass an audit; they can be skipped when busy",
+    "Because the law requires it and the controls prevent foreseeable harm: visible leadership, worker involvement and consistent enforcement of standards",
+    "They matter only after someone is hurt"
+   ],
+   "answer": 2,
+   "explanation": "HSE leadership guidance (INDG417). Good practice: visible leadership, worker involvement and consistent enforcement of standards. Note: a positive safety culture needs leadership, worker involvement and trust, not blame alone."
+  },
+  {
+   "id": "q125",
+   "topic": "Leadership & culture",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of leadership & culture, you find controls missing. First action?",
+   "options": [
+    "Hide it until the client leaves",
+    "Photograph it and let work continue unchanged",
+    "Blame the newest worker and carry on",
+    "Stop or make the work safe, then restore controls: visible leadership, worker involvement and consistent enforcement of standards"
+   ],
+   "answer": 3,
+   "explanation": "HSE leadership guidance (INDG417). Good practice: visible leadership, worker involvement and consistent enforcement of standards. Note: a positive safety culture needs leadership, worker involvement and trust, not blame alone."
+  },
+  {
+   "id": "q126",
+   "topic": "Leadership & culture",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove leadership & culture is managed?",
+   "options": [
+    "An undated generic poster in the cabin",
+    "Last year's assessment for a different site",
+    "A current, task-specific record showing: visible leadership, worker involvement and consistent enforcement of standards",
+    "A verbal promise from a subcontractor"
+   ],
+   "answer": 2,
+   "explanation": "HSE leadership guidance (INDG417). Good practice: visible leadership, worker involvement and consistent enforcement of standards. Note: a positive safety culture needs leadership, worker involvement and trust, not blame alone."
+  },
+  {
+   "id": "q127",
+   "topic": "Accident investigation",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for accident investigation. Which is most accurate?",
+   "options": [
+    "RIDDOR 2013",
+    "Building Regulations Part P only",
+    "The Highway Code",
+    "A client's house rules with no legal status"
+   ],
+   "answer": 0,
+   "explanation": "RIDDOR 2013. Good practice: report specified injuries, diseases and dangerous occurrences to HSE. Note: over-7-day incapacitation injuries must be reported under RIDDOR within 15 days."
+  },
+  {
+   "id": "q128",
+   "topic": "Accident investigation",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for accident investigation?",
+   "options": [
+    "Report specified injuries, diseases and dangerous occurrences to hse",
+    "Put up a warning sign and take no further action",
+    "Wait for an incident before reviewing controls",
+    "Rely on experienced workers to look after themselves"
+   ],
+   "answer": 0,
+   "explanation": "RIDDOR 2013. Good practice: report specified injuries, diseases and dangerous occurrences to HSE. Note: over-7-day incapacitation injuries must be reported under RIDDOR within 15 days."
+  },
+  {
+   "id": "q129",
+   "topic": "Accident investigation",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in accident investigation?",
+   "options": [
+    "Briefing the team before work starts",
+    "Reviewing the risk assessment after a change",
+    "Moving evidence before recording the scene, except to make it safe",
+    "Recording inspections and acting on defects"
+   ],
+   "answer": 2,
+   "explanation": "RIDDOR 2013. Good practice: report specified injuries, diseases and dangerous occurrences to HSE. Note: over-7-day incapacitation injuries must be reported under RIDDOR within 15 days."
+  },
+  {
+   "id": "q130",
+   "topic": "Accident investigation",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for accident investigation?",
+   "options": [
+    "Investigate root causes and share lessons across sites",
+    "Only act after HSE visits site",
+    "Leave it entirely to subcontractors with no monitoring",
+    "Keep plans private so workers cannot question them"
+   ],
+   "answer": 0,
+   "explanation": "RIDDOR 2013. Good practice: report specified injuries, diseases and dangerous occurrences to HSE. Note: over-7-day incapacitation injuries must be reported under RIDDOR within 15 days."
+  },
+  {
+   "id": "q131",
+   "topic": "Accident investigation",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for accident investigation?",
+   "options": [
+    "Secure the scene, preserve evidence and take witness details",
+    "Discourage workers from raising concerns",
+    "Sign paperwork without checking the workface",
+    "Prioritise programme over every safety control"
+   ],
+   "answer": 0,
+   "explanation": "RIDDOR 2013. Good practice: report specified injuries, diseases and dangerous occurrences to HSE. Note: over-7-day incapacitation injuries must be reported under RIDDOR within 15 days."
+  },
+  {
+   "id": "q132",
+   "topic": "Accident investigation",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about accident investigation is correct?",
+   "options": [
+    "Agency workers are excluded from protection",
+    "Verbal instructions always replace written assessments",
+    "Over-7-day incapacitation injuries must be reported under riddor within 15 days",
+    "It only matters on large sites over 100 workers"
+   ],
+   "answer": 2,
+   "explanation": "RIDDOR 2013. Good practice: report specified injuries, diseases and dangerous occurrences to HSE. Note: over-7-day incapacitation injuries must be reported under RIDDOR within 15 days."
+  },
+  {
+   "id": "q133",
+   "topic": "Accident investigation",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why accident investigation controls matter. Best answer?",
+   "options": [
+    "Because the law requires it and the controls prevent foreseeable harm: report specified injuries, diseases and dangerous occurrences to HSE",
+    "They matter only after someone is hurt",
+    "Only managers need to understand them",
+    "Only to pass an audit; they can be skipped when busy"
+   ],
+   "answer": 0,
+   "explanation": "RIDDOR 2013. Good practice: report specified injuries, diseases and dangerous occurrences to HSE. Note: over-7-day incapacitation injuries must be reported under RIDDOR within 15 days."
+  },
+  {
+   "id": "q134",
+   "topic": "Accident investigation",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of accident investigation, you find controls missing. First action?",
+   "options": [
+    "Hide it until the client leaves",
+    "Stop or make the work safe, then restore controls: report specified injuries, diseases and dangerous occurrences to HSE",
+    "Photograph it and let work continue unchanged",
+    "Blame the newest worker and carry on"
+   ],
+   "answer": 1,
+   "explanation": "RIDDOR 2013. Good practice: report specified injuries, diseases and dangerous occurrences to HSE. Note: over-7-day incapacitation injuries must be reported under RIDDOR within 15 days."
+  },
+  {
+   "id": "q135",
+   "topic": "Accident investigation",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove accident investigation is managed?",
+   "options": [
+    "A verbal promise from a subcontractor",
+    "Last year's assessment for a different site",
+    "An undated generic poster in the cabin",
+    "A current, task-specific record showing: report specified injuries, diseases and dangerous occurrences to HSE"
+   ],
+   "answer": 3,
+   "explanation": "RIDDOR 2013. Good practice: report specified injuries, diseases and dangerous occurrences to HSE. Note: over-7-day incapacitation injuries must be reported under RIDDOR within 15 days."
+  },
+  {
+   "id": "q136",
+   "topic": "Permits to work",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for permits to work. Which is most accurate?",
+   "options": [
+    "Building Regulations Part P only",
+    "HSE permit-to-work guidance (HSG250)",
+    "The Highway Code",
+    "A client's house rules with no legal status"
+   ],
+   "answer": 1,
+   "explanation": "HSE permit-to-work guidance (HSG250). Good practice: use permits for high-risk work such as hot work, confined spaces and live electrical work. Note: a permit authorises specific work, at a specific place, for a specific time only."
+  },
+  {
+   "id": "q137",
+   "topic": "Permits to work",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for permits to work?",
+   "options": [
+    "Rely on experienced workers to look after themselves",
+    "Put up a warning sign and take no further action",
+    "Wait for an incident before reviewing controls",
+    "Use permits for high-risk work such as hot work, confined spaces and live electrical work"
+   ],
+   "answer": 3,
+   "explanation": "HSE permit-to-work guidance (HSG250). Good practice: use permits for high-risk work such as hot work, confined spaces and live electrical work. Note: a permit authorises specific work, at a specific place, for a specific time only."
+  },
+  {
+   "id": "q138",
+   "topic": "Permits to work",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in permits to work?",
+   "options": [
+    "Extending a permit verbally with no revalidation",
+    "Briefing the team before work starts",
+    "Reviewing the risk assessment after a change",
+    "Recording inspections and acting on defects"
+   ],
+   "answer": 0,
+   "explanation": "HSE permit-to-work guidance (HSG250). Good practice: use permits for high-risk work such as hot work, confined spaces and live electrical work. Note: a permit authorises specific work, at a specific place, for a specific time only."
+  },
+  {
+   "id": "q139",
+   "topic": "Permits to work",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for permits to work?",
+   "options": [
+    "Keep plans private so workers cannot question them",
+    "Only act after HSE visits site",
+    "Define permit issuers, acceptors and handback arrangements",
+    "Leave it entirely to subcontractors with no monitoring"
+   ],
+   "answer": 2,
+   "explanation": "HSE permit-to-work guidance (HSG250). Good practice: use permits for high-risk work such as hot work, confined spaces and live electrical work. Note: a permit authorises specific work, at a specific place, for a specific time only."
+  },
+  {
+   "id": "q140",
+   "topic": "Permits to work",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for permits to work?",
+   "options": [
+    "Sign paperwork without checking the workface",
+    "Prioritise programme over every safety control",
+    "Discourage workers from raising concerns",
+    "Check permit conditions at the workface before starting"
+   ],
+   "answer": 3,
+   "explanation": "HSE permit-to-work guidance (HSG250). Good practice: use permits for high-risk work such as hot work, confined spaces and live electrical work. Note: a permit authorises specific work, at a specific place, for a specific time only."
+  },
+  {
+   "id": "q141",
+   "topic": "Permits to work",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about permits to work is correct?",
+   "options": [
+    "Agency workers are excluded from protection",
+    "It only matters on large sites over 100 workers",
+    "Verbal instructions always replace written assessments",
+    "A permit authorises specific work, at a specific place, for a specific time only"
+   ],
+   "answer": 3,
+   "explanation": "HSE permit-to-work guidance (HSG250). Good practice: use permits for high-risk work such as hot work, confined spaces and live electrical work. Note: a permit authorises specific work, at a specific place, for a specific time only."
+  },
+  {
+   "id": "q142",
+   "topic": "Permits to work",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why permits to work controls matter. Best answer?",
+   "options": [
+    "Only to pass an audit; they can be skipped when busy",
+    "They matter only after someone is hurt",
+    "Only managers need to understand them",
+    "Because the law requires it and the controls prevent foreseeable harm: use permits for high-risk work such as hot work, confined spaces and live electrical work"
+   ],
+   "answer": 3,
+   "explanation": "HSE permit-to-work guidance (HSG250). Good practice: use permits for high-risk work such as hot work, confined spaces and live electrical work. Note: a permit authorises specific work, at a specific place, for a specific time only."
+  },
+  {
+   "id": "q143",
+   "topic": "Permits to work",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of permits to work, you find controls missing. First action?",
+   "options": [
+    "Hide it until the client leaves",
+    "Stop or make the work safe, then restore controls: use permits for high-risk work such as hot work, confined spaces and live electrical work",
+    "Photograph it and let work continue unchanged",
+    "Blame the newest worker and carry on"
+   ],
+   "answer": 1,
+   "explanation": "HSE permit-to-work guidance (HSG250). Good practice: use permits for high-risk work such as hot work, confined spaces and live electrical work. Note: a permit authorises specific work, at a specific place, for a specific time only."
+  },
+  {
+   "id": "q144",
+   "topic": "Permits to work",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove permits to work is managed?",
+   "options": [
+    "A current, task-specific record showing: use permits for high-risk work such as hot work, confined spaces and live electrical work",
+    "An undated generic poster in the cabin",
+    "Last year's assessment for a different site",
+    "A verbal promise from a subcontractor"
+   ],
+   "answer": 0,
+   "explanation": "HSE permit-to-work guidance (HSG250). Good practice: use permits for high-risk work such as hot work, confined spaces and live electrical work. Note: a permit authorises specific work, at a specific place, for a specific time only."
+  },
+  {
+   "id": "q145",
+   "topic": "Scaffolding",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for scaffolding. Which is most accurate?",
+   "options": [
+    "Work at Height Regulations 2005 and TG20 guidance",
+    "A client's house rules with no legal status",
+    "The Highway Code",
+    "Building Regulations Part P only"
+   ],
+   "answer": 0,
+   "explanation": "Work at Height Regulations 2005 and TG20 guidance. Good practice: erect, alter and dismantle scaffolds only by competent scaffolders to a recognised design. Note: scaffolds must be inspected before first use, every 7 days, and after any event likely to affect stability."
+  },
+  {
+   "id": "q146",
+   "topic": "Scaffolding",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for scaffolding?",
+   "options": [
+    "Rely on experienced workers to look after themselves",
+    "Wait for an incident before reviewing controls",
+    "Put up a warning sign and take no further action",
+    "Erect, alter and dismantle scaffolds only by competent scaffolders to a recognised design"
+   ],
+   "answer": 3,
+   "explanation": "Work at Height Regulations 2005 and TG20 guidance. Good practice: erect, alter and dismantle scaffolds only by competent scaffolders to a recognised design. Note: scaffolds must be inspected before first use, every 7 days, and after any event likely to affect stability."
+  },
+  {
+   "id": "q147",
+   "topic": "Scaffolding",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in scaffolding?",
+   "options": [
+    "Briefing the team before work starts",
+    "Reviewing the risk assessment after a change",
+    "Using an incomplete scaffold because boards are in place",
+    "Recording inspections and acting on defects"
+   ],
+   "answer": 2,
+   "explanation": "Work at Height Regulations 2005 and TG20 guidance. Good practice: erect, alter and dismantle scaffolds only by competent scaffolders to a recognised design. Note: scaffolds must be inspected before first use, every 7 days, and after any event likely to affect stability."
+  },
+  {
+   "id": "q148",
+   "topic": "Scaffolding",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for scaffolding?",
+   "options": [
+    "Keep plans private so workers cannot question them",
+    "Ensure scaffold inspections every 7 days and after alteration or bad weather",
+    "Leave it entirely to subcontractors with no monitoring",
+    "Only act after HSE visits site"
+   ],
+   "answer": 1,
+   "explanation": "Work at Height Regulations 2005 and TG20 guidance. Good practice: erect, alter and dismantle scaffolds only by competent scaffolders to a recognised design. Note: scaffolds must be inspected before first use, every 7 days, and after any event likely to affect stability."
+  },
+  {
+   "id": "q149",
+   "topic": "Scaffolding",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for scaffolding?",
+   "options": [
+    "Check the scaffold tag and never remove ties or guardrails",
+    "Discourage workers from raising concerns",
+    "Prioritise programme over every safety control",
+    "Sign paperwork without checking the workface"
+   ],
+   "answer": 0,
+   "explanation": "Work at Height Regulations 2005 and TG20 guidance. Good practice: erect, alter and dismantle scaffolds only by competent scaffolders to a recognised design. Note: scaffolds must be inspected before first use, every 7 days, and after any event likely to affect stability."
+  },
+  {
+   "id": "q150",
+   "topic": "Scaffolding",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about scaffolding is correct?",
+   "options": [
+    "Verbal instructions always replace written assessments",
+    "It only matters on large sites over 100 workers",
+    "Scaffolds must be inspected before first use, every 7 days, and after any event likely to affect stability",
+    "Agency workers are excluded from protection"
+   ],
+   "answer": 2,
+   "explanation": "Work at Height Regulations 2005 and TG20 guidance. Good practice: erect, alter and dismantle scaffolds only by competent scaffolders to a recognised design. Note: scaffolds must be inspected before first use, every 7 days, and after any event likely to affect stability."
+  },
+  {
+   "id": "q151",
+   "topic": "Scaffolding",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why scaffolding controls matter. Best answer?",
+   "options": [
+    "Only to pass an audit; they can be skipped when busy",
+    "Because the law requires it and the controls prevent foreseeable harm: erect, alter and dismantle scaffolds only by competent scaffolders to a recognised design",
+    "They matter only after someone is hurt",
+    "Only managers need to understand them"
+   ],
+   "answer": 1,
+   "explanation": "Work at Height Regulations 2005 and TG20 guidance. Good practice: erect, alter and dismantle scaffolds only by competent scaffolders to a recognised design. Note: scaffolds must be inspected before first use, every 7 days, and after any event likely to affect stability."
+  },
+  {
+   "id": "q152",
+   "topic": "Scaffolding",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of scaffolding, you find controls missing. First action?",
+   "options": [
+    "Hide it until the client leaves",
+    "Blame the newest worker and carry on",
+    "Photograph it and let work continue unchanged",
+    "Stop or make the work safe, then restore controls: erect, alter and dismantle scaffolds only by competent scaffolders to a recognised design"
+   ],
+   "answer": 3,
+   "explanation": "Work at Height Regulations 2005 and TG20 guidance. Good practice: erect, alter and dismantle scaffolds only by competent scaffolders to a recognised design. Note: scaffolds must be inspected before first use, every 7 days, and after any event likely to affect stability."
+  },
+  {
+   "id": "q153",
+   "topic": "Scaffolding",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove scaffolding is managed?",
+   "options": [
+    "An undated generic poster in the cabin",
+    "A current, task-specific record showing: erect, alter and dismantle scaffolds only by competent scaffolders to a recognised design",
+    "A verbal promise from a subcontractor",
+    "Last year's assessment for a different site"
+   ],
+   "answer": 1,
+   "explanation": "Work at Height Regulations 2005 and TG20 guidance. Good practice: erect, alter and dismantle scaffolds only by competent scaffolders to a recognised design. Note: scaffolds must be inspected before first use, every 7 days, and after any event likely to affect stability."
+  },
+  {
+   "id": "q154",
+   "topic": "Lifting operations",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for lifting operations. Which is most accurate?",
+   "options": [
+    "Lifting Operations and Lifting Equipment Regulations 1998 (LOLER)",
+    "Building Regulations Part P only",
+    "A client's house rules with no legal status",
+    "The Highway Code"
+   ],
+   "answer": 0,
+   "explanation": "Lifting Operations and Lifting Equipment Regulations 1998 (LOLER). Good practice: plan every lift, use competent appointed persons and thoroughly examined equipment. Note: lifting equipment for lifting people needs thorough examination every 6 months; other lifting equipment every 12 months."
+  },
+  {
+   "id": "q155",
+   "topic": "Lifting operations",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for lifting operations?",
+   "options": [
+    "Put up a warning sign and take no further action",
+    "Plan every lift, use competent appointed persons and thoroughly examined equipment",
+    "Wait for an incident before reviewing controls",
+    "Rely on experienced workers to look after themselves"
+   ],
+   "answer": 1,
+   "explanation": "Lifting Operations and Lifting Equipment Regulations 1998 (LOLER). Good practice: plan every lift, use competent appointed persons and thoroughly examined equipment. Note: lifting equipment for lifting people needs thorough examination every 6 months; other lifting equipment every 12 months."
+  },
+  {
+   "id": "q156",
+   "topic": "Lifting operations",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in lifting operations?",
+   "options": [
+    "Reviewing the risk assessment after a change",
+    "Briefing the team before work starts",
+    "Recording inspections and acting on defects",
+    "Lifting over occupied areas to save time"
+   ],
+   "answer": 3,
+   "explanation": "Lifting Operations and Lifting Equipment Regulations 1998 (LOLER). Good practice: plan every lift, use competent appointed persons and thoroughly examined equipment. Note: lifting equipment for lifting people needs thorough examination every 6 months; other lifting equipment every 12 months."
+  },
+  {
+   "id": "q157",
+   "topic": "Lifting operations",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for lifting operations?",
+   "options": [
+    "Leave it entirely to subcontractors with no monitoring",
+    "Only act after HSE visits site",
+    "Appoint an appointed person and approve lift plans",
+    "Keep plans private so workers cannot question them"
+   ],
+   "answer": 2,
+   "explanation": "Lifting Operations and Lifting Equipment Regulations 1998 (LOLER). Good practice: plan every lift, use competent appointed persons and thoroughly examined equipment. Note: lifting equipment for lifting people needs thorough examination every 6 months; other lifting equipment every 12 months."
+  },
+  {
+   "id": "q158",
+   "topic": "Lifting operations",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for lifting operations?",
+   "options": [
+    "Prioritise programme over every safety control",
+    "Keep exclusion zones clear and use a trained slinger/signaller",
+    "Sign paperwork without checking the workface",
+    "Discourage workers from raising concerns"
+   ],
+   "answer": 1,
+   "explanation": "Lifting Operations and Lifting Equipment Regulations 1998 (LOLER). Good practice: plan every lift, use competent appointed persons and thoroughly examined equipment. Note: lifting equipment for lifting people needs thorough examination every 6 months; other lifting equipment every 12 months."
+  },
+  {
+   "id": "q159",
+   "topic": "Lifting operations",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about lifting operations is correct?",
+   "options": [
+    "Lifting equipment for lifting people needs thorough examination every 6 months; other lifting equipment every 12 months",
+    "It only matters on large sites over 100 workers",
+    "Verbal instructions always replace written assessments",
+    "Agency workers are excluded from protection"
+   ],
+   "answer": 0,
+   "explanation": "Lifting Operations and Lifting Equipment Regulations 1998 (LOLER). Good practice: plan every lift, use competent appointed persons and thoroughly examined equipment. Note: lifting equipment for lifting people needs thorough examination every 6 months; other lifting equipment every 12 months."
+  },
+  {
+   "id": "q160",
+   "topic": "Lifting operations",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why lifting operations controls matter. Best answer?",
+   "options": [
+    "Only managers need to understand them",
+    "Because the law requires it and the controls prevent foreseeable harm: plan every lift, use competent appointed persons and thoroughly examined equipment",
+    "Only to pass an audit; they can be skipped when busy",
+    "They matter only after someone is hurt"
+   ],
+   "answer": 1,
+   "explanation": "Lifting Operations and Lifting Equipment Regulations 1998 (LOLER). Good practice: plan every lift, use competent appointed persons and thoroughly examined equipment. Note: lifting equipment for lifting people needs thorough examination every 6 months; other lifting equipment every 12 months."
+  },
+  {
+   "id": "q161",
+   "topic": "Lifting operations",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of lifting operations, you find controls missing. First action?",
+   "options": [
+    "Stop or make the work safe, then restore controls: plan every lift, use competent appointed persons and thoroughly examined equipment",
+    "Hide it until the client leaves",
+    "Blame the newest worker and carry on",
+    "Photograph it and let work continue unchanged"
+   ],
+   "answer": 0,
+   "explanation": "Lifting Operations and Lifting Equipment Regulations 1998 (LOLER). Good practice: plan every lift, use competent appointed persons and thoroughly examined equipment. Note: lifting equipment for lifting people needs thorough examination every 6 months; other lifting equipment every 12 months."
+  },
+  {
+   "id": "q162",
+   "topic": "Lifting operations",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove lifting operations is managed?",
+   "options": [
+    "An undated generic poster in the cabin",
+    "A current, task-specific record showing: plan every lift, use competent appointed persons and thoroughly examined equipment",
+    "A verbal promise from a subcontractor",
+    "Last year's assessment for a different site"
+   ],
+   "answer": 1,
+   "explanation": "Lifting Operations and Lifting Equipment Regulations 1998 (LOLER). Good practice: plan every lift, use competent appointed persons and thoroughly examined equipment. Note: lifting equipment for lifting people needs thorough examination every 6 months; other lifting equipment every 12 months."
+  },
+  {
+   "id": "q163",
+   "topic": "Confined spaces",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for confined spaces. Which is most accurate?",
+   "options": [
+    "Confined Spaces Regulations 1997",
+    "The Highway Code",
+    "A client's house rules with no legal status",
+    "Building Regulations Part P only"
+   ],
+   "answer": 0,
+   "explanation": "Confined Spaces Regulations 1997. Good practice: avoid entry where possible; if unavoidable use a safe system with testing, ventilation and rescue arrangements. Note: most confined-space deaths involve would-be rescuers; never enter without a planned rescue."
+  },
+  {
+   "id": "q164",
+   "topic": "Confined spaces",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for confined spaces?",
+   "options": [
+    "Rely on experienced workers to look after themselves",
+    "Put up a warning sign and take no further action",
+    "Wait for an incident before reviewing controls",
+    "Avoid entry where possible; if unavoidable use a safe system with testing, ventilation and rescue arrangements"
+   ],
+   "answer": 3,
+   "explanation": "Confined Spaces Regulations 1997. Good practice: avoid entry where possible; if unavoidable use a safe system with testing, ventilation and rescue arrangements. Note: most confined-space deaths involve would-be rescuers; never enter without a planned rescue."
+  },
+  {
+   "id": "q165",
+   "topic": "Confined spaces",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in confined spaces?",
+   "options": [
+    "Reviewing the risk assessment after a change",
+    "Entering to rescue a colleague without breathing apparatus or a rescue plan",
+    "Recording inspections and acting on defects",
+    "Briefing the team before work starts"
+   ],
+   "answer": 1,
+   "explanation": "Confined Spaces Regulations 1997. Good practice: avoid entry where possible; if unavoidable use a safe system with testing, ventilation and rescue arrangements. Note: most confined-space deaths involve would-be rescuers; never enter without a planned rescue."
+  },
+  {
+   "id": "q166",
+   "topic": "Confined spaces",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for confined spaces?",
+   "options": [
+    "Keep plans private so workers cannot question them",
+    "Only act after HSE visits site",
+    "Leave it entirely to subcontractors with no monitoring",
+    "Ensure rescue arrangements are in place before entry begins"
+   ],
+   "answer": 3,
+   "explanation": "Confined Spaces Regulations 1997. Good practice: avoid entry where possible; if unavoidable use a safe system with testing, ventilation and rescue arrangements. Note: most confined-space deaths involve would-be rescuers; never enter without a planned rescue."
+  },
+  {
+   "id": "q167",
+   "topic": "Confined spaces",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for confined spaces?",
+   "options": [
+    "Discourage workers from raising concerns",
+    "Prioritise programme over every safety control",
+    "Test the atmosphere before and during entry and maintain communications",
+    "Sign paperwork without checking the workface"
+   ],
+   "answer": 2,
+   "explanation": "Confined Spaces Regulations 1997. Good practice: avoid entry where possible; if unavoidable use a safe system with testing, ventilation and rescue arrangements. Note: most confined-space deaths involve would-be rescuers; never enter without a planned rescue."
+  },
+  {
+   "id": "q168",
+   "topic": "Confined spaces",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about confined spaces is correct?",
+   "options": [
+    "It only matters on large sites over 100 workers",
+    "Agency workers are excluded from protection",
+    "Most confined-space deaths involve would-be rescuers; never enter without a planned rescue",
+    "Verbal instructions always replace written assessments"
+   ],
+   "answer": 2,
+   "explanation": "Confined Spaces Regulations 1997. Good practice: avoid entry where possible; if unavoidable use a safe system with testing, ventilation and rescue arrangements. Note: most confined-space deaths involve would-be rescuers; never enter without a planned rescue."
+  },
+  {
+   "id": "q169",
+   "topic": "Confined spaces",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why confined spaces controls matter. Best answer?",
+   "options": [
+    "Only managers need to understand them",
+    "They matter only after someone is hurt",
+    "Because the law requires it and the controls prevent foreseeable harm: avoid entry where possible; if unavoidable use a safe system with testing, ventilation and rescue arrangements",
+    "Only to pass an audit; they can be skipped when busy"
+   ],
+   "answer": 2,
+   "explanation": "Confined Spaces Regulations 1997. Good practice: avoid entry where possible; if unavoidable use a safe system with testing, ventilation and rescue arrangements. Note: most confined-space deaths involve would-be rescuers; never enter without a planned rescue."
+  },
+  {
+   "id": "q170",
+   "topic": "Confined spaces",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of confined spaces, you find controls missing. First action?",
+   "options": [
+    "Blame the newest worker and carry on",
+    "Photograph it and let work continue unchanged",
+    "Stop or make the work safe, then restore controls: avoid entry where possible; if unavoidable use a safe system with testing, ventilation and rescue arrangements",
+    "Hide it until the client leaves"
+   ],
+   "answer": 2,
+   "explanation": "Confined Spaces Regulations 1997. Good practice: avoid entry where possible; if unavoidable use a safe system with testing, ventilation and rescue arrangements. Note: most confined-space deaths involve would-be rescuers; never enter without a planned rescue."
+  },
+  {
+   "id": "q171",
+   "topic": "Confined spaces",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove confined spaces is managed?",
+   "options": [
+    "A verbal promise from a subcontractor",
+    "Last year's assessment for a different site",
+    "An undated generic poster in the cabin",
+    "A current, task-specific record showing: avoid entry where possible; if unavoidable use a safe system with testing, ventilation and rescue arrangements"
+   ],
+   "answer": 3,
+   "explanation": "Confined Spaces Regulations 1997. Good practice: avoid entry where possible; if unavoidable use a safe system with testing, ventilation and rescue arrangements. Note: most confined-space deaths involve would-be rescuers; never enter without a planned rescue."
+  },
+  {
+   "id": "q172",
+   "topic": "Noise & vibration",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for noise & vibration. Which is most accurate?",
+   "options": [
+    "Control of Noise at Work Regulations 2005; Control of Vibration at Work Regulations 2005",
+    "A client's house rules with no legal status",
+    "The Highway Code",
+    "Building Regulations Part P only"
+   ],
+   "answer": 0,
+   "explanation": "Control of Noise at Work Regulations 2005; Control of Vibration at Work Regulations 2005. Good practice: reduce exposure at source, rotate tasks and provide hearing protection and health surveillance. Note: the upper exposure action value for noise is 85 dB(A) daily or weekly personal exposure."
+  },
+  {
+   "id": "q173",
+   "topic": "Noise & vibration",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for noise & vibration?",
+   "options": [
+    "Put up a warning sign and take no further action",
+    "Rely on experienced workers to look after themselves",
+    "Wait for an incident before reviewing controls",
+    "Reduce exposure at source, rotate tasks and provide hearing protection and health surveillance"
+   ],
+   "answer": 3,
+   "explanation": "Control of Noise at Work Regulations 2005; Control of Vibration at Work Regulations 2005. Good practice: reduce exposure at source, rotate tasks and provide hearing protection and health surveillance. Note: the upper exposure action value for noise is 85 dB(A) daily or weekly personal exposure."
+  },
+  {
+   "id": "q174",
+   "topic": "Noise & vibration",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in noise & vibration?",
+   "options": [
+    "Issuing ear defenders while ignoring a noisy process that can be enclosed",
+    "Reviewing the risk assessment after a change",
+    "Recording inspections and acting on defects",
+    "Briefing the team before work starts"
+   ],
+   "answer": 0,
+   "explanation": "Control of Noise at Work Regulations 2005; Control of Vibration at Work Regulations 2005. Good practice: reduce exposure at source, rotate tasks and provide hearing protection and health surveillance. Note: the upper exposure action value for noise is 85 dB(A) daily or weekly personal exposure."
+  },
+  {
+   "id": "q175",
+   "topic": "Noise & vibration",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for noise & vibration?",
+   "options": [
+    "Leave it entirely to subcontractors with no monitoring",
+    "Measure exposure and act at lower and upper exposure action values",
+    "Only act after HSE visits site",
+    "Keep plans private so workers cannot question them"
+   ],
+   "answer": 1,
+   "explanation": "Control of Noise at Work Regulations 2005; Control of Vibration at Work Regulations 2005. Good practice: reduce exposure at source, rotate tasks and provide hearing protection and health surveillance. Note: the upper exposure action value for noise is 85 dB(A) daily or weekly personal exposure."
+  },
+  {
+   "id": "q176",
+   "topic": "Noise & vibration",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for noise & vibration?",
+   "options": [
+    "Check tools are maintained and trigger times are managed",
+    "Discourage workers from raising concerns",
+    "Sign paperwork without checking the workface",
+    "Prioritise programme over every safety control"
+   ],
+   "answer": 0,
+   "explanation": "Control of Noise at Work Regulations 2005; Control of Vibration at Work Regulations 2005. Good practice: reduce exposure at source, rotate tasks and provide hearing protection and health surveillance. Note: the upper exposure action value for noise is 85 dB(A) daily or weekly personal exposure."
+  },
+  {
+   "id": "q177",
+   "topic": "Noise & vibration",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about noise & vibration is correct?",
+   "options": [
+    "Agency workers are excluded from protection",
+    "It only matters on large sites over 100 workers",
+    "The upper exposure action value for noise is 85 db(a) daily or weekly personal exposure",
+    "Verbal instructions always replace written assessments"
+   ],
+   "answer": 2,
+   "explanation": "Control of Noise at Work Regulations 2005; Control of Vibration at Work Regulations 2005. Good practice: reduce exposure at source, rotate tasks and provide hearing protection and health surveillance. Note: the upper exposure action value for noise is 85 dB(A) daily or weekly personal exposure."
+  },
+  {
+   "id": "q178",
+   "topic": "Noise & vibration",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why noise & vibration controls matter. Best answer?",
+   "options": [
+    "Because the law requires it and the controls prevent foreseeable harm: reduce exposure at source, rotate tasks and provide hearing protection and health surveillance",
+    "Only to pass an audit; they can be skipped when busy",
+    "Only managers need to understand them",
+    "They matter only after someone is hurt"
+   ],
+   "answer": 0,
+   "explanation": "Control of Noise at Work Regulations 2005; Control of Vibration at Work Regulations 2005. Good practice: reduce exposure at source, rotate tasks and provide hearing protection and health surveillance. Note: the upper exposure action value for noise is 85 dB(A) daily or weekly personal exposure."
+  },
+  {
+   "id": "q179",
+   "topic": "Noise & vibration",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of noise & vibration, you find controls missing. First action?",
+   "options": [
+    "Photograph it and let work continue unchanged",
+    "Hide it until the client leaves",
+    "Blame the newest worker and carry on",
+    "Stop or make the work safe, then restore controls: reduce exposure at source, rotate tasks and provide hearing protection and health surveillance"
+   ],
+   "answer": 3,
+   "explanation": "Control of Noise at Work Regulations 2005; Control of Vibration at Work Regulations 2005. Good practice: reduce exposure at source, rotate tasks and provide hearing protection and health surveillance. Note: the upper exposure action value for noise is 85 dB(A) daily or weekly personal exposure."
+  },
+  {
+   "id": "q180",
+   "topic": "Noise & vibration",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove noise & vibration is managed?",
+   "options": [
+    "An undated generic poster in the cabin",
+    "Last year's assessment for a different site",
+    "A verbal promise from a subcontractor",
+    "A current, task-specific record showing: reduce exposure at source, rotate tasks and provide hearing protection and health surveillance"
+   ],
+   "answer": 3,
+   "explanation": "Control of Noise at Work Regulations 2005; Control of Vibration at Work Regulations 2005. Good practice: reduce exposure at source, rotate tasks and provide hearing protection and health surveillance. Note: the upper exposure action value for noise is 85 dB(A) daily or weekly personal exposure."
+  },
+  {
+   "id": "q181",
+   "topic": "Asbestos",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for asbestos. Which is most accurate?",
+   "options": [
+    "Building Regulations Part P only",
+    "Control of Asbestos Regulations 2012",
+    "The Highway Code",
+    "A client's house rules with no legal status"
+   ],
+   "answer": 1,
+   "explanation": "Control of Asbestos Regulations 2012. Good practice: survey before work, presume asbestos where unsure and use licensed contractors for high-risk work. Note: asbestos was banned in the UK in 1999 but remains in many older buildings."
+  },
+  {
+   "id": "q182",
+   "topic": "Asbestos",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for asbestos?",
+   "options": [
+    "Survey before work, presume asbestos where unsure and use licensed contractors for high-risk work",
+    "Put up a warning sign and take no further action",
+    "Wait for an incident before reviewing controls",
+    "Rely on experienced workers to look after themselves"
+   ],
+   "answer": 0,
+   "explanation": "Control of Asbestos Regulations 2012. Good practice: survey before work, presume asbestos where unsure and use licensed contractors for high-risk work. Note: asbestos was banned in the UK in 1999 but remains in many older buildings."
+  },
+  {
+   "id": "q183",
+   "topic": "Asbestos",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in asbestos?",
+   "options": [
+    "Briefing the team before work starts",
+    "Drilling into unknown board material to check what it is",
+    "Recording inspections and acting on defects",
+    "Reviewing the risk assessment after a change"
+   ],
+   "answer": 1,
+   "explanation": "Control of Asbestos Regulations 2012. Good practice: survey before work, presume asbestos where unsure and use licensed contractors for high-risk work. Note: asbestos was banned in the UK in 1999 but remains in many older buildings."
+  },
+  {
+   "id": "q184",
+   "topic": "Asbestos",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for asbestos?",
+   "options": [
+    "Keep plans private so workers cannot question them",
+    "Only act after HSE visits site",
+    "Leave it entirely to subcontractors with no monitoring",
+    "Commission refurbishment/demolition surveys before intrusive work"
+   ],
+   "answer": 3,
+   "explanation": "Control of Asbestos Regulations 2012. Good practice: survey before work, presume asbestos where unsure and use licensed contractors for high-risk work. Note: asbestos was banned in the UK in 1999 but remains in many older buildings."
+  },
+  {
+   "id": "q185",
+   "topic": "Asbestos",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for asbestos?",
+   "options": [
+    "Stop work and report suspect material immediately",
+    "Sign paperwork without checking the workface",
+    "Prioritise programme over every safety control",
+    "Discourage workers from raising concerns"
+   ],
+   "answer": 0,
+   "explanation": "Control of Asbestos Regulations 2012. Good practice: survey before work, presume asbestos where unsure and use licensed contractors for high-risk work. Note: asbestos was banned in the UK in 1999 but remains in many older buildings."
+  },
+  {
+   "id": "q186",
+   "topic": "Asbestos",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about asbestos is correct?",
+   "options": [
+    "Verbal instructions always replace written assessments",
+    "Agency workers are excluded from protection",
+    "It only matters on large sites over 100 workers",
+    "Asbestos was banned in the uk in 1999 but remains in many older buildings"
+   ],
+   "answer": 3,
+   "explanation": "Control of Asbestos Regulations 2012. Good practice: survey before work, presume asbestos where unsure and use licensed contractors for high-risk work. Note: asbestos was banned in the UK in 1999 but remains in many older buildings."
+  },
+  {
+   "id": "q187",
+   "topic": "Asbestos",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why asbestos controls matter. Best answer?",
+   "options": [
+    "Only to pass an audit; they can be skipped when busy",
+    "They matter only after someone is hurt",
+    "Only managers need to understand them",
+    "Because the law requires it and the controls prevent foreseeable harm: survey before work, presume asbestos where unsure and use licensed contractors for high-risk work"
+   ],
+   "answer": 3,
+   "explanation": "Control of Asbestos Regulations 2012. Good practice: survey before work, presume asbestos where unsure and use licensed contractors for high-risk work. Note: asbestos was banned in the UK in 1999 but remains in many older buildings."
+  },
+  {
+   "id": "q188",
+   "topic": "Asbestos",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of asbestos, you find controls missing. First action?",
+   "options": [
+    "Hide it until the client leaves",
+    "Blame the newest worker and carry on",
+    "Photograph it and let work continue unchanged",
+    "Stop or make the work safe, then restore controls: survey before work, presume asbestos where unsure and use licensed contractors for high-risk work"
+   ],
+   "answer": 3,
+   "explanation": "Control of Asbestos Regulations 2012. Good practice: survey before work, presume asbestos where unsure and use licensed contractors for high-risk work. Note: asbestos was banned in the UK in 1999 but remains in many older buildings."
+  },
+  {
+   "id": "q189",
+   "topic": "Asbestos",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove asbestos is managed?",
+   "options": [
+    "A current, task-specific record showing: survey before work, presume asbestos where unsure and use licensed contractors for high-risk work",
+    "An undated generic poster in the cabin",
+    "A verbal promise from a subcontractor",
+    "Last year's assessment for a different site"
+   ],
+   "answer": 0,
+   "explanation": "Control of Asbestos Regulations 2012. Good practice: survey before work, presume asbestos where unsure and use licensed contractors for high-risk work. Note: asbestos was banned in the UK in 1999 but remains in many older buildings."
+  },
+  {
+   "id": "q190",
+   "topic": "First aid",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for first aid. Which is most accurate?",
+   "options": [
+    "A client's house rules with no legal status",
+    "The Highway Code",
+    "Health and Safety (First-Aid) Regulations 1981",
+    "Building Regulations Part P only"
+   ],
+   "answer": 2,
+   "explanation": "Health and Safety (First-Aid) Regulations 1981. Good practice: assess needs and provide trained first aiders, equipment and facilities. Note: provision is based on a needs assessment: numbers, hazards, remoteness and shift patterns."
+  },
+  {
+   "id": "q191",
+   "topic": "First aid",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for first aid?",
+   "options": [
+    "Assess needs and provide trained first aiders, equipment and facilities",
+    "Wait for an incident before reviewing controls",
+    "Put up a warning sign and take no further action",
+    "Rely on experienced workers to look after themselves"
+   ],
+   "answer": 0,
+   "explanation": "Health and Safety (First-Aid) Regulations 1981. Good practice: assess needs and provide trained first aiders, equipment and facilities. Note: provision is based on a needs assessment: numbers, hazards, remoteness and shift patterns."
+  },
+  {
+   "id": "q192",
+   "topic": "First aid",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in first aid?",
+   "options": [
+    "Recording inspections and acting on defects",
+    "Assuming the nearest hospital removes the need for first aid on site",
+    "Reviewing the risk assessment after a change",
+    "Briefing the team before work starts"
+   ],
+   "answer": 1,
+   "explanation": "Health and Safety (First-Aid) Regulations 1981. Good practice: assess needs and provide trained first aiders, equipment and facilities. Note: provision is based on a needs assessment: numbers, hazards, remoteness and shift patterns."
+  },
+  {
+   "id": "q193",
+   "topic": "First aid",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for first aid?",
+   "options": [
+    "Only act after HSE visits site",
+    "Leave it entirely to subcontractors with no monitoring",
+    "Review first-aid provision as site size and risks change",
+    "Keep plans private so workers cannot question them"
+   ],
+   "answer": 2,
+   "explanation": "Health and Safety (First-Aid) Regulations 1981. Good practice: assess needs and provide trained first aiders, equipment and facilities. Note: provision is based on a needs assessment: numbers, hazards, remoteness and shift patterns."
+  },
+  {
+   "id": "q194",
+   "topic": "First aid",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for first aid?",
+   "options": [
+    "Discourage workers from raising concerns",
+    "Prioritise programme over every safety control",
+    "Sign paperwork without checking the workface",
+    "Know first aiders, kit locations and emergency procedures"
+   ],
+   "answer": 3,
+   "explanation": "Health and Safety (First-Aid) Regulations 1981. Good practice: assess needs and provide trained first aiders, equipment and facilities. Note: provision is based on a needs assessment: numbers, hazards, remoteness and shift patterns."
+  },
+  {
+   "id": "q195",
+   "topic": "First aid",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about first aid is correct?",
+   "options": [
+    "Provision is based on a needs assessment: numbers, hazards, remoteness and shift patterns",
+    "Verbal instructions always replace written assessments",
+    "It only matters on large sites over 100 workers",
+    "Agency workers are excluded from protection"
+   ],
+   "answer": 0,
+   "explanation": "Health and Safety (First-Aid) Regulations 1981. Good practice: assess needs and provide trained first aiders, equipment and facilities. Note: provision is based on a needs assessment: numbers, hazards, remoteness and shift patterns."
+  },
+  {
+   "id": "q196",
+   "topic": "First aid",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why first aid controls matter. Best answer?",
+   "options": [
+    "Only to pass an audit; they can be skipped when busy",
+    "Only managers need to understand them",
+    "They matter only after someone is hurt",
+    "Because the law requires it and the controls prevent foreseeable harm: assess needs and provide trained first aiders, equipment and facilities"
+   ],
+   "answer": 3,
+   "explanation": "Health and Safety (First-Aid) Regulations 1981. Good practice: assess needs and provide trained first aiders, equipment and facilities. Note: provision is based on a needs assessment: numbers, hazards, remoteness and shift patterns."
+  },
+  {
+   "id": "q197",
+   "topic": "First aid",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of first aid, you find controls missing. First action?",
+   "options": [
+    "Blame the newest worker and carry on",
+    "Stop or make the work safe, then restore controls: assess needs and provide trained first aiders, equipment and facilities",
+    "Hide it until the client leaves",
+    "Photograph it and let work continue unchanged"
+   ],
+   "answer": 1,
+   "explanation": "Health and Safety (First-Aid) Regulations 1981. Good practice: assess needs and provide trained first aiders, equipment and facilities. Note: provision is based on a needs assessment: numbers, hazards, remoteness and shift patterns."
+  },
+  {
+   "id": "q198",
+   "topic": "First aid",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove first aid is managed?",
+   "options": [
+    "An undated generic poster in the cabin",
+    "A verbal promise from a subcontractor",
+    "A current, task-specific record showing: assess needs and provide trained first aiders, equipment and facilities",
+    "Last year's assessment for a different site"
+   ],
+   "answer": 2,
+   "explanation": "Health and Safety (First-Aid) Regulations 1981. Good practice: assess needs and provide trained first aiders, equipment and facilities. Note: provision is based on a needs assessment: numbers, hazards, remoteness and shift patterns."
+  },
+  {
+   "id": "q199",
+   "topic": "Temporary works",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for temporary works. Which is most accurate?",
+   "options": [
+    "A client's house rules with no legal status",
+    "BS 5975 temporary works guidance",
+    "The Highway Code",
+    "Building Regulations Part P only"
+   ],
+   "answer": 1,
+   "explanation": "BS 5975 temporary works guidance. Good practice: design, check and inspect temporary works with a named Temporary Works Coordinator. Note: temporary works need design, independent check where required, and inspection before loading."
+  },
+  {
+   "id": "q200",
+   "topic": "Temporary works",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for temporary works?",
+   "options": [
+    "Design, check and inspect temporary works with a named temporary works coordinator",
+    "Rely on experienced workers to look after themselves",
+    "Wait for an incident before reviewing controls",
+    "Put up a warning sign and take no further action"
+   ],
+   "answer": 0,
+   "explanation": "BS 5975 temporary works guidance. Good practice: design, check and inspect temporary works with a named Temporary Works Coordinator. Note: temporary works need design, independent check where required, and inspection before loading."
+  },
+  {
+   "id": "q201",
+   "topic": "Temporary works",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in temporary works?",
+   "options": [
+    "Briefing the team before work starts",
+    "Recording inspections and acting on defects",
+    "Loading formwork before concrete has reached required strength",
+    "Reviewing the risk assessment after a change"
+   ],
+   "answer": 2,
+   "explanation": "BS 5975 temporary works guidance. Good practice: design, check and inspect temporary works with a named Temporary Works Coordinator. Note: temporary works need design, independent check where required, and inspection before loading."
+  },
+  {
+   "id": "q202",
+   "topic": "Temporary works",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for temporary works?",
+   "options": [
+    "Keep plans private so workers cannot question them",
+    "Appoint twc and ensure design briefs and checks are documented",
+    "Leave it entirely to subcontractors with no monitoring",
+    "Only act after HSE visits site"
+   ],
+   "answer": 1,
+   "explanation": "BS 5975 temporary works guidance. Good practice: design, check and inspect temporary works with a named Temporary Works Coordinator. Note: temporary works need design, independent check where required, and inspection before loading."
+  },
+  {
+   "id": "q203",
+   "topic": "Temporary works",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for temporary works?",
+   "options": [
+    "Discourage workers from raising concerns",
+    "Prioritise programme over every safety control",
+    "Sign paperwork without checking the workface",
+    "Follow the permit to load/strike and report damage or movement"
+   ],
+   "answer": 3,
+   "explanation": "BS 5975 temporary works guidance. Good practice: design, check and inspect temporary works with a named Temporary Works Coordinator. Note: temporary works need design, independent check where required, and inspection before loading."
+  },
+  {
+   "id": "q204",
+   "topic": "Temporary works",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about temporary works is correct?",
+   "options": [
+    "Temporary works need design, independent check where required, and inspection before loading",
+    "Verbal instructions always replace written assessments",
+    "Agency workers are excluded from protection",
+    "It only matters on large sites over 100 workers"
+   ],
+   "answer": 0,
+   "explanation": "BS 5975 temporary works guidance. Good practice: design, check and inspect temporary works with a named Temporary Works Coordinator. Note: temporary works need design, independent check where required, and inspection before loading."
+  },
+  {
+   "id": "q205",
+   "topic": "Temporary works",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why temporary works controls matter. Best answer?",
+   "options": [
+    "Only to pass an audit; they can be skipped when busy",
+    "Because the law requires it and the controls prevent foreseeable harm: design, check and inspect temporary works with a named Temporary Works Coordinator",
+    "They matter only after someone is hurt",
+    "Only managers need to understand them"
+   ],
+   "answer": 1,
+   "explanation": "BS 5975 temporary works guidance. Good practice: design, check and inspect temporary works with a named Temporary Works Coordinator. Note: temporary works need design, independent check where required, and inspection before loading."
+  },
+  {
+   "id": "q206",
+   "topic": "Temporary works",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of temporary works, you find controls missing. First action?",
+   "options": [
+    "Hide it until the client leaves",
+    "Blame the newest worker and carry on",
+    "Stop or make the work safe, then restore controls: design, check and inspect temporary works with a named Temporary Works Coordinator",
+    "Photograph it and let work continue unchanged"
+   ],
+   "answer": 2,
+   "explanation": "BS 5975 temporary works guidance. Good practice: design, check and inspect temporary works with a named Temporary Works Coordinator. Note: temporary works need design, independent check where required, and inspection before loading."
+  },
+  {
+   "id": "q207",
+   "topic": "Temporary works",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove temporary works is managed?",
+   "options": [
+    "Last year's assessment for a different site",
+    "A current, task-specific record showing: design, check and inspect temporary works with a named Temporary Works Coordinator",
+    "A verbal promise from a subcontractor",
+    "An undated generic poster in the cabin"
+   ],
+   "answer": 1,
+   "explanation": "BS 5975 temporary works guidance. Good practice: design, check and inspect temporary works with a named Temporary Works Coordinator. Note: temporary works need design, independent check where required, and inspection before loading."
+  },
+  {
+   "id": "q208",
+   "topic": "Behaviour & communication",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A manager or supervisor is asked what the key legal basis is for behaviour & communication. Which is most accurate?",
+   "options": [
+    "HSE worker involvement guidance",
+    "The Highway Code",
+    "A client's house rules with no legal status",
+    "Building Regulations Part P only"
+   ],
+   "answer": 0,
+   "explanation": "HSE worker involvement guidance. Good practice: consult workers, give clear briefings and confirm understanding, including language needs. Note: employers must consult employees on health and safety matters that affect them."
+  },
+  {
+   "id": "q209",
+   "topic": "Behaviour & communication",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "On site, which control best reflects good practice for behaviour & communication?",
+   "options": [
+    "Put up a warning sign and take no further action",
+    "Wait for an incident before reviewing controls",
+    "Consult workers, give clear briefings and confirm understanding, including language needs",
+    "Rely on experienced workers to look after themselves"
+   ],
+   "answer": 2,
+   "explanation": "HSE worker involvement guidance. Good practice: consult workers, give clear briefings and confirm understanding, including language needs. Note: employers must consult employees on health and safety matters that affect them."
+  },
+  {
+   "id": "q210",
+   "topic": "Behaviour & communication",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which of these is a common failure a site supervisor must prevent in behaviour & communication?",
+   "options": [
+    "Recording inspections and acting on defects",
+    "Briefing the team before work starts",
+    "Giving a toolbox talk nobody can hear or understand",
+    "Reviewing the risk assessment after a change"
+   ],
+   "answer": 2,
+   "explanation": "HSE worker involvement guidance. Good practice: consult workers, give clear briefings and confirm understanding, including language needs. Note: employers must consult employees on health and safety matters that affect them."
+  },
+  {
+   "id": "q211",
+   "topic": "Behaviour & communication",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "What is the manager-level responsibility for behaviour & communication?",
+   "options": [
+    "Consult safety representatives and act on feedback",
+    "Leave it entirely to subcontractors with no monitoring",
+    "Keep plans private so workers cannot question them",
+    "Only act after HSE visits site"
+   ],
+   "answer": 0,
+   "explanation": "HSE worker involvement guidance. Good practice: consult workers, give clear briefings and confirm understanding, including language needs. Note: employers must consult employees on health and safety matters that affect them."
+  },
+  {
+   "id": "q212",
+   "topic": "Behaviour & communication",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "What should a supervisor do day-to-day for behaviour & communication?",
+   "options": [
+    "Deliver toolbox talks, check understanding and record attendance",
+    "Prioritise programme over every safety control",
+    "Discourage workers from raising concerns",
+    "Sign paperwork without checking the workface"
+   ],
+   "answer": 0,
+   "explanation": "HSE worker involvement guidance. Good practice: consult workers, give clear briefings and confirm understanding, including language needs. Note: employers must consult employees on health and safety matters that affect them."
+  },
+  {
+   "id": "q213",
+   "topic": "Behaviour & communication",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which statement about behaviour & communication is correct?",
+   "options": [
+    "It only matters on large sites over 100 workers",
+    "Verbal instructions always replace written assessments",
+    "Employers must consult employees on health and safety matters that affect them",
+    "Agency workers are excluded from protection"
+   ],
+   "answer": 2,
+   "explanation": "HSE worker involvement guidance. Good practice: consult workers, give clear briefings and confirm understanding, including language needs. Note: employers must consult employees on health and safety matters that affect them."
+  },
+  {
+   "id": "q214",
+   "topic": "Behaviour & communication",
+   "tracks": [
+    "smsts",
+    "sssts",
+    "refresher"
+   ],
+   "question": "A new starter asks why behaviour & communication controls matter. Best answer?",
+   "options": [
+    "Only managers need to understand them",
+    "Because the law requires it and the controls prevent foreseeable harm: consult workers, give clear briefings and confirm understanding, including language needs",
+    "Only to pass an audit; they can be skipped when busy",
+    "They matter only after someone is hurt"
+   ],
+   "answer": 1,
+   "explanation": "HSE worker involvement guidance. Good practice: consult workers, give clear briefings and confirm understanding, including language needs. Note: employers must consult employees on health and safety matters that affect them."
+  },
+  {
+   "id": "q215",
+   "topic": "Behaviour & communication",
+   "tracks": [
+    "smsts",
+    "refresher"
+   ],
+   "question": "During an inspection of behaviour & communication, you find controls missing. First action?",
+   "options": [
+    "Blame the newest worker and carry on",
+    "Stop or make the work safe, then restore controls: consult workers, give clear briefings and confirm understanding, including language needs",
+    "Photograph it and let work continue unchanged",
+    "Hide it until the client leaves"
+   ],
+   "answer": 1,
+   "explanation": "HSE worker involvement guidance. Good practice: consult workers, give clear briefings and confirm understanding, including language needs. Note: employers must consult employees on health and safety matters that affect them."
+  },
+  {
+   "id": "q216",
+   "topic": "Behaviour & communication",
+   "tracks": [
+    "sssts",
+    "refresher"
+   ],
+   "question": "Which document or record most helps prove behaviour & communication is managed?",
+   "options": [
+    "An undated generic poster in the cabin",
+    "A verbal promise from a subcontractor",
+    "A current, task-specific record showing: consult workers, give clear briefings and confirm understanding, including language needs",
+    "Last year's assessment for a different site"
+   ],
+   "answer": 2,
+   "explanation": "HSE worker involvement guidance. Good practice: consult workers, give clear briefings and confirm understanding, including language needs. Note: employers must consult employees on health and safety matters that affect them."
+  }
+ ]
+}

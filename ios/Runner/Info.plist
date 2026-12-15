@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleDisplayName</key><string>SMSTS SSSTS Prep</string>
+<key>CFBundleName</key><string>smsts_sssts</string>
+<key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+<key>CFBundleShortVersionString</key><string>$(FLUTTER_BUILD_NAME)</string>
+<key>CFBundleVersion</key><string>$(FLUTTER_BUILD_NUMBER)</string>
+<key>NSUserTrackingUsageDescription</key><string>We use advertising data to show relevant ads in the free version. Premium removes ads.</string>
+<key>GADApplicationIdentifier</key><string>ca-app-pub-3940256099942544~1458002511</string>
+<key>UILaunchStoryboardName</key><string>LaunchScreen</string>
+<key>UIMainStoryboardFile</key><string>Main</string>
+</dict></plist>

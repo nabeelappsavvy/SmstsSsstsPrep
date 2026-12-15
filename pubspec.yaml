@@ -1,0 +1,24 @@
+name: smsts_sssts
+description: SMSTS + SSSTS Test Prep — independent UK site safety practice.
+publish_to: "none"
+version: 1.0.0+1
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.3.2
+  url_launcher: ^6.3.0
+  # Prod wiring owed (guarded placeholders in lib/services/): google_mobile_ads,
+  # purchases_flutter (RevenueCat), firebase_core/analytics/crashlytics/remote_config,
+  # flutter_local_notifications. Add pinned versions at console step; app must
+  # run with TEST/unconfigured IDs until then (see CONSOLE.md).
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/questions.json
