@@ -50,17 +50,20 @@ class Home extends StatefulWidget {
 
 class _HomeState extends State<Home> {
   List<Q> bank = [];
+  bool bankError = false;
   String track = 'smsts';
   Map<String, int> answered = {}, correct = {}, bestMock = {};
   @override
   void initState() {
     super.initState();
-    loadBank().then((b) => setState(() => bank = b));
+    loadBank().then((b) { if (mounted) setState(() => bank = b); })
+        .catchError((_) { if (mounted) setState(() => bankError = true); });
     _loadProgress();
   }
 
   Future<void> _loadProgress() async {
     final p = await SharedPreferences.getInstance();
+    if (!mounted) return;
     setState(() {
       for (final t in ['smsts', 'sssts', 'refresher']) {
         answered[t] = p.getInt('ans_$t') ?? 0;
@@ -72,7 +75,7 @@ class _HomeState extends State<Home> {
 
   List<Q> get pool => bank.where((q) => q.tracks.contains(track)).toList();
   String label(String t) =>
-      {'smsts': 'SMSTS Manager', 'sssts': 'SSSTS Supervisor', 'refresher': 'Refresher'}[t]!;
+      {'smsts': 'SMSTS', 'sssts': 'SSSTS', 'refresher': 'Refresher'}[t]!;
 
   void _go(Widget w) => Navigator.push(c(), MaterialPageRoute(builder: (_) => w))
       .then((_) => _loadProgress());
@@ -87,6 +90,7 @@ class _HomeState extends State<Home> {
               onPressed: () => _go(const Settings()))]),
       body: ListView(padding: const EdgeInsets.all(16), children: [
         const Text('UK site safety practice', style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
+        if (bankError) const Card(child: ListTile(title: Text('Questions failed to load'), subtitle: Text('Please restart the app.'))),
         const SizedBox(height: 12),
         SegmentedButton<String>(
           segments: ['smsts', 'sssts', 'refresher']
@@ -115,9 +119,7 @@ class _HomeState extends State<Home> {
         const SizedBox(height: 8),
         OutlinedButton(onPressed: () => _go(const Paywall()),
             child: const Text('Go Premium — no ads, unlimited mocks')),
-        if (Services.shouldShowAds)
-          const Padding(padding: EdgeInsets.only(top: 16),
-              child: SizedBox(height: 60, child: Center(child: Text('Ad (adaptive banner)')))),
+        // Adaptive banner mounts here once AdMob prod units land (free only).
         const Padding(padding: EdgeInsets.only(top: 24),
             child: Text(AppConfig.disclaimer, style: TextStyle(fontSize: 12))),
       ]),
@@ -155,6 +157,7 @@ class _QuizState extends State<Quiz> {
   void dispose() { timer?.cancel(); super.dispose(); }
 
   Future<void> _finish() async {
+    if (done) return;
     timer?.cancel();
     final score = qs.asMap().entries.where((e) => picks[e.key] == e.value.answer).length;
     final p = await SharedPreferences.getInstance();
@@ -185,6 +188,10 @@ class _QuizState extends State<Quiz> {
               subtitle: Text('Correct: ${e.value.options[e.value.answer]}\n${e.value.explanation}'))])),
           FilledButton(onPressed: () => Navigator.pop(context), child: const Text('Done')),
         ]));
+    }
+    if (qs.isEmpty) {
+      return Scaffold(appBar: AppBar(title: const Text('Practice')),
+        body: const Center(child: Text('No questions available for this track yet.')));
     }
     final q = qs[i];
     return Scaffold(
@@ -239,6 +246,10 @@ class _FlashcardsState extends State<Flashcards> {
   @override
   Widget build(BuildContext context) {
     final topics = {for (final q in widget.pool) q.topic: q}.values.toList();
+    if (topics.isEmpty) {
+      return Scaffold(appBar: AppBar(title: const Text('Flashcards')),
+        body: const Center(child: Text('No flashcards available yet.')));
+    }
     final q = topics[i % topics.length];
     return Scaffold(appBar: AppBar(title: const Text('Flashcards')),
       body: Padding(padding: const EdgeInsets.all(16), child: Column(children: [
@@ -262,6 +273,9 @@ Future<void> _open(String url) async {
   if (await canLaunchUrl(u)) await launchUrl(u, mode: LaunchMode.externalApplication);
 }
 
+void _premiumUnavailable(BuildContext context) =>
+    ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+        content: Text('Premium is not available yet. Practice stays free.')));
 class Paywall extends StatelessWidget {
   const Paywall({super.key});
   @override
@@ -270,14 +284,14 @@ class Paywall extends StatelessWidget {
     body: ListView(padding: const EdgeInsets.all(16), children: [
       const Text('Unlimited mocks. Zero ads.', style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold)),
       const SizedBox(height: 16),
-      Card(child: ListTile(title: const Text('Monthly — £7.99/month'),
+      Card(child: ListTile(title: const Text('Monthly premium'),
           subtitle: const Text('Auto-renews until cancelled in store settings.'),
-          trailing: FilledButton(onPressed: () {}, child: const Text('Subscribe')))),
-      Card(child: ListTile(title: const Text('Lifetime — £19.99 once'),
+          trailing: FilledButton(onPressed: () => _premiumUnavailable(context), child: const Text('Subscribe')))),
+      Card(child: ListTile(title: const Text('Lifetime premium'),
           subtitle: const Text('One payment, premium forever.'),
-          trailing: FilledButton(onPressed: () {}, child: const Text('Buy')))),
-      TextButton(onPressed: () {}, child: const Text('Restore purchases')),
-      const Text('Prices shown are UK fallbacks; your store shows localised prices. '
+          trailing: FilledButton(onPressed: () => _premiumUnavailable(context), child: const Text('Buy')))),
+      TextButton(onPressed: () => _premiumUnavailable(context), child: const Text('Restore purchases')),
+      const Text('Your store will show the localised price before you confirm. '
           'Payment charged to your store account. Manage or cancel anytime in store settings.'),
       Wrap(children: [
         TextButton(onPressed: () => _open(AppConfig.termsUrl), child: const Text('Terms')),
@@ -304,13 +318,18 @@ class _SettingsState extends State<Settings> {
           trailing: TextButton(onPressed: () => Navigator.push(context,
               MaterialPageRoute(builder: (_) => const Paywall())), child: const Text('Upgrade'))),
       SwitchListTile(title: const Text('Daily study reminder (19:00)'), value: reminder,
-          onChanged: (v) { setState(() => reminder = v); Services.scheduleRetentionIfEligible(v); }),
+          onChanged: (v) {
+            // Fail-closed: never claim a reminder is set until the
+            // notification service + premium state are wired.
+            ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+                content: Text('Daily reminders are not available yet.')));
+          }),
       ListTile(title: const Text('Terms'), onTap: () => _open(AppConfig.termsUrl)),
       ListTile(title: const Text('Privacy'), onTap: () => _open(AppConfig.privacyUrl)),
-      ListTile(title: const Text('Restore purchases'), onTap: () {}),
+      ListTile(title: const Text('Restore purchases'), onTap: () => _premiumUnavailable(context)),
       const ListTile(title: Text('About SMSTS / SSSTS'),
           subtitle: Text('SSSTS is for site supervisors; SMSTS is for site managers; '
               'refresher courses update both. ${AppConfig.disclaimer}')),
-      const ListTile(title: Text('Version 1.0.0+1')),
+      const ListTile(title: Text('Version 1.0.1+2')),
     ]));
 }

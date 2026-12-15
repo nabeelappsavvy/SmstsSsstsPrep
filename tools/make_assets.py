@@ -32,23 +32,37 @@ def icon(size=1024):
     return im
 icon().save(OUT/"icon-1024.png")
 icon(512).save(OUT/"icon-512-play.png")
-HEADLINES=["SMSTS + SSSTS\nin one app","216 practice questions,\nexplained","Timed mock\nexams","Flashcards for\nthe key facts","Track your\nreadiness","Supervisor, manager\n& refresher"]
+HEADLINES=["SMSTS + SSSTS\nin one app","216 practice\nquestions, explained","Timed mock\nexams","Flashcards for\nthe key facts","Track your\nreadiness","Supervisor, manager\n& refresher"]
+ROWS=[["SMSTS  •  SSSTS  •  Refresher","Practice 10 questions","Timed mock exam","Flashcards"],
+["Health & safety law","CDM 2015","Working at height","Every answer explained"],
+["25 questions","45-minute timer","Flag for review","Score + full review"],
+["24 topic cards","Tap to reveal","Know it / still learning","Key facts, fast"],
+["Questions answered","% correct","Best mock score","Progress per track"],
+["SSSTS Supervisor","SMSTS Manager","Refresher","One app, three tracks"]]
+def fit_font(draw, text, max_w, start):
+    sz=start
+    while sz>10:
+        f=font(sz)
+        if all(draw.textlength(line,font=f)<=max_w for line in text.split("\n")):
+            return f
+        sz-=4
+    return font(sz)
 FORMATS={"iphone-6.9":(1290,2796),"ipad-13":(2064,2752),"play-phone":(1080,1920),
          "play-7in":(1200,1920),"play-10in":(1600,2560)}
 for name,(w,h) in FORMATS.items():
     for i,head in enumerate(HEADLINES,1):
         im=Image.new("RGB",(w,h),NAVY); d=ImageDraw.Draw(im)
         union_jack(d,0,0,w,int(h*0.10))
-        d.multiline_text((w/2,h*0.20),head,font=font(int(w*0.085)),fill=WHITE,anchor="mm",align="center")
+        d.multiline_text((w/2,h*0.20),head,font=fit_font(d,head,w*0.88,int(w*0.085)),fill=WHITE,anchor="mm",align="center",spacing=int(w*0.02))
         # phone-card mock of app UI (no paywall/ads in frame)
         cx,cy,cw,ch=w*0.14,h*0.34,w*0.72,h*0.52
         d.rounded_rectangle([cx,cy,cx+cw,cy+ch],radius=int(w*0.04),fill=WHITE)
         d.text((cx+cw/2,cy+ch*0.10),"SMSTS + SSSTS",font=font(int(w*0.045)),fill=NAVY,anchor="mm")
-        for j,t in enumerate(["Practice 10 questions","Timed mock exam","Flashcards","Progress: 82% correct"]):
+        for j,t in enumerate(ROWS[i-1]):
             yy=cy+ch*(0.24+j*0.17)
             d.rounded_rectangle([cx+cw*0.08,yy,cx+cw*0.92,yy+ch*0.12],radius=int(w*0.02),
                                 fill=(232,238,250) if j<3 else (255,243,205))
-            d.text((cx+cw/2,yy+ch*0.06),t,font=font(int(w*0.032)),fill=NAVY,anchor="mm")
+            d.text((cx+cw/2,yy+ch*0.06),t,font=fit_font(d,t,cw*0.78,int(w*0.032)),fill=NAVY,anchor="mm")
         d.text((w/2,h*0.93),"Independent study aid — not CITB",font=font(int(w*0.028)),fill=(180,195,225),anchor="mm")
         im.save(SHOTS/f"{name}-{i}.png")
 print("assets done", len(list(SHOTS.glob('*.png'))), "screenshots")

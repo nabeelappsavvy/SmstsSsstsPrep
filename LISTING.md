@@ -1,10 +1,10 @@
 # LISTING DRAFT — SMSTS + SSSTS (en-GB primary)
-⚠️ GARY ASO SPEC OWED — draft only, do not submit on this copy.
+Gary ASO spec set 2026-12-15 (GATE-2026-12-15.md) — still do not submit: consoles + real-UI screenshots owed.
 
 ## Apple
 - Name (30): `SMSTS SSSTS Test Prep UK` (24)
-- Subtitle (30): `CITB Site Safety Practice` — Gary to verify nominative use
-- Keywords (100): smsts,sssts,citb,site safety,supervisor,manager,refresher,construction,health safety,mock test
+- Subtitle (30): `Supervisor & Manager Practice` (29) — CITB removed (trademark/generic door)
+- Keywords (100): smsts,sssts,site safety,supervisor,manager,refresher,mock exam,flashcards,construction (86)
 - Promo: Supervisor, manager & refresher practice in one app — 216
   explained questions, timed mocks and flashcards.
 
@@ -19,14 +19,14 @@ syllabus topics: health & safety law, CDM 2015, risk assessment, working
 at height, excavations, scaffolding, lifting, COSHH, fire, electricity,
 asbestos and more. 216 original practice questions with explanations,
 timed mock exams, flashcards and progress tracking. Free to start;
-Premium removes ads and unlocks unlimited mocks (£7.99/month or £19.99
-lifetime, cancel anytime).
+Premium removes ads and unlocks unlimited mocks (monthly or lifetime,
+cancel anytime; store shows localised price).
 
 Independent study aid. Not affiliated with or endorsed by CITB. Questions
 are original and based on public syllabus topics; they are not CITB exam
 questions.
 
 ## Owed
-Gary keyword/title spec + hard pass, localised en-GB screenshots all
-formats, Pixel pass, hard visual zoom, age rating, privacy labels
-(Advertising Yes), support/privacy URLs live.
+Consoles, real-UI localised en-GB screenshots all formats + re-zoom,
+Pixel pass on device, age rating, privacy labels (Advertising Yes),
+support/privacy URLs live.
