@@ -2,7 +2,7 @@
 /// build must have real AdMob/RC/Firebase IDs and usingTestAdIds=false.
 class AppConfig {
   static const bundleId = 'com.rs.smsts';
-  static const buildNumber = 2;
+  static const buildNumber = 3;
   static const usingTestAdIds = true; // TODO console: false with prod units
   static const admobAppIdAndroid = 'ca-app-pub-3940256099942544~3347511713'; // TEST
   static const admobAppIdIos = 'ca-app-pub-3940256099942544~1458002511'; // TEST

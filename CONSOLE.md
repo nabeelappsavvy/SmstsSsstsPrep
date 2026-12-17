@@ -34,3 +34,8 @@ NO store submission in this task. Nothing deleted.
 ## Policy notes
 Nominative SMSTS/SSSTS only, no CITB branding, disclaimer in listing +
 app. No copied questions. No rating reset. Crown rules N/A.
+
+- Asset Guard 2026-12-16: identity verified vs this record, registered
+  in apps/asset-guard/registry.json, scanner exit 0 (33 apps). Registry-
+  update gate applies same-run on any source/icon/ID change; no submit
+  on scanner exit != 0.

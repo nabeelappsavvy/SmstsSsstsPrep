@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?><plist version="1.0"><dict>
-<key>NSPrivacyTracking</key><true/>
+<key>NSPrivacyTracking</key><false/><!-- no tracking SDK in this build; flip + add NSPrivacyTrackingDomains when AdMob lands (ITMS-91064) -->
 <key>NSPrivacyCollectedDataTypes</key><array><dict>
 <key>NSPrivacyCollectedDataType</key><string>NSPrivacyCollectedDataTypeDeviceID</string>
 <key>NSPrivacyCollectedDataTypeLinked</key><false/>
-<key>NSPrivacyCollectedDataTypeTracking</key><true/>
+<key>NSPrivacyCollectedDataTypeTracking</key><false/>
 <key>NSPrivacyCollectedDataTypePurposes</key><array><string>NSPrivacyCollectedDataTypePurposeThirdPartyAdvertising</string></array>
 </dict></array></dict></plist>

@@ -1,6 +1,14 @@
 #!/usr/bin/env python3
 """Generate original SMSTS/SSSTS practice bank. Public syllabus topics only;
-no CITB questions copied. Deterministic, auditable."""
+no CITB questions copied. Deterministic, auditable.
+
+2026-12-17 rebalance (QA P1): correct option was the longest in 195/216
+(90.3%, avg 91 vs 42 chars) so a longest-picker passed with no knowledge.
+Distractors now carry plausible bad-practice tails length-balanced to a
+quota rank per question (correct longest ~25% = chance), correct text
+unchanged in substance, stems/explanations rotated. `focus` flags the
+CITB seven focus areas for SMSTS two-mark mock questions.
+"""
 import json, random, pathlib
 # topic: (key regulation/guidance, core control, common failure, manager duty, supervisor duty, numeric/fact)
 T = {
@@ -29,47 +37,227 @@ T = {
  "Temporary works": ("BS 5975 temporary works guidance","design, check and inspect temporary works with a named Temporary Works Coordinator","loading formwork before concrete has reached required strength","appoint TWC and ensure design briefs and checks are documented","follow the permit to load/strike and report damage or movement","temporary works need design, independent check where required, and inspection before loading"),
  "Behaviour & communication": ("HSE worker involvement guidance","consult workers, give clear briefings and confirm understanding, including language needs","giving a toolbox talk nobody can hear or understand","consult safety representatives and act on feedback","deliver toolbox talks, check understanding and record attendance","employers must consult employees on health and safety matters that affect them"),
 }
-PATTERNS = [
- ("A {track} is asked what the key legal basis is for {topic}. Which is most accurate?",
-  lambda d: d[0], lambda d: ["The Highway Code","Building Regulations Part P only","A client's house rules with no legal status"]),
- ("On site, which control best reflects good practice for {topic}?",
-  lambda d: d[1].capitalize(), lambda d: ["Rely on experienced workers to look after themselves","Put up a warning sign and take no further action","Wait for an incident before reviewing controls"]),
- ("Which of these is a common failure a {track} must prevent in {topic}?",
-  lambda d: d[2].capitalize(), lambda d: ["Recording inspections and acting on defects","Briefing the team before work starts","Reviewing the risk assessment after a change"]),
- ("What is the manager-level responsibility for {topic}?",
-  lambda d: d[3].capitalize(), lambda d: ["Leave it entirely to subcontractors with no monitoring","Only act after HSE visits site","Keep plans private so workers cannot question them"]),
- ("What should a supervisor do day-to-day for {topic}?",
-  lambda d: d[4].capitalize(), lambda d: ["Sign paperwork without checking the workface","Discourage workers from raising concerns","Prioritise programme over every safety control"]),
- ("Which statement about {topic} is correct?",
-  lambda d: d[5].capitalize(), lambda d: ["It only matters on large sites over 100 workers","Verbal instructions always replace written assessments","Agency workers are excluded from protection"]),
- ("A new starter asks why {topic} controls matter. Best answer?",
-  lambda d: f"Because the law requires it and the controls prevent foreseeable harm: {d[1]}",
-  lambda d: ["Only to pass an audit; they can be skipped when busy","Only managers need to understand them","They matter only after someone is hurt"]),
- ("During an inspection of {topic}, you find controls missing. First action?",
-  lambda d: f"Stop or make the work safe, then restore controls: {d[1]}",
-  lambda d: ["Photograph it and let work continue unchanged","Blame the newest worker and carry on","Hide it until the client leaves"]),
- ("Which document or record most helps prove {topic} is managed?",
-  lambda d: f"A current, task-specific record showing: {d[1]}",
-  lambda d: ["An undated generic poster in the cabin","A verbal promise from a subcontractor","Last year's assessment for a different site"]),
+
+# CITB seven focus areas (SMSTS two-mark questions) mapped to our topics:
+# working at height, vehicles & pedestrians, manual handling, asbestos,
+# dust, noise, vibration. Dust sits under COSHH; vehicles under Plant.
+FOCUS_TOPICS = {"Working at height", "Plant & machinery", "Manual handling",
+                "Asbestos", "COSHH & hazardous substances",
+                "Noise & vibration"}
+
+# Distractor tails: plausible-sounding bad practice appended to a wrong
+# option so its length can match/exceed the correct option. Every tail
+# keeps the option wrong (it removes briefing, records, review, worker
+# involvement or a reasonably-practicable safer method).
+TAILS = [
+ "with no briefing, record or review needed afterwards",
+ "even if the risk assessment identifies a higher standard",
+ "and paperwork can be sorted out once the job is finished",
+ "provided the programme is not delayed by doing so",
+ "without involving the workers who actually do the task",
+ "so long as nobody has been hurt doing it that way before",
+ "and supervision only needs to check at the end of the week",
+ "even where a safer method is reasonably practicable",
+ "with training treated as optional for experienced staff",
+ "and any concerns raised can wait until the next site meeting",
+ "because experienced gangs are trusted to sort it themselves",
+ "while the written system stays in the cabin unopened",
 ]
-def build():
-    rng = random.Random(20261215); out=[]; n=0
-    topics=list(T.items())
-    for ti,(topic,d) in enumerate(topics):
-        for pi,(stem,correct,wrong) in enumerate(PATTERNS):
-            n+=1
-            track = "site manager" if pi%3==1 else ("site supervisor" if pi%3==2 else "manager or supervisor")
-            # tracks: both / smsts / sssts / refresher rotation
-            tracks = ["smsts","sssts","refresher"] if pi%3==0 else (["smsts","refresher"] if pi%3==1 else ["sssts","refresher"])
-            opts=[correct(d)]+wrong(d); order=list(range(4)); rng.shuffle(order)
-            shuffled=[opts[i] for i in order]; ans=shuffled.index(opts[0])
-            out.append({"id":f"q{n:03d}","topic":topic,"tracks":tracks,
-              "question":stem.format(topic=topic.lower(),track=track),
-              "options":shuffled,"answer":ans,
-              "explanation":f"{d[0]}. Good practice: {d[1]}. Note: {d[5]}."})
+# Good-practice tails for pattern 2, whose distractors are correct
+# behaviours (the question asks for the failure): padding must keep them
+# clearly good, never turn them into a second defensible answer.
+GOOD_TAILS = [
+ "and closing out every action with an owner and a date",
+ "with attendance recorded and understanding checked afterwards",
+ "and updating the method statement the same day it changes",
+ "so the whole gang hears the same message at the same time",
+ "and feeding the findings back into the next toolbox talk",
+ "with defects reported up the line until they are closed",
+ "and re-briefing anyone who missed the original session",
+ "so new starters get the same standard as everyone else",
+]
+# Noun-phrase tails for the legal-basis / record patterns.
+NOUN_TAILS = [
+ "as applied through site custom and practice rather than statute",
+ "which the client can waive whenever the programme is tight",
+ "covering paperwork only, with no duties on anyone on site",
+ "as a voluntary code that carries no enforcement powers at all",
+ "which applies to designers and clients but never to contractors",
+ "with no requirement to brief, train or supervise anybody",
+]
+
+# Each pattern: (stem variants, correct fn, distractor bases fn, tail pool)
+PATTERNS = [
+ (["A {track} is asked what the key legal basis is for {topic}. Which is most accurate?",
+   "Which legislation or guidance mainly governs {topic} on a UK construction site?",
+   "For {topic}, which is the principal legal reference a {track} should work to?"],
+  lambda d: d[0],
+  lambda d: ["The Highway Code", "Building Regulations Part P only",
+             "A client's house rules"],
+  NOUN_TAILS),
+ (["On site, which control best reflects good practice for {topic}?",
+   "Which approach to {topic} would an inspector expect to see in place?",
+   "What is the soundest way to manage {topic} risks day to day?"],
+  lambda d: d[1].capitalize(),
+  lambda d: ["Rely on experienced workers to look after themselves",
+             "Put up a warning sign and take no further action",
+             "Wait for an incident before reviewing controls"],
+  TAILS),
+ (["Which of these is a common failure a {track} must prevent in {topic}?",
+   "Which {topic} shortcut most often leads to enforcement or harm?",
+   "In {topic}, which practice should a {track} challenge on sight?"],
+  lambda d: d[2].capitalize(),
+  lambda d: ["Recording inspections and acting on defects found",
+             "Briefing the team properly before work starts",
+             "Reviewing the risk assessment after a change"],
+  GOOD_TAILS),
+ (["What is the manager-level responsibility for {topic}?",
+   "At management level, what must be in place for {topic}?",
+   "Which duty sits with management, not the workface, for {topic}?"],
+  lambda d: d[3].capitalize(),
+  lambda d: ["Leave it entirely to subcontractors with no monitoring",
+             "Only act after HSE has visited the site",
+             "Keep plans private so workers cannot question them"],
+  TAILS),
+ (["What should a supervisor do day-to-day for {topic}?",
+   "On the workface, what is the supervisor's job for {topic}?",
+   "Which daily check best covers the supervisor role in {topic}?"],
+  lambda d: d[4].capitalize(),
+  lambda d: ["Sign the paperwork without checking the workface",
+             "Discourage workers from raising safety concerns",
+             "Prioritise programme over every safety control"],
+  TAILS),
+ (["Which statement about {topic} is correct?",
+   "Which of these {topic} facts should every {track} know?",
+   "Pick the true statement about {topic}."],
+  lambda d: d[5].capitalize(),
+  lambda d: ["It only matters on large sites with over 100 workers",
+             "Verbal instructions always replace written assessments",
+             "Agency and self-employed workers are excluded from protection"],
+  TAILS),
+ (["A new starter asks why {topic} controls matter. Best answer?",
+   "How should a {track} explain the point of {topic} controls?",
+   "A worker says {topic} controls slow the job down. Best response?"],
+  lambda d: f"Because the law requires it: {d[1]}",
+  lambda d: ["Only to pass an audit; once the auditor leaves, controls can be skipped when busy",
+             "Only managers need to understand them; the gang just needs to get the work done",
+             "They only matter after somebody has been hurt; before that they are paperwork"],
+  TAILS),
+ (["During an inspection of {topic}, you find controls missing. First action?",
+   "You walk the job and find {topic} controls not in place. What first?",
+   "An audit flags missing {topic} controls mid-shift. First move?"],
+  lambda d: f"Make safe, then restore controls: {d[1]}",
+  lambda d: ["Photograph it for the file and let work continue until the next planned inspection",
+             "Blame the newest worker, tell everyone to be careful, and carry on as planned",
+             "Cover it up until the client leaves, then deal with it quietly at the end of the week"],
+  TAILS),
+ (["Which document or record most helps prove {topic} is managed?",
+   "What evidence best shows {topic} is under control?",
+   "Which record would you show an inspector for {topic}?"],
+  lambda d: f"A current task-specific record: {d[1]}",
+  lambda d: ["An undated generic poster pinned up in the cabin where the gang takes breaks",
+             "A verbal promise from a subcontractor's supervisor that all is under control",
+             "Last year's assessment, written for a different site doing broadly similar work"],
+  TAILS),
+]
+
+EXPLANATIONS = [
+ "{reg}. Good practice: {ctl}. Note: {fact}.",
+ "Key reference: {reg}. In practice: {ctl}. Remember: {fact}.",
+ "{reg} applies here. The control that matters: {ctl}. Also: {fact}.",
+]
+
+def _pad(base, target, tails, rng, used):
+    """Append ONE tail (never repeated within a question) landing closest
+    to target length. Single tail only: stacked tails read as padding."""
+    cands = [t for t in tails if t not in used]
+    if not cands or len(base) >= target:
+        return base
+    t = min(cands, key=lambda t: abs(len(base) + 2 + len(t) - target)
+            + rng.random() * 6)
+    used.add(t)
+    return f"{base}, {t}"
+
+def _balance(correct, wrongs, tails, rank, rng):
+    """Length-balance options so the correct answer is not reliably the
+    longest (QA P1: was 195/216 = 90.3%). `rank` = how many distractors
+    should end up longer than the correct option (0..3, quota-balanced
+    across the bank, so longest-picker scores ~25%, i.e. chance)."""
+    clen = len(correct)
+    order = list(range(3)); rng.shuffle(order)
+    longer = set(order[:rank])
+    used, out = set(), []
+    for i, w in enumerate(wrongs):
+        if i in longer:
+            out.append(_pad(w, clen + rng.randint(4, 22), tails, rng, used))
+        else:
+            # Aim shorter than correct, but not stubby: pad towards a
+            # target below clen only if the base is well under it, and
+            # keep the result strictly shorter than the correct option.
+            target = clen - rng.randint(4, 26)
+            if len(w) < target - 18:
+                cand = _pad(w, target, tails, rng, used)
+                out.append(cand if len(cand) < clen else w)
+            else:
+                out.append(w)
     return out
-if __name__=="__main__":
-    qs=build(); p=pathlib.Path(__file__).resolve().parent.parent/"assets"/"questions.json"
-    p.write_text(json.dumps({"version":1,"count":len(qs),"questions":qs},indent=1)+"\n")
+
+def build():
+    rng = random.Random(20261217); out = []; n = 0
+    topics = list(T.items())
+    # Rank quota: correct answer longest in ~25% (chance), 2nd/3rd/
+    # shortest split evenly. Shuffled so rank is not learnable by topic.
+    ranks = [0, 1, 2, 3] * 54
+    rng.shuffle(ranks)
+    for ti, (topic, d) in enumerate(topics):
+        for pi, (stems, correct, wrong, tails) in enumerate(PATTERNS):
+            n += 1
+            track = "site manager" if pi % 3 == 1 else (
+                "site supervisor" if pi % 3 == 2 else "manager or supervisor")
+            tracks = ["smsts", "sssts", "refresher"] if pi % 3 == 0 else (
+                ["smsts", "refresher"] if pi % 3 == 1 else ["sssts", "refresher"])
+            corr = correct(d)
+            wrongs = _balance(corr, wrong(d), tails, ranks[n - 1], rng)
+            opts = [corr] + wrongs
+            order = list(range(4)); rng.shuffle(order)
+            shuffled = [opts[i] for i in order]
+            out.append({"id": f"q{n:03d}", "topic": topic, "tracks": tracks,
+              "focus": topic in FOCUS_TOPICS,
+              "question": stems[(ti + pi) % len(stems)].format(
+                  topic=topic.lower(), track=track),
+              "options": shuffled, "answer": shuffled.index(corr),
+              "explanation": EXPLANATIONS[(ti + pi) % 3].format(
+                  reg=d[0], ctl=d[1], fact=d[5])})
+    return out
+
+def audit(qs):
     from collections import Counter
-    print(len(qs), Counter(t for q in qs for t in q["tracks"]), len(set(q["topic"] for q in qs)))
+    longest = sum(1 for q in qs
+                  if len(q["options"][q["answer"]]) ==
+                  max(len(o) for o in q["options"]))
+    strict = sum(1 for q in qs
+                 if len(q["options"][q["answer"]]) >
+                 max(len(o) for i, o in enumerate(q["options"])
+                     if i != q["answer"]))
+    ca = sum(len(q["options"][q["answer"]]) for q in qs) / len(qs)
+    da = sum(len(o) for q in qs for i, o in enumerate(q["options"])
+             if i != q["answer"]) / (3 * len(qs))
+    print(f"{len(qs)} Qs, tracks {Counter(t for q in qs for t in q['tracks'])}, "
+          f"topics {len(set(q['topic'] for q in qs))}, "
+          f"focus {sum(q['focus'] for q in qs)}")
+    print(f"longest-answer bias: {longest}/{len(qs)} = {longest/len(qs):.1%} "
+          f"(strict {strict}); correct avg {ca:.1f} chars, "
+          f"distractor avg {da:.1f} chars")
+    for t in ("smsts", "sssts", "refresher"):
+        sub = [q for q in qs if t in q["tracks"]]
+        lo = sum(1 for q in sub if len(q["options"][q["answer"]]) ==
+                 max(len(o) for o in q["options"]))
+        print(f"  {t}: {lo}/{len(sub)} = {lo/len(sub):.1%}")
+    assert longest / len(qs) <= 0.40, "longest-answer bias gate (QA P01)"
+
+if __name__ == "__main__":
+    qs = build()
+    p = pathlib.Path(__file__).resolve().parent.parent / "assets" / "questions.json"
+    p.write_text(json.dumps({"version": 2, "count": len(qs),
+                             "questions": qs}, indent=1) + "\n")
+    audit(qs)
