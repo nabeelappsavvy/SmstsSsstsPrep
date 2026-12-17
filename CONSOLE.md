@@ -1,7 +1,14 @@
 # CONSOLE RUNBOOK — SMSTS + SSSTS (com.rs.smsts, AppSavvy)
 
-State 2026-12-15: scaffold + bank + draft assets committed locally.
-NO store submission in this task. Nothing deleted.
+State 2026-12-17: 1.0.2+3 committed locally (0d69872, tag v1.0.2).
+QA staged patch folded, bank bias 195/216 (90.3%) -> 56/216 (25.9%),
+format-true mocks (SMSTS 25Q/32/35min/26, SSSTS 25Q/30/30min/24,
+Refresher 25Q/30/30), Gary keywords 100/100. flutter test 65/65,
+analyze info-only, Asset Guard scanner exit 0 (no smsts drift).
+NO store submission. Nothing deleted. Push still blocked: deploy key
+~/.ssh/smsts_deploy_ed25519 ls-remote = Permission denied (publickey)
+2026-12-17 — repo SmstsSsstsPrep creation + deploy-key add still owed
+(GitHub web/sudo, do not trigger codes).
 
 ## Identity
 - Bundle/package `com.rs.smsts` — Asset Guard registry checked, no
