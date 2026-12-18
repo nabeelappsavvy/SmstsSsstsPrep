@@ -46,3 +46,9 @@ factors (iPhone 6.9/iPad 13/Play phone+7+10), hard visual zoom gate.
 Consoles, real-UI localised en-GB screenshots all formats + re-zoom,
 Pixel pass on device, age rating, privacy labels (Advertising Yes),
 support/privacy URLs live.
+
+## GOV-SOURCE-LINK GATE (2026-12-17) — paste into FULL description, every locale
+Disclaimer paragraph (already in description above where present; keep verbatim) + official source line below must appear together in the full description of EVERY planned locale (translated, URL unchanged). FAIL = no submit. See ~/workspace/apps/GOV-SOURCE-LINK-GATE.md. Live-200 GET verify + console read-back owed at submit.
+
+Official source: CITB — Site Safety Plus (SMSTS/SSSTS): https://www.citb.co.uk/
+Locales: en-GB primary; any added locale carries translated block. Existing CITB disclaimer kept. Deep-link the Site Safety Plus course page at console step if stable.
