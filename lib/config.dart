@@ -16,8 +16,8 @@ class AppConfig {
   static const entitlement = 'premium';
   static const monthlyProduct = 'premium_monthly_smsts'; // £7.99/mo
   static const lifetimeProduct = 'premium_lifetime_smsts'; // £19.99
-  static const termsUrl = 'https://appsavvy.ca/terms'; // verify live at console step
-  static const privacyUrl = 'https://appsavvy.ca/privacy'; // verify live
+  static const termsUrl = 'https://www.appsavvy.ca/terms.html'; // fleet standard, live-verified 2026-12-18 (see ~/workspace/apps/APPSAVVY-LEGAL-URLS.md)
+  static const privacyUrl = 'https://www.appsavvy.ca/privacy.html'; // fleet standard, live-verified 2026-12-18
   static const eulaUrl =
       'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
   static const disclaimer =
