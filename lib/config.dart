@@ -23,4 +23,10 @@ class AppConfig {
   static const disclaimer =
       'Independent study aid. Not affiliated with or endorsed by CITB. '
       'Questions are original, based on public syllabus topics.';
+  // GOV-SOURCE-LINK gate (2026-12-17): canonical official source, identical
+  // to the store-listing block in LISTING.md; surfaced tappable in-app
+  // (Settings -> Official source) per gate in-app requirement.
+  static const officialSourceUrl = 'https://www.citb.co.uk/';
+  static const officialSourceLabel =
+      'CITB — Site Safety Plus (SMSTS/SSSTS): https://www.citb.co.uk/';
 }

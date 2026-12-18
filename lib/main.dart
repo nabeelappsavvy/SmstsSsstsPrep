@@ -30,13 +30,18 @@ class Q {
     final question = j['question'];
     // Validate (QA 2026-12-16): a malformed entry must be rejected here so
     // loadBank can skip it instead of crashing results (options[answer]).
+    const knownTracks = {'smsts', 'sssts', 'refresher'};
     if (options == null || options.length != 4 ||
         options.any((o) => o.trim().isEmpty) ||
+        options.map((o) => o.trim()).toSet().length != 4 ||
         tracks == null || tracks.isEmpty ||
+        !tracks.every(knownTracks.contains) ||
         answer is! int || answer < 0 || answer > 3 ||
         question is! String || question.trim().isEmpty ||
         j['id'] is! String || j['topic'] is! String ||
-        j['explanation'] is! String) {
+        (j['topic'] as String).trim().isEmpty ||
+        j['explanation'] is! String ||
+        (j['explanation'] as String).trim().isEmpty) {
       throw FormatException('invalid question entry: ${j['id']}');
     }
     return Q._(j['id'], j['topic'], question, j['explanation'], tracks,
@@ -201,10 +206,19 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
   Future<void> _goMock() async {
     if (_navLock) return;
     final p = await SharedPreferences.getInstance();
-    final used = Services.safeInt(p, 'mock_done_$track');
+    final rawUsed = Services.safeInt(p, 'mock_done_$track');
+    // Corrupt negative counter is drift, not credit: fail closed on the
+    // free-tier counter only (premium/unknown paths below unaffected).
+    final used = rawUsed < 0 ? 1 : rawUsed;
     if (!mounted) return;
     if (Services.premiumKnown && !Services.isPremium && used >= 1) {
       _go(const Paywall());
+    } else if (Services.premiumKnown && !Services.isPremium) {
+      // Count the free mock when it STARTS, not only on submit:
+      // abandon-and-restart must not refund the allowance (QA 2026-12-18).
+      await p.setInt('mock_done_$track', used + 1);
+      if (!mounted) return;
+      _go(Quiz(pool: pool, track: track, mock: true, mockCounted: true));
     } else if (!Services.premiumKnown && used >= 1) {
       // Entitlement unknown: refresh once; still unknown -> allow rather
       // than wall a possible payer on an outage.
@@ -259,15 +273,19 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
               : '${(100 * co / a).round()}% correct • Best mock ${bestMock[track]}%'),
         )),
         const SizedBox(height: 12),
-        FilledButton(onPressed: bank.isEmpty ? null
-            : () => _go(Quiz(pool: pool, track: track, mock: false)),
+        FilledButton(onPressed: bank.isEmpty || Services.forceUpdateRequired
+                ? null
+                : () => _go(Quiz(pool: pool, track: track, mock: false)),
             child: const Text('Practice 10 questions')),
         const SizedBox(height: 8),
-        FilledButton.tonal(onPressed: bank.isEmpty ? null : _goMock,
+        FilledButton.tonal(
+            onPressed:
+                bank.isEmpty || Services.forceUpdateRequired ? null : _goMock,
             child: Text('Timed mock exam (${mockShapes[track]!.summary})')),
         const SizedBox(height: 8),
-        OutlinedButton(onPressed: bank.isEmpty ? null
-            : () => _go(Flashcards(pool: pool)),
+        OutlinedButton(onPressed: bank.isEmpty || Services.forceUpdateRequired
+                ? null
+                : () => _go(Flashcards(pool: pool)),
             child: const Text('Flashcards')),
         if (!premium) ...[
           const SizedBox(height: 8),
@@ -285,7 +303,9 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
 
 class Quiz extends StatefulWidget {
   final List<Q> pool; final String track; final bool mock;
-  const Quiz({super.key, required this.pool, required this.track, required this.mock});
+  final bool mockCounted; // free allowance already consumed at start
+  const Quiz({super.key, required this.pool, required this.track,
+      required this.mock, this.mockCounted = false});
   @override
   State<Quiz> createState() => _QuizState();
 }
@@ -381,7 +401,7 @@ class _QuizState extends State<Quiz> {
         Services.safeInt(p, 'ans_${widget.track}') + picks.length);
     await p.setInt('cor_${widget.track}',
         Services.safeInt(p, 'cor_${widget.track}') + score);
-    if (widget.mock) {
+    if (widget.mock && !widget.mockCounted) {
       await p.setInt('mock_done_${widget.track}',
           Services.safeInt(p, 'mock_done_${widget.track}') + 1);
       final pct = totalMarks == 0 ? 0 : (100 * earnedMarks / totalMarks).round();
@@ -493,19 +513,27 @@ class Flashcards extends StatefulWidget {
 }
 
 class _FlashcardsState extends State<Flashcards> {
-  int i = 0; bool flipped = false;
+  int i = 0; bool flipped = false, _marking = false;
   Set<String> known = {};
   @override
   void initState() {
     super.initState();
     SharedPreferences.getInstance().then((p) {
       if (mounted) {
-        setState(() => known = (p.getStringList('flash_known') ?? []).toSet());
+        // Type-drift safe (QA 2026-12-18): a drifted flash_known value
+        // must never crash flashcards; treat as no known topics.
+        final raw = p.get('flash_known');
+        setState(() => known =
+            raw is List ? raw.map((e) => '$e').toSet() : <String>{});
       }
     });
   }
 
   Future<void> _mark(String topic, bool isKnown) async {
+    if (_marking) return; // double-tap advances one card (QA 2026-12-18)
+    _marking = true;
+    WidgetsBinding.instance
+        .addPostFrameCallback((_) => _marking = false);
     setState(() { i++; flipped = false; });
     if (isKnown) {
       known.add(topic);
@@ -640,6 +668,19 @@ class Settings extends StatefulWidget {
 
 class _SettingsState extends State<Settings> {
   bool reminder = false;
+  DateTime? _restoreAt;
+  void _restore() {
+    // Double-tap restore = one action: 3s debounce (a frame-only guard
+    // re-arms before the queued snackbar even shows).
+    final now = DateTime.now();
+    if (_restoreAt != null &&
+        now.difference(_restoreAt!) < const Duration(seconds: 3)) {
+      return;
+    }
+    _restoreAt = now;
+    ScaffoldMessenger.of(context).hideCurrentSnackBar();
+    _premiumUnavailable(context);
+  }
   @override
   Widget build(BuildContext context) {
     final premium = Services.premiumKnown && Services.isPremium;
@@ -660,7 +701,10 @@ class _SettingsState extends State<Settings> {
           }),
       ListTile(title: const Text('Terms'), onTap: () => _open(context, AppConfig.termsUrl)),
       ListTile(title: const Text('Privacy'), onTap: () => _open(context, AppConfig.privacyUrl)),
-      ListTile(title: const Text('Restore purchases'), onTap: () => _premiumUnavailable(context)),
+      ListTile(title: const Text('Restore purchases'), onTap: _restore),
+      ListTile(title: const Text('Official source'),
+          subtitle: const Text(AppConfig.officialSourceLabel),
+          onTap: () => _open(context, AppConfig.officialSourceUrl)),
       const ListTile(title: Text('About SMSTS / SSSTS'),
           subtitle: Text('SSSTS is for site supervisors; SMSTS is for site managers; '
               'refresher courses update both. ${AppConfig.disclaimer}')),
