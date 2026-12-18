@@ -1,18 +1,19 @@
-/// Central config. PROD IDs OWED — placeholders are guarded; submitted
-/// build must have real AdMob/RC/Firebase IDs and usingTestAdIds=false.
+/// Central config. Prod AdMob + RevenueCat IDs wired 2026-12-18
+/// (pub-8563560653288486; RC shared AppSavvy project). Firebase configs
+/// land with the B2 console step; usingTestAdIds=false is the submit state.
 class AppConfig {
   static const bundleId = 'com.rs.smsts';
   static const buildNumber = 3;
-  static const usingTestAdIds = true; // TODO console: false with prod units
-  static const admobAppIdAndroid = 'ca-app-pub-3940256099942544~3347511713'; // TEST
-  static const admobAppIdIos = 'ca-app-pub-3940256099942544~1458002511'; // TEST
-  static const bannerUnitAndroid = 'ca-app-pub-3940256099942544/6300978111'; // TEST
-  static const bannerUnitIos = 'ca-app-pub-3940256099942544/2934735716'; // TEST
-  static const interstitialUnitAndroid = 'ca-app-pub-3940256099942544/1033173712'; // TEST
-  static const interstitialUnitIos = 'ca-app-pub-3940256099942544/4411468910'; // TEST
+  static const usingTestAdIds = false; // prod units live 2026-12-18 (pub-8563560653288486)
+  static const admobAppIdAndroid = 'ca-app-pub-8563560653288486~5365994709';
+  static const admobAppIdIos = 'ca-app-pub-8563560653288486~4870015739';
+  static const bannerUnitAndroid = 'ca-app-pub-8563560653288486/9739199034';
+  static const bannerUnitIos = 'ca-app-pub-8563560653288486/6814807743';
+  static const interstitialUnitAndroid = 'ca-app-pub-8563560653288486/3022581590';
+  static const interstitialUnitIos = 'ca-app-pub-8563560653288486/2963192646';
   static const interstitialCapSeconds = 180; // hard cap 1 per 3 min
-  static const revenueCatKeyIos = 'appl_AWBXzIirYNRDzYUUfAcHxLPOtiC'; // owed
-  static const revenueCatKeyAndroid = 'goog_oZTPecUxnUaSpYTxnDqBNRdLpeh'; // owed
+  static const revenueCatKeyIos = 'appl_AWBXzIirYNRDzYUUfAcHxLPOtiC'; // RC public key, hash 3f039b8191ca
+  static const revenueCatKeyAndroid = 'goog_oZTPecUxnUaSpYTxnDqBNRdLpeh'; // RC public key, hash cabf0ff9f79f
   static const entitlement = 'premium';
   static const monthlyProduct = 'premium_monthly_smsts'; // £7.99/mo
   static const lifetimeProduct = 'premium_lifetime_smsts'; // £19.99
