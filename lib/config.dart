@@ -11,8 +11,8 @@ class AppConfig {
   static const interstitialUnitAndroid = 'ca-app-pub-3940256099942544/1033173712'; // TEST
   static const interstitialUnitIos = 'ca-app-pub-3940256099942544/4411468910'; // TEST
   static const interstitialCapSeconds = 180; // hard cap 1 per 3 min
-  static const revenueCatKeyIos = 'REPLACE_RC_IOS_KEY'; // owed
-  static const revenueCatKeyAndroid = 'REPLACE_RC_ANDROID_KEY'; // owed
+  static const revenueCatKeyIos = 'appl_AWBXzIirYNRDzYUUfAcHxLPOtiC'; // owed
+  static const revenueCatKeyAndroid = 'goog_oZTPecUxnUaSpYTxnDqBNRdLpeh'; // owed
   static const entitlement = 'premium';
   static const monthlyProduct = 'premium_monthly_smsts'; // £7.99/mo
   static const lifetimeProduct = 'premium_lifetime_smsts'; // £19.99
