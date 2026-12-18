@@ -167,10 +167,10 @@ void main() {
     expect(Services.forceUpdateRequired, isFalse);
   });
   test('R07 rc_min_build at build+100 forces, build+101 ignored', () async {
-    SharedPreferences.setMockInitialValues({'rc_min_build': 103});
+    SharedPreferences.setMockInitialValues({'rc_min_build': 104});
     await Services.init();
     expect(Services.forceUpdateRequired, isTrue);
-    SharedPreferences.setMockInitialValues({'rc_min_build': 104});
+    SharedPreferences.setMockInitialValues({'rc_min_build': 105});
     await Services.init();
     expect(Services.forceUpdateRequired, isFalse);
   });
@@ -309,7 +309,7 @@ void main() {
 
   // ---------- F: force-update enforcement (NEW) ----------
   testWidgets('F01 force-update actually blocks core actions', (t) async {
-    SharedPreferences.setMockInitialValues({'rc_min_build': 4});
+    SharedPreferences.setMockInitialValues({'rc_min_build': 5});
     await Services.init();
     expect(Services.forceUpdateRequired, isTrue);
     await pumpAppLoaded(t);
@@ -432,7 +432,7 @@ void main() {
     }
   });
   testWidgets('V07 home force-update card 320 ts3 no overflow', (t) async {
-    SharedPreferences.setMockInitialValues({'rc_min_build': 4});
+    SharedPreferences.setMockInitialValues({'rc_min_build': 5});
     await Services.init();
     await vis(t, const App(), const Size(320, 568), 3);
   });

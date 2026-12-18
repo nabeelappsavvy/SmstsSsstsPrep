@@ -4,7 +4,7 @@
 /// is the submit state.
 class AppConfig {
   static const bundleId = 'com.rs.smsts';
-  static const buildNumber = 3;
+  static const buildNumber = 4;
   static const usingTestAdIds = false; // prod units live 2026-12-18 (pub-8563560653288486)
   static const admobAppIdAndroid = 'ca-app-pub-8563560653288486~5365994709';
   static const admobAppIdIos = 'ca-app-pub-8563560653288486~4870015739';
