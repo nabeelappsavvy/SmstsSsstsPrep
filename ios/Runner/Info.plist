@@ -5,7 +5,7 @@
 <key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 <key>CFBundleShortVersionString</key><string>$(FLUTTER_BUILD_NAME)</string>
 <key>CFBundleVersion</key><string>$(FLUTTER_BUILD_NUMBER)</string>
-<!-- ATT string re-added with AdMob/UMP wiring at console step; no tracking SDK in this build -->
+<key>NSUserTrackingUsageDescription</key><string>This identifier will be used to deliver personalized ads to you.</string>
 <key>GADApplicationIdentifier</key><string>ca-app-pub-8563560653288486~4870015739</string>
 <key>UILaunchStoryboardName</key><string>LaunchScreen</string>
 <key>UIMainStoryboardFile</key><string>Main</string>

@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'config.dart';
@@ -292,8 +293,9 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
           OutlinedButton(onPressed: () => _go(const Paywall()),
               child: const Text('Go Premium — no ads, unlimited mocks')),
         ],
-        // Adaptive banner mounts here once AdMob prod units land (free only,
-        // and only once entitlement is definitively known non-premium).
+        // Adaptive banner (free only, and only once entitlement is
+        // definitively known non-premium; premium never loads ads).
+        if (!premium) const BannerSlot(),
         const Padding(padding: EdgeInsets.only(top: 24),
             child: Text(AppConfig.disclaimer, style: TextStyle(fontSize: 12))),
       ]),
@@ -593,9 +595,88 @@ Future<void> _open(BuildContext context, String url) async {
   }
 }
 
-void _premiumUnavailable(BuildContext context) =>
-    ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-        content: Text('Premium is not available yet. Practice stays free.')));
+/// Adaptive AdMob banner. Mounts only when Services says the user is
+/// definitively known non-premium; disposes the moment premium lands.
+class BannerSlot extends StatefulWidget {
+  const BannerSlot({super.key});
+  @override
+  State<BannerSlot> createState() => _BannerSlotState();
+}
+
+class _BannerSlotState extends State<BannerSlot> {
+  BannerAd? _ad;
+  bool _loaded = false, _loading = false;
+
+  @override
+  void initState() {
+    super.initState();
+    Services.entitlementVersion.addListener(_sync);
+  }
+
+  @override
+  void dispose() {
+    Services.entitlementVersion.removeListener(_sync);
+    _ad?.dispose();
+    super.dispose();
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _sync();
+  }
+
+  void _sync() {
+    if (!Services.shouldShowAds) {
+      _ad?.dispose();
+      _ad = null;
+      if (mounted && _loaded) setState(() => _loaded = false);
+      return;
+    }
+    if (_ad == null) unawaited(_load());
+  }
+
+  Future<void> _load() async {
+    if (_loading) return;
+    _loading = true;
+    try {
+      final width = MediaQuery.of(context).size.width.truncate();
+      final size = await AdSize
+          .getCurrentOrientationAnchoredAdaptiveBannerAdSize(width);
+      if (size == null || !mounted) return;
+      final unit = Theme.of(context).platform == TargetPlatform.iOS
+          ? AppConfig.bannerUnitIos
+          : AppConfig.bannerUnitAndroid;
+      final ad = BannerAd(
+        adUnitId: unit,
+        size: size,
+        request: const AdRequest(),
+        listener: BannerAdListener(
+          onAdLoaded: (_) {
+            if (mounted) setState(() => _loaded = true);
+          },
+          onAdFailedToLoad: (a, _) {
+            a.dispose();
+            if (mounted) setState(() => _loaded = false);
+          },
+        ),
+      );
+      _ad = ad;
+      await ad.load();
+    } catch (_) {/* guarded: no banner until the SDK answers */}
+    _loading = false;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (!_loaded || _ad == null) return const SizedBox.shrink();
+    return SizedBox(
+      width: _ad!.size.width.toDouble(),
+      height: _ad!.size.height.toDouble(),
+      child: AdWidget(ad: _ad!),
+    );
+  }
+}
 
 class Paywall extends StatefulWidget {
   const Paywall({super.key});
@@ -605,11 +686,62 @@ class Paywall extends StatefulWidget {
 
 class _PaywallState extends State<Paywall> {
   bool _busy = false;
-  void _act() {
-    if (_busy) return; // double-tap buy/restore = one action
+
+  @override
+  void initState() {
+    super.initState();
+    if (Services.monthlyPrice == null || Services.lifetimePrice == null) {
+      Services.loadOfferings().then((_) {
+        if (mounted) setState(() {});
+      });
+    }
+  }
+
+  // Store stack never came up this session: say so at once, exactly
+  // one snackbar, double-taps swallowed by the same busy guard.
+  void _unavailable() {
+    if (_busy) return;
     _busy = true;
-    _premiumUnavailable(context);
-    WidgetsBinding.instance.addPostFrameCallback((_) => _busy = false);
+    ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+        content:
+            Text('Premium is not available yet. Practice stays free.')));
+    WidgetsBinding.instance
+        .addPostFrameCallback((_) => _busy = false);
+  }
+
+  // Double-tap buy/restore = one action (busy guard).
+  Future<void> _buy(bool monthly) async {
+    if (_busy) return;
+    if (!Services.storeAvailable) {
+      _unavailable();
+      return;
+    }
+    setState(() => _busy = true);
+    final ok = monthly
+        ? await Services.purchaseMonthly()
+        : await Services.purchaseLifetime();
+    if (!mounted) return;
+    setState(() => _busy = false);
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+        content: Text(ok
+            ? 'Premium active. Unlimited mocks and zero ads are on.'
+            : 'Purchase could not be completed. Practice stays free.')));
+  }
+
+  Future<void> _restore() async {
+    if (_busy) return;
+    if (!Services.storeAvailable) {
+      _unavailable();
+      return;
+    }
+    setState(() => _busy = true);
+    final ok = await Services.restorePurchases();
+    if (!mounted) return;
+    setState(() => _busy = false);
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+        content: Text(ok
+            ? 'Purchases restored — Premium active.'
+            : 'No purchases found to restore.')));
   }
 
   @override
@@ -631,22 +763,22 @@ class _PaywallState extends State<Paywall> {
         Card(child: Padding(padding: const EdgeInsets.all(16),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-          const Text('Monthly premium — £7.99/month',
+          Text('Monthly premium — ${Services.monthlyPrice ?? '£7.99'}/month',
               style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600)),
           const Text('Auto-renews until cancelled in store settings.'),
           const SizedBox(height: 8),
-          FilledButton(onPressed: _act, child: const Text('Subscribe')),
+          FilledButton(onPressed: _busy ? null : () => _buy(true), child: const Text('Subscribe')),
         ]))),
         Card(child: Padding(padding: const EdgeInsets.all(16),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-          const Text('Lifetime premium — £19.99 once',
+          Text('Lifetime premium — ${Services.lifetimePrice ?? '£19.99'} once',
               style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600)),
           const Text('One payment, premium forever.'),
           const SizedBox(height: 8),
-          FilledButton(onPressed: _act, child: const Text('Buy')),
+          FilledButton(onPressed: _busy ? null : () => _buy(false), child: const Text('Buy')),
         ]))),
-        TextButton(onPressed: _act, child: const Text('Restore purchases')),
+        TextButton(onPressed: _busy ? null : _restore, child: const Text('Restore purchases')),
       ],
       const Text('Your store will show the localised price before you confirm. '
           'Payment charged to your store account. Manage or cancel anytime in store settings.'),
@@ -669,7 +801,7 @@ class Settings extends StatefulWidget {
 class _SettingsState extends State<Settings> {
   bool reminder = false;
   DateTime? _restoreAt;
-  void _restore() {
+  Future<void> _restore() async {
     // Double-tap restore = one action: 3s debounce (a frame-only guard
     // re-arms before the queued snackbar even shows).
     final now = DateTime.now();
@@ -679,7 +811,14 @@ class _SettingsState extends State<Settings> {
     }
     _restoreAt = now;
     ScaffoldMessenger.of(context).hideCurrentSnackBar();
-    _premiumUnavailable(context);
+    // Exactly one snackbar per restore tap (QA S04): acknowledge now;
+    // the result lands in the plan tile above via setState when the
+    // store answers — never as a second, queued snackbar.
+    ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+        content: Text('Restoring purchases…')));
+    await Services.restorePurchases();
+    if (!mounted) return;
+    setState(() {});
   }
   @override
   Widget build(BuildContext context) {
@@ -693,11 +832,20 @@ class _SettingsState extends State<Settings> {
                   MaterialPageRoute(builder: (_) => const Paywall())),
                   child: const Text('Upgrade')))),
       SwitchListTile(title: const Text('Daily study reminder (19:00)'), value: reminder,
-          onChanged: (v) {
-            // Fail-closed: never claim a reminder is set until the
-            // notification service + premium state are wired.
-            ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-                content: Text('Daily reminders are not available yet.')));
+          onChanged: (v) async {
+            setState(() => reminder = v);
+            await Services.scheduleRetentionIfEligible(v);
+            if (!mounted) return;
+            if (v && !(Services.premiumKnown && !Services.isPremium)) {
+              // Fail-closed: premium/unknown never gets a reminder, and
+              // the switch must not claim one is set.
+              setState(() => reminder = false);
+              ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+                  content: Text('Daily reminders are not available yet.')));
+            } else if (v) {
+              ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+                  content: Text('Daily reminder set for 19:00.')));
+            }
           }),
       ListTile(title: const Text('Terms'), onTap: () => _open(context, AppConfig.termsUrl)),
       ListTile(title: const Text('Privacy'), onTap: () => _open(context, AppConfig.privacyUrl)),
@@ -708,7 +856,7 @@ class _SettingsState extends State<Settings> {
       const ListTile(title: Text('About SMSTS / SSSTS'),
           subtitle: Text('SSSTS is for site supervisors; SMSTS is for site managers; '
               'refresher courses update both. ${AppConfig.disclaimer}')),
-      const ListTile(title: Text('Version 1.0.2+3')),
+      const ListTile(title: Text('Version 1.0.3+4')),
     ]));
   }
 }

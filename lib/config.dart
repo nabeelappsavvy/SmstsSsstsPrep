@@ -1,6 +1,7 @@
 /// Central config. Prod AdMob + RevenueCat IDs wired 2026-12-18
 /// (pub-8563560653288486; RC shared AppSavvy project). Firebase configs
-/// land with the B2 console step; usingTestAdIds=false is the submit state.
+/// (appsavvy-fleet-4) landed in-tree the same day; usingTestAdIds=false
+/// is the submit state.
 class AppConfig {
   static const bundleId = 'com.rs.smsts';
   static const buildNumber = 3;
@@ -15,6 +16,7 @@ class AppConfig {
   static const revenueCatKeyIos = 'appl_AWBXzIirYNRDzYUUfAcHxLPOtiC'; // RC public key, hash 3f039b8191ca
   static const revenueCatKeyAndroid = 'goog_oZTPecUxnUaSpYTxnDqBNRdLpeh'; // RC public key, hash cabf0ff9f79f
   static const entitlement = 'premium';
+  static const offeringId = 'smsts premium';
   static const monthlyProduct = 'premium_monthly_smsts'; // £7.99/mo
   static const lifetimeProduct = 'premium_lifetime_smsts'; // £19.99
   static const termsUrl = 'https://www.appsavvy.ca/terms.html'; // fleet standard, live-verified 2026-12-18 (see ~/workspace/apps/APPSAVVY-LEGAL-URLS.md)

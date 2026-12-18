@@ -1,6 +1,11 @@
 plugins { id "com.android.application"; id "kotlin-android"; id "dev.flutter.flutter-gradle-plugin" }
-// Firebase google-services plugin applies only when real json present (owed).
-if (file('google-services.json').exists()) { apply plugin: 'com.google.gms.google-services' }
+// Firebase plugins apply only when the real per-app config is present.
+// The SMSTS google-services.json landed 2026-12-18, so both plugins are
+// active for release builds while older checkouts still build unconfigured.
+if (file('google-services.json').exists()) {
+  apply plugin: 'com.google.gms.google-services'
+  apply plugin: 'com.google.firebase.crashlytics'
+}
 android { namespace "com.rs.smsts"; compileSdk 35; ndkVersion flutter.ndkVersion
   defaultConfig { applicationId "com.rs.smsts"; minSdk 24; targetSdk 35
     versionCode flutter.versionCode; versionName flutter.versionName }
