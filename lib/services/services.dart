@@ -315,13 +315,46 @@ class Services {
     } catch (_) {}
   }
 
-  static Future<void> _initNotifications(SharedPreferences p) async {
+  /// Pin tz.local to the device zone, sampled from the OS itself
+  /// (QA 2026-12-19): the previous single fixed-offset location was
+  /// DST-blind — after a spring/autumn clock change the daily 19:00
+  /// reminder fired an hour early/late until the next cold start.
+  /// Daily noon samples of DateTime.timeZoneOffset over -400d..+800d
+  /// reproduce the device's real transitions (incl. DST) without an
+  /// IANA-zone plugin; the offset is exact for every sampled day
+  /// except, at worst, the small hours of a transition day itself.
+  static void _pinLocalZone() {
     try {
       tzdata.initializeTimeZones();
-      // Pin tz.local to the device offset so 19:00 means 19:00 local.
-      final offset = DateTime.now().timeZoneOffset;
-      tz.setLocalLocation(tz.Location('device-local', [tz.minTime], [0],
-          [tz.TimeZone(offset.inMilliseconds, isDst: false, abbreviation: 'LOCAL')]));
+      final now = DateTime.now();
+      final zones = <tz.TimeZone>[];
+      final transitions = <int>[tz.minTime];
+      final zoneIdx = <int>[0];
+      DateTime noon(int dayOffset) =>
+          DateTime(now.year, now.month, now.day + dayOffset, 12);
+      var prev = noon(-400).timeZoneOffset;
+      zones.add(tz.TimeZone(prev.inMilliseconds,
+          isDst: false, abbreviation: 'LOCAL'));
+      for (var d = -399; d <= 800; d++) {
+        final day = noon(d);
+        final off = day.timeZoneOffset;
+        if (off != prev) {
+          transitions.add(DateTime.utc(day.year, day.month, day.day)
+              .millisecondsSinceEpoch);
+          zones.add(tz.TimeZone(off.inMilliseconds,
+              isDst: false, abbreviation: 'LOCAL'));
+          zoneIdx.add(zones.length - 1);
+          prev = off;
+        }
+      }
+      tz.setLocalLocation(
+          tz.Location('device-local', transitions, zoneIdx, zones));
+    } catch (_) {}
+  }
+
+  static Future<void> _initNotifications(SharedPreferences p) async {
+    try {
+      _pinLocalZone();
       await _notifications.initialize(const InitializationSettings(
         android: AndroidInitializationSettings('@mipmap/ic_launcher'),
         iOS: DarwinInitializationSettings(
@@ -416,6 +449,7 @@ class Services {
               alert: true, badge: true, sound: true);
         }
       } catch (_) {}
+      _pinLocalZone(); // re-pin at schedule time, never a stale zone
       final now = DateTime.now();
       var target = DateTime(now.year, now.month, now.day, 19);
       if (target.isBefore(now)) target = target.add(const Duration(days: 1));

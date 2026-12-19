@@ -25,8 +25,17 @@ class Q {
   Q._(this.id, this.topic, this.question, this.explanation, this.tracks,
       this.options, this.answer, [this.focus = false]);
   factory Q.fromJson(Map<String, dynamic> j) {
-    final options = (j['options'] as List?)?.map((e) => '$e').toList();
-    final tracks = (j['tracks'] as List?)?.map((e) => '$e').toList();
+    // String-typed entries only (QA 2026-12-19): stringifying a JSON
+    // null option produced the literal option text "null" in the UI.
+    final rawOptions = j['options'];
+    final rawTracks = j['tracks'];
+    final options = rawOptions is List &&
+            rawOptions.every((e) => e is String)
+        ? rawOptions.cast<String>()
+        : null;
+    final tracks = rawTracks is List && rawTracks.every((e) => e is String)
+        ? rawTracks.cast<String>()
+        : null;
     final answer = j['answer'];
     final question = j['question'];
     // Validate (QA 2026-12-16): a malformed entry must be rejected here so
@@ -553,9 +562,13 @@ class _FlashcardsState extends State<Flashcards> {
         body: const Center(child: Text('No flashcards available yet.')));
     }
     final q = topics[i % topics.length];
+    // Count only topics in the current pool (QA 2026-12-19): persisted
+    // known topics from another track made the header read e.g. "5/2".
+    final knownCount =
+        topics.where((tq) => known.contains(tq.topic)).length;
     return Scaffold(appBar: AppBar(title: const Text('Flashcards')),
       body: ListView(padding: const EdgeInsets.all(16), children: [
-        Text('${known.length}/${topics.length} topics known',
+        Text('$knownCount/${topics.length} topics known',
             style: const TextStyle(fontWeight: FontWeight.w600)),
         const SizedBox(height: 8),
         SizedBox(height: 340, child: GestureDetector(
@@ -801,6 +814,18 @@ class Settings extends StatefulWidget {
 class _SettingsState extends State<Settings> {
   bool reminder = false;
   DateTime? _restoreAt;
+  @override
+  void initState() {
+    super.initState();
+    // Reflect the persisted opt-in (QA 2026-12-19): boot schedules the
+    // reminder from reminder_opt_in, so the switch must show that state
+    // instead of always starting OFF (L7: toggle state truthful).
+    SharedPreferences.getInstance().then((p) {
+      if (mounted) {
+        setState(() => reminder = p.getBool('reminder_opt_in') ?? false);
+      }
+    });
+  }
   Future<void> _restore() async {
     // Double-tap restore = one action: 3s debounce (a frame-only guard
     // re-arms before the queued snackbar even shows).

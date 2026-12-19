@@ -187,7 +187,7 @@ void main() {
     expect(find.textContaining('Go Premium'), findsNothing);
   });
   testWidgets('P19 sane Remote Config min_build forces update', (t) async {
-    SharedPreferences.setMockInitialValues({'rc_min_build': 5} /* build+1 */);
+    SharedPreferences.setMockInitialValues({'rc_min_build': 6} /* build+1 */);
     await Services.init();
     await pumpAt(t, const App(), size: const Size(800, 1400));
     await t.pump(const Duration(milliseconds: 300));
