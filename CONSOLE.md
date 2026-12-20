@@ -707,3 +707,14 @@ own gated submit.
   (unproven, fleet vault limit); GOV listing console read-back;
   Advertising=Yes read-back; Release/Asset Guard exit 0; issue
   thread opened. Nothing submitted this run.
+- Git (completed after the entry above was written): build commit
+  c9b917c6825b932189aee0e68f135f20ca89aa4b, annotated tag v1.0.3+6;
+  pushed via the account key over ssh.github.com:443 (env-form
+  GIT_SSH_COMMAND with -o UserKnownHostsFile=/home/hatch/.ssh/
+  known_hosts — this VM's exec sessions run as root, whose
+  known_hosts lacks the [ssh.github.com]:443 entry; without the
+  explicit file the push fails host-key verification). ls-remote
+  verified: remote main = remote v1.0.3+6^{} = c9b917c = local
+  HEAD. This records commit also carries the previously
+  uncommitted post-release records (PUBLIC PASS + POST-RELEASE QA
+  sections, 2026-12-20) that were sitting in the working tree.
