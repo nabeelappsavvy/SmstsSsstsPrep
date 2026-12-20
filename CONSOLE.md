@@ -436,7 +436,7 @@ Version state at last read-back: still PREPARE_FOR_SUBMISSION.
 Sandbox purchase/restore: standing fleet vault limit, not claimed.
 SMSTS IS IN REVIEW. Nothing else owed except review outcome.
 
-## 1.0.3+5 — PREPARED SUCCESSOR (2026-12-20, QA 23:55 fold; NOT submitted)
+## 1.0.3+5 — PREPARED SUCCESSOR (2026-12-20, QA 23:55 fold; NOT submitted) — SUPERSEDED as successor candidate by 1.0.3+6 (2026-12-20, see the +6 entry at the end of this file). Do NOT submit +5; its fixes carry forward inside +6.
 - Live state unchanged: version 1.0.0 / build 1.0.3+4 (6cdd290 line,
   HEAD 5829d90) stays SUBMITTED / WAITING_FOR_REVIEW (submission
   1b5f7241). +5 submits post-live per Gary's plan, or becomes the
@@ -474,3 +474,236 @@ SMSTS IS IN REVIEW. Nothing else owed except review outcome.
   archive/upload, Gary/Pixel real-font zoom, sandbox
   purchase/restore, GOV listing console read-back, Advertising=Yes
   read-back, Release/Asset Guard, issue thread.
+
+## PUBLIC PASS — 2026-12-20 05:55 +03 (store-approval watch)
+- 1.0.0 READY_FOR_SALE; iTunes lookup US + GB serve 1.0.0, currentVersionReleaseDate 2026-12-20T02:18:28Z. Availability 175/175, availableInNewTerritories true. Public check PASS same run as go-live detection. Post-release QA dispatched 05:55 run, verdict pending. House-ads enrollment NOT verified on live build — exception flagged by watch.
+
+## POST-RELEASE QA — 2026-12-20 (store-approval watch dispatch, 05:55 run)
+
+App: SMSTS SSSTS Test Prep UK 1.0.0, AppSavvy iOS, app ID 6849043185,
+submitted build = version string 1.0.3, build 4 (source HEAD 5829d90,
+tag v1.0.3+4). READY_FOR_SALE; public US + GB serve 1.0.0,
+currentVersionReleaseDate 2026-12-20T02:18:28Z (PUBLIC PASS above).
+
+### VERDICT: BLOCKED — no PASS claimed
+No physical iPhone (and no simulator/device tooling) is available to
+this QA lane, so the ACTUAL store build could not be installed or run.
+Per the post-release brief this is stated plainly as BLOCKED, not a
+PASS. Everything below is substitute evidence from the exact submitted
+source/build artefacts only. ~/workspace/apps/QA-POST-RELEASE.md is
+missing post-wipe (confirmed absent this run); the standard fleet
+brief was used. Nothing in App Store Connect was submitted or changed.
+
+### Substitute evidence checked (exact 1.0.3+4 tree, git show 5829d90)
+- Visual walk (substitute): Mac captures-v5 from the exact 1.0.3+4
+  source (home, practice quiz, answered+explanation, timed mock,
+  flashcards, settings/sources, paywall) + the Pixel-PASS 30/30 v2
+  store set. Home + practice frames re-read directly this run: no
+  overflow, clipping, overlap or poor padding seen; CITB disclaimer
+  on Home; mock facts correct on Home (SMSTS 25Q / 32 marks / 35 min
+  / 26 to pass). Prior QA visual probes on this exact build: no
+  overflow across phone/tablet/landscape at ts2–ts3 (QA 2026-12-19
+  23:55, L15 PASS on app screens). No NEW visual defect found in the
+  substitute evidence — this does NOT prove the live store build.
+- Real ads behaviour: NOT VERIFIED on the live build. Code read-back
+  only: prod AdMob IDs (pub-8563560653288486, iOS app ~4870015739,
+  banner /6814807743, interstitial /2963192646), usingTestAdIds=false,
+  adaptive banner mounted only for definitively-known free users,
+  interstitial preloaded under the 1/180s cap, premium = zero ads
+  (never loaded). Live fill / house-ads backfill behaviour remains
+  unverified — matches the watch's house-ads exception flagged at
+  go-live (enrollment NOT verified on the live build).
+- Purchase / restore: NOT TESTED on device (standing fleet sandbox
+  vault limit — sandbox password is one-way in the Secure Vault; not
+  claimed, same as every prior lane). Code + console read-back only:
+  RevenueCat offering `smsts premium`, entitlement `premium`,
+  premium_monthly_smsts £7.99/mo + premium_lifetime_smsts £19.99,
+  both ASC products READY_TO_SUBMIT at submit, RC subscription key
+  configured (subscription_key_configured=true); purchase/restore
+  paths guarded with honest "Premium is not available yet" when the
+  store stack never configured; payer cache trusted 30 days, unknown
+  entitlement never walls a payer, foreground refresh wired.
+- Rating-prompt gating: N/A — the submitted source contains NO
+  in-app rating/review prompt at all (no in_app_review /
+  requestReview / SKStoreReview call anywhere in lib/). No prompt
+  can fire early, repeatedly or to unhappy users; equally, no rating
+  prompt feature exists to arm. Recorded as an observation, not a
+  defect (no rating prompt in SPEC).
+- Adversarial / key-change checks (from the QA 2026-12-19 23:55 run
+  on this exact pristine build, re-confirmed by source read-back
+  this run): entitlement-unknown never walls mocks or schedules
+  retention (fail-closed); premium demotion protected against a
+  fresh-cache empty answer; interstitial failed-show does not burn
+  the 180s cap; double-tap guards on mock submit / paywall buy +
+  restore / flashcards; force-update Remote Config value clamped
+  (build+100 ceiling); type-drifted prefs/bank entries no-crash.
+
+### Defects live in the store build (counts for 1.0.3+4)
+- P1: 0
+- P2: 1 — D07: Settings "Daily study reminder" switch does not load
+  the persisted reminder_opt_in (starts OFF in _SettingsState while
+  boot arms the reminder from that same value); a user with an armed
+  reminder sees it OFF and cannot cancel it with one tap.
+- P3: 3 — C09: Q.fromJson stringifies null/non-string bank options,
+  so a JSON null would render as the literal answer text "null".
+  D08: flashcards header counts known topics across tracks and can
+  exceed the current pool (e.g. "5/2 topics known"). T03: retention
+  reminder zone is pinned to a single fixed offset (isDst: false),
+  so after a DST change the 19:00 reminder fires an hour early/late
+  until the next cold start.
+- All four are already fixed in the prepared successor 1.0.3+5
+  (commit 6ae9e1d, tag v1.0.3+5, pushed + ls-remote verified) — NOT
+  submitted, NOT live. No new P1/P2/P3 found in this run's substitute
+  evidence beyond these already-known items.
+- Unverified (not counted as defects, not claimed as PASS): live ad
+  fill + house-ads backfill, sandbox purchase/restore for both
+  products, ATT/UMP flow on the store build, live-build visual walk.
+
+### Next step owed
+Device/sandbox-capable lane (Mac or physical iPhone with the store
+build installed) must run the real post-release pass — visual walk,
+real ads, sandbox purchase + restore for Premium Monthly and Premium
+Lifetime, ATT/UMP — before this entry can be closed as PASS. The
+1.0.3+5 successor already carries the D07/C09/D08/T03 fixes for its
+own gated submit.
+
+## GO-LIVE CLOSE-OUT — 2026-12-20 (1.0.0 READY_FOR_SALE; close-out lane)
+- PUBLIC CHECK **PASS** (2026-12-20 ~05:25 +03): iTunes lookup US +
+  GB both serve version **1.0.0**, "SMSTS SSSTS Test Prep UK",
+  seller **Appsavvy Inc**, bundle com.rs.smsts,
+  currentVersionReleaseDate 2026-12-20T02:18:28Z, min iOS 15.0.
+  ASC API: version 0155388c READY_FOR_SALE /
+  READY_FOR_DISTRIBUTION.
+- AVAILABILITY **PASS**: appAvailabilityV2 — 175/175 territories
+  available, USA=true, GBR=true, availableInNewTerritories=true.
+  No fix needed.
+- ADMOB STORE LINK **DONE this run** (was unlinked — gap found and
+  fixed): AdMob iOS ~4870015739 settings read-back now shows App
+  store details = SMSTS SSSTS Test Prep UK, store ID 6849043185
+  (store-ID search hit index lag; App Store URL search found it —
+  Mardi Gras route). Approval status "Requires review" (normal).
+  App verification "Not verified" = pending crawl: appsavvy.ca/
+  app-ads.txt fetched live, exact fleet line
+  `google.com, pub-8563560653288486, DIRECT, f08c47fec0942fa0`;
+  "Check for updates" triggered once; re-check next audit window.
+- HOUSE ADS **ENROLLED this run** (was 0 campaigns on both units):
+  Banner /6814807743 → Amazon Banner 24621320108 + Web Banner
+  24616650900 + XP Devotional Banner 24586895415 + XP BPLog Banner
+  24597951496 (units page read-back **4 enabled**). Interstitial
+  /2963192646 → Blowly Amazon 24608587813 + Blowly Web 24608591950
+  + XP Devotional 24591850232 + XP BPLog 24586854438 — membership
+  editor-verified in all four on fresh reloads; units-page counter
+  reads **3 enabled** (counter discrepancy, re-check next audit).
+  Full record: ~/workspace/apps/house-ads/PERFORMANCE.md.
+- POST-RELEASE QA: **BLOCKED / NOT TESTED on store build — no PASS
+  claimed** (no physical iPhone; Mac unreachable via Tailscale this
+  run, 180s retries). Substitute evidence: exact tree 5829d90 suite
+  106/107 (sole failure R03, the documented probe date-race,
+  identical on baseline; R04 passes); prod ad identity verified in
+  exact source (Info.plist + config.dart = ~4870015739, units
+  /6814807743 + /2963192646, usingTestAdIds=false, no test
+  publisher). New defects 0 P1 / 0 P2 / 0 P3. Full verdict:
+  POST-RELEASE-QA-1.0.0-2026-12-20.md.
+- STILL OWED: win-back offer retry (subscription now approved —
+  the pre-approval 409 no longer applies); sandbox purchase/
+  restore (fleet vault limit); store-build QA on a real device;
+  AdMob verification crawl re-check + interstitial counter
+  re-check; repo still PUBLIC (owner GitHub email-verification).
+
+## 1.0.3+6 — PREPARED SUCCESSOR (2026-12-20, QA 17:55 fold; NOT submitted) — SUPERSEDES 1.0.3+5
+- Base reconciliation, plainly: QA 17:55 ran on HEAD 919c593, whose
+  app tree IS the +5 fold — 919c593 is a records-only commit on top
+  of the +5 build commit 6ae9e1d (tag v1.0.3+5); lib/, test/ and
+  pubspec at 919c593 are byte-identical to 6ae9e1d. The staged patch
+  (qa-loop/staged-fix-2026-12-20-1755.patch) was applied onto
+  919c593; the applied lib/main.dart, lib/services/services.dart and
+  test/qa_probes4_test.dart are cmp-identical to QA's staged tree.
+  +5 (6ae9e1d, tag v1.0.3+5) is SUPERSEDED as the successor
+  candidate — never submit it; all its fixes carry forward in +6.
+- Fold (QA 2026-12-20 17:55, report QA-RUN-2026-12-20-1755.md;
+  0 P1 / 1 P2 / 5 P3, probes4 35/35 on QA's staged tree):
+  P2 M01 best mock score now recorded for EVERY completed mock —
+  it sat inside the !mockCounted branch, so the free user's first
+  mock (allowance counted at start in _goMock) never wrote
+  best_<track> and Home showed "Best mock 0%" forever; only the
+  mock_done increment stays conditional (no double-count).
+  P3 W01–W04 Settings no longer crashes on a type-drifted
+  reminder_opt_in — new Services.safeBool (bool / trimmed
+  case-insensitive string / non-zero num, never throws) used by
+  Settings + _initNotifications; the entitlement reader stays
+  strict-bool fail-closed by design.
+  P3 K01/K02 bank entry id now trimmed + non-empty, same rule as
+  question/topic/explanation (whitespace-only ids were accepted).
+  P3 K03/K04 all bank string fields trimmed at parse — padded ids
+  (' dup ' vs 'dup') no longer defeat dedupe and padded topics no
+  longer split results/flashcard grouping (real bank re-verified
+  clean: 216 entries, zero padded fields — no content change).
+  P3 M04 Flashcards "Still learning" now revokes a known topic and
+  persists (the known set previously only grew).
+  P3 S01 Settings version label updated with the build (was stale
+  "1.0.3+4" on +5; ships "1.0.3+6" in +6).
+- Version: pubspec 1.0.3+6, AppConfig.buildNumber 6, Settings
+  label "Version 1.0.3+6" — all three bumped in this same commit
+  (the S01 recurrence note from the staged changelog).
+- Probe re-pins (test-only, same treatment as the +5 fold): P19
+  rc_min_build 6->7; R07 105/106->106/107; R13 5->6 (equal-to-build);
+  R15 6.0->7.0; E12 '6'->'7' + E13 '6.0'->'7.0' (probes4, so those
+  two files differ from QA's staged tree by the pin values only);
+  S01 expectation follows the label to 1.0.3+6. F01/V07 setups in
+  probes2 (rc_min_build 6) re-pinned 6->7 for build 6: the value
+  must be build+1 — with buildNumber 6 the old value 6 EQUALS the
+  build, and the force-update guard (minBuild > buildNumber) never
+  fires, which is exactly why F01(force-update)/V07 failed
+  deterministically on the first +6 run. This is the same class of
+  pin the +5 fold recorded ("F01/V07 setups 5->6"); the +5 fold's
+  CONSOLE list already implied value = build+1.
+- Probe-defect fix (test-only, handed to the fold lane by QA):
+  probes3 F01 (mock submit double-tap) tapped the literal text
+  'Correct q0', which exists only when the unseeded shuffle puts
+  q0 first — QA classified it a shuffle-dependent probe defect, not
+  an app regression. It now taps find.textContaining('Correct q')
+  (whichever question the shuffle serves first; every option set
+  carries exactly one 'Correct q<i>' text). Passes 3/3 solo.
+- Verification (exact +6 tree, VM Flutter 3.50.3,
+  TZ=America/New_York): full suite 183/183 PASS — including R03
+  and V06, which flaked in earlier runs (documented harness flakes:
+  R03 30-day wall-clock race, V06 full-suite-only overflow flake;
+  each passed in other runs this session, and the whole suite is
+  green here). flutter analyze: 0 errors / 0 warnings (42 info,
+  pre-existing classes incl. the per-probe-file deprecated-import
+  infos). First +6 run before the F01/V07 re-pin: 180/183 with
+  exactly those two probes + V06 failing — recorded so the re-pin
+  is auditable, not hidden.
+- RETENTION-CONTRACT VERDICT (asked for explicitly; verified on the
+  exact +6 tree this run): +6 does NOT carry the fleet retention
+  device-doc contract, and neither did the live 1.0.0 build.
+  Evidence: grep over lib/ + pubspec.yaml finds NO cloud_firestore
+  dependency, NO device_upsert / buildDeviceDoc writer, NO
+  MethodChannel — none of the contract surface exists
+  (entitlementStatus / hasEntitlement derivation / timeZone +
+  tzIdentifier / usualOpenHour / promoOptIn device row, per
+  ~/workspace/apps/retention/template/device_upsert.dart +
+  PUSH-FIELD-CONTRACT.md). Retention in this app is the
+  local-notification path only (19:00 device-local, opt-in,
+  fail-closed — Gary's Dec-20 EXECUTE: "WIRED fail-closed… remote
+  push NOT armed-proven"). Consequence, stated plainly: Gary's
+  arm-on-go-live proof (device-row read-back + sender dry-run)
+  CANNOT pass for SMSTS until a future build wires the contract;
+  the sender stays fail-closed and no remote retention push can
+  target SMSTS users. Wiring the contract is a separate build
+  decision for Gary/GQ Lead — NOT folded into +6 (out of this
+  fold's scope; +6 carries only the QA 17:55 fixes + version pins).
+- Gary's plan carries unchanged: metadata UNCHANGED (Dec-16 launch
+  set = baseline, hold 7–14d from the Dec-20 go-live, measure
+  d7 Dec 27 / d14 Jan 3); do NOT re-file the expedite (filed +
+  Apple-confirmed for the 1.0.0 submission); do NOT create +7
+  claiming the same QA 17:55 fixes.
+- Carried forward, still owed at the +6 submit (unchanged from +5):
+  re-shoot Play screenshots play-phone-2 (explanation sliced
+  mid-line) + play-phone-3 (Next button sliced) from the EXACT +6
+  build + Pixel re-zoom those two frames only (other 28 frames
+  frozen); Mac archive of the exact +6 tree; Gary/Pixel real-font
+  zoom on the exact build; sandbox purchase/restore attempt
+  (unproven, fleet vault limit); GOV listing console read-back;
+  Advertising=Yes read-back; Release/Asset Guard exit 0; issue
+  thread opened. Nothing submitted this run.

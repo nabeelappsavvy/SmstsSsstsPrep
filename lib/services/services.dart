@@ -69,6 +69,27 @@ class Services {
     }
   }
 
+  /// Safe bool read (QA 2026-12-20): a type-drifted pref (string
+  /// 'true'/' true ', int 1) must never throw the raw getBool cast on
+  /// a screen that merely reads it. Entitlement reads stay strict-bool
+  /// fail-closed in init(); this helper is for non-entitlement flags.
+  static bool safeBool(SharedPreferences p, String key,
+      {bool fallback = false}) {
+    try {
+      final v = p.get(key);
+      if (v is bool) return v;
+      if (v is String) {
+        final s = v.trim().toLowerCase();
+        if (s == 'true') return true;
+        if (s == 'false') return false;
+      }
+      if (v is num) return v != 0;
+      return fallback;
+    } catch (_) {
+      return fallback;
+    }
+  }
+
   static void _applyForceUpdate(SharedPreferences p) {
     // Remote Config min_build_number (L8): validate/clamp. Only a sane
     // near-future build may force-update; an absurd typo value (e.g.
@@ -364,7 +385,7 @@ class Services {
       ));
     } catch (_) {}
     try {
-      final optedIn = p.getBool('reminder_opt_in') ?? false;
+      final optedIn = safeBool(p, 'reminder_opt_in');
       await scheduleRetentionIfEligible(optedIn);
     } catch (_) {}
   }

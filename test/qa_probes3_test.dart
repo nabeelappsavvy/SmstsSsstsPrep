@@ -215,7 +215,7 @@ void main() {
       (t) async {
     await pumpAt3(t, Quiz(pool: pool3(3), track: 'smsts', mock: true),
         size: const Size(800, 1400));
-    await t.tap(find.text('Correct q0'));
+    await t.tap(find.textContaining('Correct q'));
     await t.pump();
     await t.tap(find.text('Next'));
     await t.pump();
@@ -323,7 +323,7 @@ void main() {
 
   // ---------- R: Remote Config clamp variants NOT covered before ----------
   test('R13 rc_min_build equal to build does not force update', () async {
-    SharedPreferences.setMockInitialValues({'rc_min_build': 5});
+    SharedPreferences.setMockInitialValues({'rc_min_build': 6});
     await Services.init();
     expect(Services.forceUpdateRequired, isFalse);
   });
@@ -333,7 +333,7 @@ void main() {
     expect(Services.forceUpdateRequired, isFalse);
   });
   test('R15 rc_min_build as double build+1 forces update', () async {
-    SharedPreferences.setMockInitialValues({'rc_min_build': 6.0});
+    SharedPreferences.setMockInitialValues({'rc_min_build': 7.0});
     await Services.init();
     expect(Services.forceUpdateRequired, isTrue);
   });

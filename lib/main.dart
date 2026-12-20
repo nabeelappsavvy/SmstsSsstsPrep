@@ -29,32 +29,43 @@ class Q {
     // null option produced the literal option text "null" in the UI.
     final rawOptions = j['options'];
     final rawTracks = j['tracks'];
+    // Normalise padding at the boundary (QA 2026-12-20): fields are
+    // stored trimmed, and id gets the same non-empty validation every
+    // other field already had — a whitespace-only id survived before,
+    // and padded ids/topics split dedupe and topic grouping.
     final options = rawOptions is List &&
             rawOptions.every((e) => e is String)
-        ? rawOptions.cast<String>()
+        ? rawOptions.cast<String>().map((e) => e.trim()).toList()
         : null;
     final tracks = rawTracks is List && rawTracks.every((e) => e is String)
         ? rawTracks.cast<String>()
         : null;
     final answer = j['answer'];
-    final question = j['question'];
+    final rawId = j['id'];
+    final id = rawId is String ? rawId.trim() : null;
+    final rawTopic = j['topic'];
+    final topic = rawTopic is String ? rawTopic.trim() : null;
+    final rawQuestion = j['question'];
+    final question = rawQuestion is String ? rawQuestion.trim() : null;
+    final rawExplanation = j['explanation'];
+    final explanation =
+        rawExplanation is String ? rawExplanation.trim() : null;
     // Validate (QA 2026-12-16): a malformed entry must be rejected here so
     // loadBank can skip it instead of crashing results (options[answer]).
     const knownTracks = {'smsts', 'sssts', 'refresher'};
     if (options == null || options.length != 4 ||
-        options.any((o) => o.trim().isEmpty) ||
-        options.map((o) => o.trim()).toSet().length != 4 ||
+        options.any((o) => o.isEmpty) ||
+        options.toSet().length != 4 ||
         tracks == null || tracks.isEmpty ||
         !tracks.every(knownTracks.contains) ||
         answer is! int || answer < 0 || answer > 3 ||
-        question is! String || question.trim().isEmpty ||
-        j['id'] is! String || j['topic'] is! String ||
-        (j['topic'] as String).trim().isEmpty ||
-        j['explanation'] is! String ||
-        (j['explanation'] as String).trim().isEmpty) {
+        question == null || question.isEmpty ||
+        id == null || id.isEmpty ||
+        topic == null || topic.isEmpty ||
+        explanation == null || explanation.isEmpty) {
       throw FormatException('invalid question entry: ${j['id']}');
     }
-    return Q._(j['id'], j['topic'], question, j['explanation'], tracks,
+    return Q._(id, topic, question, explanation, tracks,
         options, answer, j['focus'] == true);
   }
   Q shuffled(Random r) {
@@ -412,9 +423,15 @@ class _QuizState extends State<Quiz> {
         Services.safeInt(p, 'ans_${widget.track}') + picks.length);
     await p.setInt('cor_${widget.track}',
         Services.safeInt(p, 'cor_${widget.track}') + score);
-    if (widget.mock && !widget.mockCounted) {
-      await p.setInt('mock_done_${widget.track}',
-          Services.safeInt(p, 'mock_done_${widget.track}') + 1);
+    if (widget.mock) {
+      // Best score is recorded for EVERY completed mock (QA 2026-12-20):
+      // it used to sit inside the !mockCounted branch, so the free
+      // user's first mock — counted at start in _goMock — never updated
+      // the Home best score. Only the allowance increment is conditional.
+      if (!widget.mockCounted) {
+        await p.setInt('mock_done_${widget.track}',
+            Services.safeInt(p, 'mock_done_${widget.track}') + 1);
+      }
       final pct = totalMarks == 0 ? 0 : (100 * earnedMarks / totalMarks).round();
       if (pct > Services.safeInt(p, 'best_${widget.track}')) {
         await p.setInt('best_${widget.track}', pct);
@@ -546,12 +563,17 @@ class _FlashcardsState extends State<Flashcards> {
     WidgetsBinding.instance
         .addPostFrameCallback((_) => _marking = false);
     setState(() { i++; flipped = false; });
+    // Still learning must revoke a previously-known topic (QA
+    // 2026-12-20): before, the known set only ever grew, so a topic
+    // marked known stayed "known" forever in-session and persisted.
     if (isKnown) {
       known.add(topic);
-      final p = await SharedPreferences.getInstance();
-      await p.setStringList('flash_known', known.toList());
-      if (mounted) setState(() {});
+    } else {
+      known.remove(topic);
     }
+    final p = await SharedPreferences.getInstance();
+    await p.setStringList('flash_known', known.toList());
+    if (mounted) setState(() {});
   }
 
   @override
@@ -822,7 +844,7 @@ class _SettingsState extends State<Settings> {
     // instead of always starting OFF (L7: toggle state truthful).
     SharedPreferences.getInstance().then((p) {
       if (mounted) {
-        setState(() => reminder = p.getBool('reminder_opt_in') ?? false);
+        setState(() => reminder = Services.safeBool(p, 'reminder_opt_in'));
       }
     });
   }
@@ -881,7 +903,7 @@ class _SettingsState extends State<Settings> {
       const ListTile(title: Text('About SMSTS / SSSTS'),
           subtitle: Text('SSSTS is for site supervisors; SMSTS is for site managers; '
               'refresher courses update both. ${AppConfig.disclaimer}')),
-      const ListTile(title: Text('Version 1.0.3+4')),
+      const ListTile(title: Text('Version 1.0.3+6')),
     ]));
   }
 }
