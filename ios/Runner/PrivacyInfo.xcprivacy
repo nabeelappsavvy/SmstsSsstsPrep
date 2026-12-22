@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><plist version="1.0"><dict>
-<key>NSPrivacyTracking</key><false/><!-- no tracking SDK in this build; flip + add NSPrivacyTrackingDomains when AdMob lands (ITMS-91064) -->
+<key>NSPrivacyTracking</key><true/>
+<key>NSPrivacyTrackingDomains</key><array><string>googleads.g.doubleclick.net</string><string>pagead2.googlesyndication.com</string></array>
 <key>NSPrivacyCollectedDataTypes</key><array><dict>
 <key>NSPrivacyCollectedDataType</key><string>NSPrivacyCollectedDataTypeDeviceID</string>
 <key>NSPrivacyCollectedDataTypeLinked</key><false/>

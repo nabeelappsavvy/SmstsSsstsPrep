@@ -323,7 +323,7 @@ void main() {
 
   // ---------- R: Remote Config clamp variants NOT covered before ----------
   test('R13 rc_min_build equal to build does not force update', () async {
-    SharedPreferences.setMockInitialValues({'rc_min_build': 6});
+    SharedPreferences.setMockInitialValues({'rc_min_build': 7});
     await Services.init();
     expect(Services.forceUpdateRequired, isFalse);
   });
@@ -333,7 +333,7 @@ void main() {
     expect(Services.forceUpdateRequired, isFalse);
   });
   test('R15 rc_min_build as double build+1 forces update', () async {
-    SharedPreferences.setMockInitialValues({'rc_min_build': 7.0});
+    SharedPreferences.setMockInitialValues({'rc_min_build': 8.0});
     await Services.init();
     expect(Services.forceUpdateRequired, isTrue);
   });

@@ -132,14 +132,14 @@ void main() {
     await Services.init();
     expect(Services.premiumKnown, isFalse);
   });
-  test('E12 CONTROL rc_min_build string "7" forces update', () async {
-    SharedPreferences.setMockInitialValues({'rc_min_build': '7'});
+  test('E12 CONTROL rc_min_build string "8" forces update', () async {
+    SharedPreferences.setMockInitialValues({'rc_min_build': '8'});
     await Services.init();
     expect(Services.forceUpdateRequired, isTrue);
   });
-  test('E13 CONTROL rc_min_build float-string "7.0" does not force',
+  test('E13 CONTROL rc_min_build float-string "8.0" does not force',
       () async {
-    SharedPreferences.setMockInitialValues({'rc_min_build': '7.0'});
+    SharedPreferences.setMockInitialValues({'rc_min_build': '8.0'});
     await Services.init();
     expect(Services.forceUpdateRequired, isFalse);
   });
@@ -347,7 +347,7 @@ void main() {
   testWidgets('S01 settings shows the shipped version 1.0.3+5', (t) async {
     await pumpAt4(t, const Settings(), size: const Size(800, 1400));
     await t.scrollUntilVisible(find.textContaining('Version'), 200);
-    expect(find.text('Version 1.0.3+6'), findsOneWidget,
-        reason: 'pubspec is 1.0.3+5; the Settings label must not lag');
+    expect(find.text('Version 1.0.3+7'), findsOneWidget,
+        reason: 'pubspec is 1.0.3+7; the Settings label must not lag');
   });
 }

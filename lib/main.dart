@@ -903,7 +903,7 @@ class _SettingsState extends State<Settings> {
       const ListTile(title: Text('About SMSTS / SSSTS'),
           subtitle: Text('SSSTS is for site supervisors; SMSTS is for site managers; '
               'refresher courses update both. ${AppConfig.disclaimer}')),
-      const ListTile(title: Text('Version 1.0.3+6')),
+      const ListTile(title: Text('Version 1.0.3+7')),
     ]));
   }
 }
