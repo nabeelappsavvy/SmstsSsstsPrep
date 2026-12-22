@@ -718,3 +718,73 @@ own gated submit.
   HEAD. This records commit also carries the previously
   uncommitted post-release records (PUBLIC PASS + POST-RELEASE QA
   sections, 2026-12-20) that were sitting in the working tree.
+
+## 1.0.3+7 — PREPARED SUCCESSOR (2026-12-22, PrivacyInfo tracking-alignment fold; NOT submitted) — SUPERSEDES 1.0.3+6
+- Why +7 exists: the fleet audit
+  ~/workspace/apps/PRIVACYINFO-TRACKING-AUDIT-2026-12-22.md found
+  SMSTS a MISMATCH — the +6 PrivacyInfo.xcprivacy declared
+  NSPrivacyTracking=false with no NSPrivacyTrackingDomains, and
+  its in-file comment claimed "no tracking SDK in this build",
+  while the tree ships the AdMob stack (production units live,
+  pub-8563560653288486) and the published ASC App Privacy label
+  records Device ID tracking=YES. Hard pre-submit gate: the Mac
+  lane holds the +6 submit and takes +7 instead. +6 (c9b917c,
+  tag v1.0.3+6) NEVER submits claiming to be the vehicle; +7
+  submits on the same Gary EXECUTE 2026-12-22 00:55 terms as +6,
+  metadata UNCHANGED.
+- Fold (onto exact +6 c9b917c; only the manifest alignment in
+  app code): NSPrivacyTracking false -> true;
+  NSPrivacyTrackingDomains added with the exact fleet-template
+  block copied from MATCH trees jft-basic / uk-b1-selt
+  (googleads.g.doubleclick.net, pagead2.googlesyndication.com);
+  the false in-file comment removed. Everything else in the
+  manifest byte-identical (NSPrivacyCollectedDataTypes
+  untouched). Plist re-parsed after the edit: tracking=True,
+  domains = the two fleet domains.
+- Version: pubspec 1.0.3+7, AppConfig.buildNumber 7, Settings
+  label "Version 1.0.3+7" — all three bumped in the same commit
+  (the repo's three-part re-pin, per the +5/+6 fold records).
+- Probe re-pins (test-only, same treatment and same fixture set
+  as the +5/+6 folds; the fixtures are build-relative by
+  design): P19 rc_min_build 7->8; R07 106/107->107/108; F01
+  7->8; V07 7->8; R13 6->7 (equal-to-build); R15 7.0->8.0;
+  E12 '7'->'8' + E13 '7.0'->'8.0'; S01 expectation follows the
+  label to 1.0.3+7. First +7 run BEFORE the re-pin failed
+  exactly the five rc-coupled probes (E12, R15, R07, P19, F01)
+  — recorded so the re-pin is auditable, not hidden.
+- Verification (VM Flutter 3.50.3; TMPDIR redirected to a
+  workspace dir — /tmp tmpfs was full and killed test loads on
+  the first attempt, environment only): full suite run B
+  (default TZ, re-pins in) 182/183 — only T03 failing; full
+  suite run C (final tree incl. label fix, TZ=America/New_York)
+  182/183 — only R03 failing (T03 passes under the NY zone).
+  The only failures anywhere are the three documented
+  pre-existing environment flakes, each reproduced on the
+  untouched +6 baseline in this same session (baseline probes
+  run: R03 + V06 + T03 fail): R03 = 30-day wall-clock race (the
+  probe stamps now-30d, Services.init reads its own later now,
+  so age is 30d+epsilon — passes only when init lands inside
+  the same millisecond; passed in run B and in the +6 fold's
+  verification), T03 = TZ-dependent DST probe, V06 =
+  full-suite-only overflow flake. No failure touches the
+  manifest, the version pins, or any code path this fold
+  changes. flutter analyze on the final tree: 0 errors /
+  0 warnings (55 info, pre-existing classes).
+- Retention verdict UNCHANGED from +6: no fleet retention
+  device-doc contract in this app; sender stays fail-closed;
+  not folded here (out of scope, Gary/GQ Lead decision).
+- Carried forward, still owed at the +7 submit (unchanged from
+  +6): Play screenshot re-shoots play-phone-2/3 from the EXACT
+  +7 build + Pixel re-zoom those two frames only; Mac archive
+  of the exact +7 tree; Gary/Pixel real-font zoom on the exact
+  build; sandbox purchase/restore attempt (unproven, fleet
+  vault limit); GOV listing console read-back; Advertising=Yes
+  read-back; Release/Asset Guard exit 0; issue thread opened.
+  Nothing submitted this run — the Mac lane submits.
+- Git: build commit 077fccc01b83059259b65e617a28e7ca78d1402e,
+  annotated tag v1.0.3+7; pushed via the account key over
+  ssh.github.com:443 (env-form GIT_SSH_COMMAND with explicit
+  UserKnownHostsFile). ls-remote verified: remote main =
+  remote v1.0.3+7^{} = 077fccc = local HEAD at push time.
+  Repo still PUBLIC (owner-only GitHub email-verification
+  click still owed to flip it private — unchanged).
